@@ -61,7 +61,7 @@
 
                             <!-- Time slot -->
                             <div class="text-muted small mb-1">
-                                <i class="fa fa-clock-o me-1"/>
+                                <i class="fa fa-clock-o me-1" title="Time"/>
                                 <t t-if="record.shift_id.value">
                                     <t t-esc="record.shift_id.value"/>
                                 </t>

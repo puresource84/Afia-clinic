@@ -83,7 +83,7 @@
                             <div class="mb-1">
                                 <field name="name" class="fw-bold fs-6 mb-0"/>
                                 <div t-if="record.patient_no.raw_value" class="text-muted small">
-                                    <i class="fa fa-id-card-o me-1"/>
+                                    <i class="fa fa-id-card-o me-1" title="ID"/>
                                     <field name="patient_no"/>
                                 </div>
                             </div>
@@ -99,16 +99,16 @@
                             </div>
                             <div t-if="record.mobile.raw_value or record.phone.raw_value"
                                  class="text-muted small">
-                                <i class="fa fa-phone me-1"/>
+                                <i class="fa fa-phone me-1" title="Phone"/>
                                 <field t-if="record.mobile.raw_value" name="mobile"/>
                                 <field t-elif="record.phone.raw_value" name="phone"/>
                             </div>
                             <div t-if="record.email.raw_value" class="text-muted small text-truncate">
-                                <i class="fa fa-envelope me-1"/>
+                                <i class="fa fa-envelope me-1" title="Email"/>
                                 <field name="email"/>
                             </div>
                             <div t-if="record.city.raw_value" class="text-muted small">
-                                <i class="fa fa-map-marker me-1"/>
+                                <i class="fa fa-map-marker me-1" title="Address"/>
                                 <field name="city"/>
                             </div>
                             <footer><div/></footer>

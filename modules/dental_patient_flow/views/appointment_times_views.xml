@@ -110,7 +110,7 @@
             <xpath expr="//div[hasclass('text-muted')][i[hasclass('fa-clock-o')]]"
                    position="replace">
                 <div class="text-muted small mb-1">
-                    <i class="fa fa-clock-o me-1"/>
+                    <i class="fa fa-clock-o me-1" title="Time"/>
                     <t t-if="record.apt_start.raw_value">
                         <t t-esc="record.apt_start.value"/>
                         <t t-if="record.apt_end.raw_value">
