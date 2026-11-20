@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Afia Clinic',
- 'version': '18.0.1.0.1',
+ 'version': '18.0.1.1.0',
  'category': 'Healthcare',
  'summary': 'Complete dental clinic suite: patients, appointments, charting, billing, insurance, '
             'lab and portal. Installs everything in one click.',
@@ -27,7 +27,8 @@
  'website': 'https://www.itcornersolutions.net/',
  'support': 'support@itcornersolutions.net',
  'license': 'OPL-1',
- 'depends': ['afia_app_launcher',
+ 'post_init_hook': 'post_init_hook',
+    'depends': ['afia_app_launcher',
              'afia_dental_core',
              'afia_menu',
              'dental_allergy_guard',

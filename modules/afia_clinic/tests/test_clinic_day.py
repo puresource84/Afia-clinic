@@ -69,6 +69,7 @@ class TestClinicDayByRole(AccountTestInvoicingCommon):
         invoice = apt.invoice_ids
         self.assertEqual((invoice.state, invoice.amount_untaxed), ('posted', 56.0))
         self.assertEqual(rx.state, 'invoiced')
+        self.assertEqual(invoice.amount_tax, 0.0, 'medicines default to the 0% sales tax')
         action = desk.action_flow_paid()
         self.assertEqual(action['res_model'], 'account.payment.register')
         wizard = Form(self.env['account.payment.register'].with_user(self.receptionist).with_context(action['context']))
