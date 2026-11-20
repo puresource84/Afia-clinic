@@ -11,6 +11,10 @@ future upstream additions.
 """
 from markupsafe import Markup, escape
 
+# AUDIT-2026-11-20 (AF7): audit notes use _message_log (internal log note) instead of message_post:
+# message_post refuses to post for a staff login without an email address, which made
+# the clinical action itself fail (common for logins such as 'reception').
+
 from odoo import api, fields, models
 
 
@@ -104,6 +108,7 @@ class DentalPatientAllergyAudit(models.Model):
     def _sev_label(self, key):
         return dict(self._fields['severity'].selection).get(key, key)
 
+    @api.model_create_multi  # AUDIT-2026-11-20 (AF2): without it, a direct create (API, import) crashed
     def create(self, vals_list):
         records = super().create(vals_list)
         for rec in records:
@@ -114,7 +119,7 @@ class DentalPatientAllergyAudit(models.Model):
             )
             if rec.reaction:
                 body += Markup(", reaction: %s") % escape(rec.reaction)
-            rec.partner_id.message_post(body=body)
+            rec.partner_id._message_log(body=body)
         return records
 
     def write(self, vals):
@@ -154,7 +159,7 @@ class DentalPatientAllergyAudit(models.Model):
                     Markup("⚠ <b>Allergy updated</b> (%s): ")
                     % escape(rec.substance_id.name)
                 ) + Markup(', ').join(changes)
-                rec.partner_id.message_post(body=body)
+                rec.partner_id._message_log(body=body)
         return res
 
     def unlink(self):
@@ -162,7 +167,7 @@ class DentalPatientAllergyAudit(models.Model):
         to_log = [(r.partner_id, r.substance_id.name) for r in self]
         res = super().unlink()
         for partner, name in to_log:
-            partner.message_post(
+            partner._message_log(
                 body=Markup("⚠ <b>Allergy removed:</b> %s") % escape(name)
             )
         return res

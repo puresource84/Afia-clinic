@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Patient Flow Board',
- 'version': '18.0.1.4.0',
+ 'version': '18.0.1.4.1',
  'category': 'Healthcare',
  'summary': 'Front-desk Kanban board tracking each patient from arrival to payment — all in one '
             'screen.',

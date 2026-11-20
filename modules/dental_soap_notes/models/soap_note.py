@@ -13,6 +13,10 @@ Life-cycle:
 """
 from datetime import timedelta
 
+# AUDIT-2026-11-20 (AF7): signing notes use _message_log (internal log note) instead of message_post:
+# message_post refuses to post for a staff login without an email address, which made
+# the clinical action itself fail (common for logins such as 'reception').
+
 from odoo import api, fields, models
 from odoo.exceptions import UserError
 
@@ -192,7 +196,7 @@ class DentalSoapNote(models.Model):
                 'signed_by': self.env.user.id,
                 'signed_date': fields.Datetime.now(),
             })
-            note.message_post(
+            note._message_log(
                 body=f'Note signed by {self.env.user.name}. '
                      f'It will become locked 24 hours from now.')
 
@@ -203,7 +207,7 @@ class DentalSoapNote(models.Model):
                 'Only a system administrator can reopen a signed clinical note.')
         for note in self:
             note.write({'state': 'draft', 'signed_by': False, 'signed_date': False})
-            note.message_post(body='Note reset to Draft by Admin.')
+            note._message_log(body='Note reset to Draft by Admin.')
 
     def action_print_soap_note(self):
         """Print PDF report for this SOAP note."""

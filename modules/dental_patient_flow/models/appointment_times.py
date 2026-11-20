@@ -309,7 +309,7 @@ class DentalAppointmentTimes(models.Model):
             return None
         if not self.dentist_id:
             return None
-        shifts = self.dentist_id.time_shift_ids
+        shifts = self.dentist_id.sudo().time_shift_ids  # AUDIT-2026-11-20 (AF1)
         if not shifts:
             return None
         start, end = self.apt_start_time, self.apt_end_time

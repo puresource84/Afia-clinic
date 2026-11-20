@@ -2,7 +2,7 @@ import json
 import logging
 from datetime import datetime
 
-from odoo import http
+from odoo import _, http
 from odoo.http import request
 
 # DentalBookingController moved to dental_portal_booking_main.py when the
@@ -62,12 +62,12 @@ class DentalBookingSlotsController(DentalBookingController):
             return blocked
 
         if not patient_name or not appointment_date:
-            return self._render_error('Please fill all required fields.')
+            return self._render_error(_('Please fill all required fields.'))
         try:
             date_val = datetime.strptime(
                 appointment_date, '%Y-%m-%d').date()
         except (TypeError, ValueError):
-            return self._render_error('Invalid appointment date.')
+            return self._render_error(_('Invalid appointment date.'))
 
         Appointment = request.env['dental.appointment'].sudo()
         # Resolve dentist: explicit choice, else the dentist the slot map
@@ -91,7 +91,7 @@ class DentalBookingSlotsController(DentalBookingController):
                 break
         if not final_dentist:
             return self._render_error(
-                'Sorry, that time was just taken. Please pick another slot.')
+                _('Sorry, that time was just taken. Please pick another slot.'))
 
         partner = self._find_or_create_patient(patient_name, patient_mobile)
         shift = Appointment._shift_for_slot(final_dentist, slot)
@@ -115,6 +115,6 @@ class DentalBookingSlotsController(DentalBookingController):
                 '(mobile %s, date %s). vals=%r',
                 patient_name, patient_mobile, appointment_date, booking_vals)
             return self._render_error(
-                'We could not register your booking. Please call the clinic '
-                'or try again later.')
+                _('We could not register your booking. Please call the clinic '
+                  'or try again later.'))
         return request.render('dental_portal.booking_success', {})

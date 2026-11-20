@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Demo Dataset',
- 'version': '18.0.1.1.0',
+ 'version': '18.0.1.1.1',
  'category': 'Healthcare/Dental',
  'summary': 'Realistic Arabic demo dataset — patients, dentists, treatments, charts and '
             'appointments — ideal for sales demos.',

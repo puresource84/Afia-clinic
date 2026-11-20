@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+from odoo import fields
 from odoo.exceptions import UserError
 from odoo.tests import TransactionCase, tagged
 
@@ -54,7 +55,10 @@ class TestDentalAppointment(TransactionCase):
 
     def test_appointment_date_computed_from_start_datetime(self):
         appt = self._create_appointment()
-        self.assertEqual(appt.appointment_date, appt.start_datetime.date())
+        # AUDIT-2026-11-20: the clinic-local date, as the code computes it (comparing with the UTC
+        # date failed every night between local and UTC midnight)
+        self.assertEqual(appt.appointment_date,
+                         fields.Date.context_today(appt, appt.start_datetime))
 
     def test_stop_datetime_follows_duration(self):
         appt = self._create_appointment(duration=1.0)

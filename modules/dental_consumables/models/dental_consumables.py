@@ -1,5 +1,9 @@
 import logging
 
+# AUDIT-2026-11-20 (AF7): consumption notes use _message_log (internal log note) instead of message_post:
+# message_post refuses to post for a staff login without an email address, which made
+# the clinical action itself fail (common for logins such as 'reception').
+
 from odoo import api, fields, models
 
 _logger = logging.getLogger(__name__)
@@ -80,7 +84,7 @@ class DentalAppointmentConsume(models.Model):
                 _logger.warning(
                     'Material consumption failed for %s: %s',
                     apt.appointment_no, exc)
-                apt.message_post(
+                apt._message_log(
                     body='⚠ Material consumption could not be recorded '
                          'automatically: %s' % exc)
         return res
@@ -156,10 +160,10 @@ class DentalAppointmentConsume(models.Model):
             _logger.warning(
                 'Consumption moves not done for %s: %s (states: %s)',
                 self.appointment_no, stuck.ids, stuck.mapped('state'))
-            self.message_post(
+            self._message_log(
                 body='⚠ %d material move(s) did not reach Done state — '
                      'check stock configuration.' % len(stuck))
-        self.message_post(
+        self._message_log(
             body='Materials consumed for %d treatment line(s) '
                  '(stock updated).' % len(lines))
 

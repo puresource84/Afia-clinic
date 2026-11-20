@@ -80,7 +80,9 @@ class DentalAppointmentInvoicing(models.Model):
             'invoice_line_ids': line_vals,
         })
         self.invoice_ids = [(4, invoice.id)]
-        prescriptions.write({
+        # AUDIT-2026-11-20 (AF3): the receptionist bills the visit but may not edit
+        # prescriptions; marking them invoiced is bookkeeping, done as superuser.
+        prescriptions.sudo().write({
             'state': 'invoiced',
             'treatment_invoice_id': invoice.id,
             'prescription_invoice_id': invoice.id,
@@ -137,7 +139,9 @@ class DentalAppointmentInvoicing(models.Model):
             limit=1,
         )
         if not product:
-            product = self.env['product.product'].create({
+            # AUDIT-2026-11-20 (AF3): created on the clinic's first invoice, often by the
+            # receptionist, who may bill but not create products: create it as superuser.
+            product = self.env['product.product'].sudo().create({
                 'name': 'Dental Service',
                 'type': 'service',
                 'sale_ok': True,

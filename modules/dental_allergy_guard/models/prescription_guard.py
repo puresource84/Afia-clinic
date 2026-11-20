@@ -1,4 +1,8 @@
 from odoo import _, api, fields, models
+
+# AUDIT-2026-11-20 (AF7): the allergy override note use _message_log (internal log note) instead of message_post:
+# message_post refuses to post for a staff login without an email address, which made
+# the clinical action itself fail (common for logins such as 'reception').
 from odoo.exceptions import ValidationError
 
 
@@ -54,7 +58,7 @@ class DentalPrescriptionGuard(models.Model):
             detail = '\n'.join('• %s ⟶ %s' % (med, sub)
                                for sub, med in conflicts)
             if rx.allergy_override_reason:
-                rx.message_post(body=_(
+                rx._message_log(body=_(
                     '⚠ ALLERGY OVERRIDE by %(user)s — conflicts:\n%(detail)s\n'
                     'Reason: %(reason)s',
                     user=self.env.user.name, detail=detail,

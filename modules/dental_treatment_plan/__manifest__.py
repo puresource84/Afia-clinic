@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Treatment Plans',
- 'version': '18.0.1.1.0',
+ 'version': '18.0.1.1.1',
  'category': 'Dental',
  'summary': 'Multi-session dental treatment plans with phased scheduling, progress tracking and '
             'cost estimation.',

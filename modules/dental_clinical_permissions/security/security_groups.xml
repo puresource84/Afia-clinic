@@ -24,10 +24,14 @@
         <!-- base.group_partner_manager ("Contact Creation"): registering a
              walk-in patient creates a res.partner, which plain internal
              users are not allowed to do. -->
+        <!-- AUDIT-2026-11-20 (AF3): the patient-flow board's Invoice and Paid
+             buttons are the receptionist's job at the desk, but without
+             Invoicing (billing) rights both failed with an access error. -->
         <field name="implied_ids" eval="[
             (4, ref('base.group_user')),
             (4, ref('base.group_partner_manager')),
             (4, ref('stock.group_stock_user')),
+            (4, ref('account.group_account_invoice')),
         ]"/>
     </record>
 

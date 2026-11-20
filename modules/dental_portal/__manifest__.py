@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Patient Portal',
- 'version': '18.0.1.3.0',
+ 'version': '18.0.1.3.1',
  'category': 'Portal',
  'summary': 'Patient self-service portal — view appointments, download invoices, prescriptions and '
             'consent documents.',

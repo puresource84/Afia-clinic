@@ -7,6 +7,7 @@
             <field name="employee_type">doctor</field>
             <field name="job_title">طبيب أسنان عام</field>
             <field name="commission_pct">15.0</field>
+            <field name="time_shift_ids" eval="[(6, 0, [ref('afia_dental_core.time_shift_morning'), ref('afia_dental_core.time_shift_evening')])]"/>
         </record>
         <record id="dentist_zainab" model="hr.employee">
             <field name="name">د. زينب الموسوي</field>
@@ -14,6 +15,7 @@
             <field name="employee_type">doctor</field>
             <field name="job_title">أخصائية تجميل أسنان</field>
             <field name="commission_pct">20.0</field>
+            <field name="time_shift_ids" eval="[(6, 0, [ref('afia_dental_core.time_shift_morning'), ref('afia_dental_core.time_shift_evening')])]"/>
         </record>
         <record id="dentist_hassan" model="hr.employee">
             <field name="name">د. حسن البغدادي</field>
@@ -21,6 +23,7 @@
             <field name="employee_type">doctor</field>
             <field name="job_title">أخصائي علاج جذور</field>
             <field name="commission_pct">18.0</field>
+            <field name="time_shift_ids" eval="[(6, 0, [ref('afia_dental_core.time_shift_morning'), ref('afia_dental_core.time_shift_evening')])]"/>
         </record>
     </data>
 </odoo>

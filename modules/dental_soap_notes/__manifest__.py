@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental SOAP Notes',
- 'version': '18.0.1.4.0',
+ 'version': '18.0.1.4.1',
  'category': 'Healthcare/Dental',
  'summary': 'Structured S/O/A/P clinical notes with content library, procedure templates and '
             'multi-visit history.',

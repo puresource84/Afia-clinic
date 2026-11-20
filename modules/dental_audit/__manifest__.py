@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Audit Trail',
- 'version': '18.0.1.2.1',
+ 'version': '18.0.1.2.2',
  'category': 'Healthcare/Dental',
  'summary': 'Field-level audit trail on all clinical records — every change is logged with user, '
             'timestamp and old value.',

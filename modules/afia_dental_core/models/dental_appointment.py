@@ -163,12 +163,16 @@ class DentalAppointment(models.Model):
     def _compute_time_shifts(self):
         # Batched: one search for the whole recordset instead of one
         # search() per record.
-        all_shift_ids = self.mapped('dentist_id.time_shift_ids').ids
+        # AUDIT-2026-11-20 (AF1): dentist working hours live on hr.employee,
+        # which Odoo hides from staff without HR rights (receptionist, dentist,
+        # hygienist), so reading them as the user made every appointment fail
+        # to open or save. Shift times are not sensitive: read them as sudo.
+        all_shift_ids = self.sudo().mapped('dentist_id.time_shift_ids').ids
         valid_shift_ids = set(self.env['dental.time.shift'].search(
             [('id', 'in', all_shift_ids)]).ids)
         for rec in self:
             rec.time_shift_ids = [
-                sid for sid in rec.dentist_id.time_shift_ids.ids
+                sid for sid in rec.dentist_id.sudo().time_shift_ids.ids
                 if sid in valid_shift_ids
             ]
 

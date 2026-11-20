@@ -51,7 +51,7 @@ class DentalAppointmentSlot(models.Model):
     @api.model
     def _shift_for_slot(self, dentist_id, slot):
         """The dentist shift containing a slot start time."""
-        dentist = self.env['hr.employee'].browse(dentist_id)
+        dentist = self.env['hr.employee'].sudo().browse(dentist_id)  # AUDIT-2026-11-20 (AF1)
         for shift in dentist.time_shift_ids:
             if (shift.start_time or 0.0) - 1e-6 <= slot < (shift.end_time or 0.0):
                 return shift

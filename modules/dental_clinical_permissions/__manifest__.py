@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Permissions',
- 'version': '18.0.1.4.7',
+ 'version': '18.0.1.4.8',
  'category': 'Healthcare/Dental',
  'summary': 'Role-based access matrix — clinical records are locked to clinical roles; billing '
             'locked to admin roles.',

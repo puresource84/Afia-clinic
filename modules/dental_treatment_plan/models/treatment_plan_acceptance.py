@@ -1,4 +1,8 @@
 from odoo import api, fields, models
+
+# AUDIT-2026-11-20 (AF7): plan status notes use _message_log (internal log note) instead of message_post:
+# message_post refuses to post for a staff login without an email address, which made
+# the clinical action itself fail (common for logins such as 'reception').
 from odoo.exceptions import UserError
 
 
@@ -53,7 +57,7 @@ class DentalTreatmentPlanAcceptance(models.Model):
                     'to the patient.')
         self.write({'state': 'proposed', 'presented_date': fields.Datetime.now()})
         for plan in self:
-            plan.message_post(body='Treatment plan presented to patient.')
+            plan._message_log(body='Treatment plan presented to patient.')
 
     def action_accept(self):
         for plan in self:
@@ -67,13 +71,13 @@ class DentalTreatmentPlanAcceptance(models.Model):
                     '(Accepted By).')
         self.write({'state': 'accepted', 'accepted_date': fields.Datetime.now()})
         for plan in self:
-            plan.message_post(
+            plan._message_log(
                 body='Plan ACCEPTED — signed by %s.' % plan.accepted_by)
 
     def action_decline_case(self):
         self.write({'state': 'declined', 'declined_date': fields.Datetime.now()})
         for plan in self:
-            plan.message_post(
+            plan._message_log(
                 body='Plan declined.%s' % (
                     ' Reason: %s' % plan.decline_reason
                     if plan.decline_reason else ''))

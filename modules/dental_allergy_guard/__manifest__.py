@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Allergy Guard',
- 'version': '18.0.1.0.0',
+ 'version': '18.0.1.0.1',
  'category': 'Healthcare/Dental',
  'summary': 'Hard-stop allergy alerts that block prescribing a drug matching a patient allergy — '
             'prevents clinical errors.',
