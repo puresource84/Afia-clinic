@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Afia Clinic',
- 'version': '18.0.1.1.0',
+ 'version': '18.0.1.2.0',
  'category': 'Healthcare',
  'summary': 'Complete dental clinic suite: patients, appointments, charting, billing, insurance, '
             'lab and portal. Installs everything in one click.',
@@ -46,7 +46,10 @@
              'dental_reminders',
              'dental_soap_notes',
              'dental_sterilization',
-             'dental_treatment_plan'],
+             'dental_treatment_plan',
+             # ITCS licence keys (1, 6 or 12 months) ship with every Afia
+             # build so each clinic's subscription can be controlled.
+             'itcs_license_manager'],
  'data': [],
  # First entry is the artwork the Odoo App Store shows on the listing page.
  # icon.png stays listed so the tile and the listing stay in step.

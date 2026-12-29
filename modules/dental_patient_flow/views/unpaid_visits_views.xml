@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Unpaid visits: a finished visit that reception has not taken payment
+         for. Patients in Basra pay once, at the visit, so this list is the
+         front desk's "who still owes" check at the end of the day. -->
+
+    <record id="view_unpaid_visits_list" model="ir.ui.view">
+        <field name="name">dental.appointment.unpaid.list</field>
+        <field name="model">dental.appointment</field>
+        <field name="arch" type="xml">
+            <list string="Unpaid Visits" create="false">
+                <field name="appointment_date"/>
+                <field name="appointment_no"/>
+                <field name="patient_id"/>
+                <field name="dentist_id"/>
+                <field name="treatments" widget="many2many_tags"/>
+                <field name="due_currency_id" column_invisible="1"/>
+                <field name="amount_due" sum="Total owed"/>
+                <button name="action_flow_paid" type="object" string="Take Payment"
+                        icon="fa-money" class="btn-link"
+                        groups="afia_dental_core.group_clinic_admin,afia_dental_core.group_clinic_receptionist"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_unpaid_visits" model="ir.actions.act_window">
+        <field name="name">Unpaid Visits</field>
+        <field name="res_model">dental.appointment</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_unpaid_visits_list"/>
+        <field name="domain">[('is_unpaid', '=', True)]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No unpaid visits.</p>
+            <p>A visit shows here when the dentist has finished it and payment
+               has not been taken yet.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_unpaid_visits"
+              name="Unpaid Visits"
+              parent="afia_dental_core.hospital_appointment_info"
+              action="action_unpaid_visits"
+              sequence="31"
+              groups="afia_dental_core.group_clinic_admin,afia_dental_core.group_clinic_receptionist"/>
+
+    <!-- Visit form: what this visit owes, and a warning when the patient
+         still owes for an earlier visit. -->
+    <record id="view_appointment_form_unpaid" model="ir.ui.view">
+        <field name="name">dental.appointment.form.unpaid</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="afia_dental_core.view_dental_appointment_form"/>
+        <field name="priority">25</field>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="after">
+                <field name="is_unpaid" invisible="1"/>
+                <field name="due_currency_id" invisible="1"/>
+                <div class="alert alert-danger mb-0" role="alert"
+                     invisible="not is_unpaid">
+                    <strong>Not paid yet: </strong>
+                    <field name="amount_due" readonly="1" nolabel="1" class="d-inline"/>
+                    is owed for this visit.
+                </div>
+                <div class="alert alert-warning mb-0" role="alert"
+                     invisible="not patient_amount_owed">
+                    <strong>This patient still owes </strong>
+                    <field name="patient_amount_owed" readonly="1" nolabel="1" class="d-inline"/>
+                    <strong> from an earlier visit.</strong>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Flow board card: show what a Done card owes. -->
+    <record id="view_patient_flow_kanban_unpaid" model="ir.ui.view">
+        <field name="name">dental.appointment.flow.kanban.unpaid</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="view_patient_flow_kanban"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='invoice_count']" position="after">
+                <field name="amount_due"/>
+                <field name="due_currency_id"/>
+                <field name="patient_amount_owed"/>
+            </xpath>
+            <xpath expr="//t[@t-if=&quot;record.flow_state.raw_value == 'arrived' or record.flow_state.raw_value == 'in_chair'&quot;]" position="after">
+                <t t-if="record.flow_state.raw_value == 'done' and record.amount_due.raw_value">
+                    <div class="w-100 small fw-bold text-danger">
+                        Owes: <field name="amount_due" widget="monetary" options="{'currency_field': 'due_currency_id'}"/>
+                    </div>
+                </t>
+                <t t-if="record.patient_amount_owed.raw_value">
+                    <div class="w-100 small text-warning">
+                        Earlier visit unpaid: <field name="patient_amount_owed" widget="monetary" options="{'currency_field': 'due_currency_id'}"/>
+                    </div>
+                </t>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Patient file: unpaid visits and the amount owed. -->
+    <record id="view_partner_form_unpaid" model="ir.ui.view">
+        <field name="name">res.partner.form.dental.unpaid</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="afia_dental_core.view_partner_form_dental"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='dental_button_box']" position="inside">
+                <button name="action_view_unpaid_visits" type="object"
+                        class="oe_stat_button text-danger" icon="fa-money"
+                        invisible="not dental_unpaid_visit_count">
+                    <field name="dental_unpaid_visit_count" widget="statinfo" string="Unpaid Visits"/>
+                </button>
+            </xpath>
+            <xpath expr="//div[@name='dental_button_box']" position="after">
+                <field name="dental_owed_currency_id" invisible="1"/>
+                <div class="alert alert-danger" role="alert"
+                     invisible="not is_patient or not dental_amount_owed">
+                    <strong>Owes </strong>
+                    <field name="dental_amount_owed" readonly="1" nolabel="1" class="d-inline"/>
+                    <strong> for unpaid visits.</strong>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

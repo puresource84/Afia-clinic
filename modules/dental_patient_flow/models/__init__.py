@@ -5,3 +5,4 @@ from . import dental_prescription
 
 # merged from dental_appointment_times
 from . import appointment_times
+from . import unpaid_visits

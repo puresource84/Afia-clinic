@@ -1,7 +1,11 @@
 # Sales tax default of 0% (Manhel, 20 Nov 2026): Iraqi clinics do not charge VAT in practice.
 # The tax field stays on products and invoices, so a clinic that must charge tax can set it,
 # but out of the box every company sells at 0% instead of the chart's 15%.
+import logging
+
 from odoo import api, models
+
+_logger = logging.getLogger(__name__)
 
 
 class ResCompany(models.Model):
@@ -43,5 +47,23 @@ class AccountChartTemplate(models.AbstractModel):
         return res
 
 
+def _afia_whole_dinars(env):
+    """Iraqi dinars have no fils in practice, so show whole dinars
+    (25,000 not 25,000.000). Odoo refuses to change a currency's decimals
+    once journal entries exist in it, so this only applies on a fresh clinic
+    database; a database that already has dinar entries keeps its setting."""
+    iqd = env.ref('base.IQD', raise_if_not_found=False)
+    if not iqd or iqd.rounding >= 1.0:
+        return
+    if env['account.move.line'].sudo().search_count([('currency_id', '=', iqd.id)], limit=1):
+        return
+    try:
+        with env.cr.savepoint():
+            iqd.sudo().rounding = 1.0
+    except Exception:  # noqa: BLE001 - a display nicety must never block the install
+        _logger.info('Afia: left IQD decimals unchanged (entries already exist)')
+
+
 def post_init_hook(env):
     env['res.company'].search([])._afia_zero_sale_tax(fix_products=True)
+    _afia_whole_dinars(env)

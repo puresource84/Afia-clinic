@@ -31,7 +31,10 @@ ODOO_MASTER_PASSWORD=%s
     if [ ! -f odoo.generated.conf ]; then
         MASTER_PW="$(grep '^ODOO_MASTER_PASSWORD=' .env | cut -d= -f2-)"
         sed "s/__ADMIN_PASSWD__/$MASTER_PW/" odoo.conf > odoo.generated.conf
-        chmod 600 odoo.generated.conf
+        # 644, not 600: the file is read inside the container by the odoo
+        # user (uid 101), not by the host user who owns it. With 600 Odoo
+        # could not read its config and none of the Afia modules loaded.
+        chmod 644 odoo.generated.conf
     fi
     docker compose up -d --build
     echo ""
@@ -41,8 +44,10 @@ ODOO_MASTER_PASSWORD=%s
     echo "  Done! Open your browser:"
     echo "  http://localhost:8069"
     echo ""
-    echo "  Create a new database (master password: see docker/.env),"
-    echo "  go to Apps and install 'Afia Dental Clinic'."
+    echo "  Create a new database (master password: see docker/.env)."
+    echo "  Choose Country: Iraq, so the clinic works in Iraqi dinars."
+    echo "  Then go to Apps and install 'Afia Clinic'."
+    echo "  (The ITCS licence manager is installed with it.)"
 
 # ── Detect Native Odoo (Linux) ────────────────────────────────────────────────
 elif [ -d "/usr/lib/python3/dist-packages/odoo" ] || [ -d "/opt/odoo" ]; then

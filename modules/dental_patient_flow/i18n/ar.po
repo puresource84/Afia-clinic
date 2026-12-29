@@ -232,3 +232,100 @@ msgstr "انتهاء"
 #: model_terms:ir.ui.view,arch_db:dental_appointment_times.view_dental_treatment_list_duration
 msgid "Default Duration"
 msgstr "المدة الافتراضية"
+
+# Unpaid visits (18.0.1.5.0)
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_partner_form_unpaid
+msgid "<strong> for unpaid visits.</strong>"
+msgstr "<strong> عن زيارات غير مدفوعة.</strong>"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_appointment_form_unpaid
+msgid "<strong> from an earlier visit.</strong>"
+msgstr "<strong> من زيارة سابقة.</strong>"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_appointment_form_unpaid
+msgid "<strong>Not paid yet: </strong>"
+msgstr "<strong>لم تُدفع بعد: </strong>"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_partner_form_unpaid
+msgid "<strong>Owes </strong>"
+msgstr "<strong>بذمته </strong>"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_appointment_form_unpaid
+msgid "<strong>This patient still owes </strong>"
+msgstr "<strong>لا يزال بذمة المريض </strong>"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_appointment_form_unpaid
+msgid "is owed for this visit."
+msgstr "مستحق عن هذه الزيارة."
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_patient_flow_kanban_unpaid
+msgid "Owes:"
+msgstr "المستحق:"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_patient_flow_kanban_unpaid
+msgid "Earlier visit unpaid:"
+msgstr "زيارة سابقة غير مدفوعة:"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_unpaid_visits_list
+msgid "Take Payment"
+msgstr "استلام الدفع"
+
+#. module: dental_patient_flow
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_unpaid_visits_list
+msgid "Total owed"
+msgstr "إجمالي المستحق"
+
+#. module: dental_patient_flow
+#: model_terms:ir.actions.act_window,help:dental_patient_flow.action_unpaid_visits
+msgid "No unpaid visits."
+msgstr "لا توجد زيارات غير مدفوعة."
+
+#. module: dental_patient_flow
+#: model:ir.model.fields,field_description:dental_patient_flow.field_dental_appointment__amount_due
+#: model:ir.model.fields,field_description:dental_patient_flow.field_res_partner__dental_amount_owed
+#: model:ir.model.fields,field_description:dental_patient_flow.field_res_users__dental_amount_owed
+msgid "Amount Owed"
+msgstr "المبلغ المستحق"
+
+#. module: dental_patient_flow
+#: model:ir.model.fields,field_description:dental_patient_flow.field_dental_appointment__patient_amount_owed
+msgid "Patient Owes (earlier visits)"
+msgstr "مستحق على المريض (زيارات سابقة)"
+
+#. module: dental_patient_flow
+#: model:ir.model.fields,field_description:dental_patient_flow.field_dental_appointment__is_unpaid
+msgid "Unpaid"
+msgstr "غير مدفوعة"
+
+#. module: dental_patient_flow
+#: model:ir.model.fields,help:dental_patient_flow.field_dental_appointment__is_unpaid
+msgid "Treatment is finished but the visit is not paid yet."
+msgstr "انتهى العلاج لكن الزيارة لم تُدفع بعد."
+
+#. module: dental_patient_flow
+#. odoo-python
+#: code:addons/dental_patient_flow/models/unpaid_visits.py:0
+#: model:ir.actions.act_window,name:dental_patient_flow.action_unpaid_visits
+#: model:ir.model.fields,field_description:dental_patient_flow.field_res_partner__dental_unpaid_visit_count
+#: model:ir.model.fields,field_description:dental_patient_flow.field_res_users__dental_unpaid_visit_count
+#: model:ir.ui.menu,name:dental_patient_flow.menu_unpaid_visits
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_partner_form_unpaid
+#: model_terms:ir.ui.view,arch_db:dental_patient_flow.view_unpaid_visits_list
+msgid "Unpaid Visits"
+msgstr "الزيارات غير المدفوعة"
+
+#. module: dental_patient_flow
+#: model_terms:ir.actions.act_window,help:dental_patient_flow.action_unpaid_visits
+msgid ""
+"A visit shows here when the dentist has finished it and payment\n"
+"               has not been taken yet."
+msgstr "تظهر الزيارة هنا عندما ينهيها الطبيب ولم يُستلم الدفع بعد."

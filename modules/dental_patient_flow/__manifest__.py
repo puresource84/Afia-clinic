@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Patient Flow Board',
- 'version': '18.0.1.4.1',
+ 'version': '18.0.1.5.0',
  'category': 'Healthcare',
  'summary': 'Front-desk Kanban board tracking each patient from arrival to payment — all in one '
             'screen.',
@@ -34,7 +34,8 @@
  'data': ['security/ir.model.access.csv',
           'views/cancel_wizard_views.xml',
           'views/patient_flow_board.xml',
-          'views/appointment_times_views.xml'],
+          'views/appointment_times_views.xml',
+          'views/unpaid_visits_views.xml'],
  'images': ['static/description/icon.png'],
  'installable': True,
  'auto_install': False,

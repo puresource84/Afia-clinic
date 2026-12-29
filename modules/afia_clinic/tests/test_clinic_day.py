@@ -76,3 +76,32 @@ class TestClinicDayByRole(AccountTestInvoicingCommon):
         wizard.save()._create_payments()
         self.assertIn(invoice.payment_state, ('paid', 'in_payment'))
         self.assertEqual(apt.flow_state, 'paid')
+
+    def test_unpaid_visit_shows_as_owed(self):
+        """18.0.1.2.0: a finished visit nobody took payment for shows what is
+        owed on the visit, on the patient file and in Unpaid Visits, and
+        stops showing once it is paid."""
+        apt = self._book(self.receptionist, hours_ahead=34)
+        apt.with_user(self.receptionist).action_confirm()
+        apt.with_user(self.receptionist).action_flow_arrived()
+        apt.with_user(self.dentist_user).write({'treatments': [(6, 0, self.filling.ids)]})
+        apt.with_user(self.dentist_user).action_flow_done()
+        desk = apt.with_user(self.receptionist)
+        self.assertTrue(desk.is_unpaid)
+        self.assertEqual(desk.amount_due, 50.0)
+        patient = apt.patient_id.with_user(self.receptionist)
+        self.assertEqual((patient.dental_unpaid_visit_count, patient.dental_amount_owed), (1, 50.0))
+        self.assertIn(apt, self.env['dental.appointment'].with_user(self.receptionist).search(
+            [('is_unpaid', '=', True)]))
+        # a next visit for the same patient warns reception about the earlier debt
+        nxt = self.env['dental.appointment'].with_user(self.receptionist).create({
+            'patient_id': apt.patient_id.id, 'dentist_id': self.dentist.id,
+            'start_datetime': apt.start_datetime + timedelta(days=7), 'duration': 0.5})
+        self.assertEqual(nxt.patient_amount_owed, 50.0)
+        action = desk.action_flow_paid()
+        wizard = Form(self.env['account.payment.register'].with_user(self.receptionist).with_context(action['context']))
+        wizard.save()._create_payments()
+        apt.invalidate_recordset()
+        patient.invalidate_recordset()
+        self.assertFalse(apt.is_unpaid)
+        self.assertEqual(patient.dental_amount_owed, 0.0)

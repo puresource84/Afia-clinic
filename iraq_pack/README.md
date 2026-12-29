@@ -5,13 +5,14 @@ product and are never published to the store.
 
 | Module | Purpose |
 | --- | --- |
-| `itcs_license_manager` | ITCS licence enforcement and plan capacity (dentist/patient limits) |
 | `payment_paytabs` | PayTabs payment provider |
 | `payment_zaincash` | ZainCash payment provider |
 
-`itcs_license_manager` depends on `afia_dental_core`; install the global
-product first, then this pack. The two payment modules depend only on Odoo's
-own `payment` module and are independent of Afia.
+The two payment modules depend only on Odoo's own `payment` module and are
+independent of Afia.
+
+`itcs_license_manager` moved to `modules/` in 18.0.1.2.0 and is now a
+dependency of `afia_clinic`, so every Afia install has licence keys.
 
 Excluded deliberately: `dental_pricing_iq` — its own manifest marks it
 DEPRECATED (2026-07-17) and `installable: False`. It is seed pricing for a
