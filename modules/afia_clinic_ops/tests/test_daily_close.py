@@ -56,3 +56,10 @@ class TestDailyClose(AccountTestInvoicingCommon):
         close = self.env['afia.daily.close'].create({'date': '2020-01-01'})
         self.assertEqual(close.visits_done, 0)
         self.assertEqual(close.net_collected, 0)
+
+    def test_desk_payment_dated_on_clinic_day(self):
+        apt = self._visit(self.patient, 8)
+        action = apt.action_flow_paid()
+        clinic_today = fields.Date.context_today(
+            apt.with_context(tz=apt._clinic_tz().zone))
+        self.assertEqual(action['context']['default_payment_date'], clinic_today)

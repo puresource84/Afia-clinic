@@ -38,3 +38,19 @@ class DentalAppointmentDiscount(models.Model):
         if due and self.visit_discount and not self.sudo()._get_active_invoices():
             due = due * (100.0 - self.visit_discount) / 100.0
         return due
+
+
+class DentalAppointmentPaymentDate(models.Model):
+    _inherit = 'dental.appointment'
+
+    def action_flow_paid(self):
+        """Date the desk payment on the clinic's own calendar day, not the
+        server's (UTC) or a staff member's unset time zone, so a payment
+        taken late in the evening counts in that day's cash close."""
+        action = super().action_flow_paid()
+        if isinstance(action, dict):
+            clinic_today = fields.Date.context_today(
+                self.with_context(tz=self._clinic_tz().zone))
+            action['context'] = dict(action.get('context') or {},
+                                     default_payment_date=clinic_today)
+        return action
