@@ -22,13 +22,19 @@ Built on `release/18.0.1.1.0` (the 20 Nov audit fixes), for the Basra pilot.
   grace the clinic goes read-only until ITCS applies a key. Before the first
   key, ITCS sets the clinic code agreed with the clinic, because keys are
   signed for that code. Databases that already have a licence are untouched.
+- **Example prices in dinars (Manhel, 1 Jan 2027).** On a clinic that works
+  in IQD, the seed and demo treatments get example prices from public Basra
+  ranges (check-up 20,000; scaling 25,000; filling 75,000; root canal
+  200,000; extraction 50,000; whitening 400,000; veneer 450,000; implant
+  2,000,000). A price the clinic has changed is never touched. Each clinic
+  sets its own under Configuration > Treatments.
 - **install.sh** wrote `odoo.generated.conf` as 600, which the container's
   odoo user cannot read, so no Afia module loaded. Now 644.
 - **install.ps1** never installed `afia_clinic` itself; it now does.
 
 ## Verified (cloud, Docker, Odoo 18.0-20251222)
 
-- 110/110 automated tests on a fresh database with demo data (incl. the
+- 111/111 automated tests on a fresh database with demo data (incl. the
   trial licence and its read-only end).
 - Full visit by role (receptionist books, confirms, marks Arrived; dentist
   starts and finishes; receptionist takes cash, invoice paid, card Paid):
@@ -46,4 +52,3 @@ Built on `release/18.0.1.1.0` (the 20 Nov audit fixes), for the Basra pilot.
 
 - Each clinic server needs `modules/itcs_license_manager/secret_config.py`
   (never committed); keys come from the generator on the ITCS PC.
-- Seed treatment prices (15 to 120) are not dinar prices.

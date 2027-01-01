@@ -5,6 +5,8 @@ import logging
 
 from odoo import api, models
 
+from .iqd_prices import afia_iqd_example_prices
+
 _logger = logging.getLogger(__name__)
 
 
@@ -67,3 +69,4 @@ def _afia_whole_dinars(env):
 def post_init_hook(env):
     env['res.company'].search([])._afia_zero_sale_tax(fix_products=True)
     _afia_whole_dinars(env)
+    afia_iqd_example_prices(env)
