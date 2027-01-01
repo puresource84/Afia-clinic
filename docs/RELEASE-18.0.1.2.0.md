@@ -17,13 +17,19 @@ Built on `release/18.0.1.1.0` (the 20 Nov audit fixes), for the Basra pilot.
   clinic database shows whole dinars (no fils). Odoo will not change a
   currency's decimals once entries exist, so a database that already has
   dinar entries keeps three decimals.
+- **30-day trial (Manhel, 1 Jan 2027).** A new install creates a trial
+  licence (clinic code AFIA-TRIAL) that ends 30 days later; after 7 days of
+  grace the clinic goes read-only until ITCS applies a key. Before the first
+  key, ITCS sets the clinic code agreed with the clinic, because keys are
+  signed for that code. Databases that already have a licence are untouched.
 - **install.sh** wrote `odoo.generated.conf` as 600, which the container's
   odoo user cannot read, so no Afia module loaded. Now 644.
 - **install.ps1** never installed `afia_clinic` itself; it now does.
 
 ## Verified (cloud, Docker, Odoo 18.0-20251222)
 
-- 108/108 automated tests on a fresh database with demo data.
+- 110/110 automated tests on a fresh database with demo data (incl. the
+  trial licence and its read-only end).
 - Full visit by role (receptionist books, confirms, marks Arrived; dentist
   starts and finishes; receptionist takes cash, invoice paid, card Paid):
   passed on a fresh production-style database and a demo database.
@@ -38,7 +44,6 @@ Built on `release/18.0.1.1.0` (the 20 Nov audit fixes), for the Basra pilot.
 
 ## Open decisions
 
-- With no licence record entered, Afia runs with no limits (fail-open).
 - Each clinic server needs `modules/itcs_license_manager/secret_config.py`
   (never committed); keys come from the generator on the ITCS PC.
 - Seed treatment prices (15 to 120) are not dinar prices.

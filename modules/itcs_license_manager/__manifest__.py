@@ -22,7 +22,7 @@
     #   see this module's menu, model, or data. Only the group defined in
     #   security/security.xml can.
     'name': 'ITCS License Manager',
-    'version': '18.0.1.1.1',
+    'version': '18.0.1.2.0',
     'category': 'Hidden/Tools',
     'summary': 'ITCS-internal: self-hosted license/AMC expiry tracking, renewal codes, Telegram alerts.',
     'author': 'ITCS (IT Corner Solutions)',
@@ -43,6 +43,8 @@
             'itcs_license_manager/static/src/js/list_banner.js',
         ],
     },
+    # New installs start a 30-day trial licence (hooks.py).
+    'post_init_hook': 'post_init_hook',
     'installable': True,
     'application': False,
     'auto_install': False,
