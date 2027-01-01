@@ -1,471 +1,1414 @@
-# Translation for dental_charting_pro - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_charting
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__patient_id
-msgid "Patient"
-msgstr "المريض"
+#. module: dental_charting
+#: model:ir.actions.report,print_report_name:dental_charting.action_report_dental_chart
+msgid ""
+"'Dental Chart - %s%s' % (object.name, ' (%s)' % object.patient_no if "
+"object.patient_no else '')"
+msgstr "'مخطط الأسنان - %s%s' % (object.name, ' (%s)' % object.patient_no if object.patient_no else '')"
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__tooth_fdi
-msgid "Tooth (FDI)"
-msgstr "السن (FDI)"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__11
+msgid "11"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__condition
-msgid "Condition"
-msgstr "الحالة"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__12
+msgid "12"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__healthy
-msgid "Healthy"
-msgstr "سليم"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__13
+msgid "13"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__caries
-msgid "Caries"
-msgstr "تسوس"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__14
+msgid "14"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__filled
-msgid "Filled"
-msgstr "محشو"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__15
+msgid "15"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__crown
-msgid "Crown"
-msgstr "تاج"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__16
+msgid "16"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__root_canal
-msgid "Root Canal"
-msgstr "علاج عصب"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__17
+msgid "17"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__implant
-msgid "Implant"
-msgstr "زرعة"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__18
+msgid "18"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__bridge
-msgid "Bridge"
-msgstr "جسر"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__21
+msgid "21"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__veneer
-msgid "Veneer"
-msgstr "قشرة تجميلية"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__22
+msgid "22"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__mobile
-msgid "Mobility"
-msgstr "قلقلة"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__23
+msgid "23"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__fractured
-msgid "Fractured"
-msgstr "مكسور"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__24
+msgid "24"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__extracted
-msgid "Extracted"
-msgstr "مقلوع"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__25
+msgid "25"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields.selection,name:dental_charting_pro.selection__dental_tooth_record__condition__missing
-msgid "Missing"
-msgstr "مفقود"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__26
+msgid "26"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__surface_mesial
-msgid "Mesial (M)"
-msgstr "أنسي (M)"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__27
+msgid "27"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__surface_occlusal
-msgid "Occlusal/Incisal (O)"
-msgstr "إطباقي/قاطع (O)"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__28
+msgid "28"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__surface_distal
-msgid "Distal (D)"
-msgstr "وحشي (D)"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__31
+msgid "31"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__surface_buccal
-msgid "Buccal/Labial (B)"
-msgstr "دهليزي/شفوي (B)"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__32
+msgid "32"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__surface_lingual
-msgid "Lingual/Palatal (L)"
-msgstr "لساني/حنكي (L)"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__33
+msgid "33"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__appointment_id
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__34
+msgid "34"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__35
+msgid "35"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__36
+msgid "36"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__37
+msgid "37"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__38
+msgid "38"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__41
+msgid "41"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__42
+msgid "42"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__43
+msgid "43"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__44
+msgid "44"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__45
+msgid "45"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__46
+msgid "46"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__47
+msgid "47"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__48
+msgid "48"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__51
+msgid "51"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__52
+msgid "52"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__53
+msgid "53"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__54
+msgid "54"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__55
+msgid "55"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__61
+msgid "61"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__62
+msgid "62"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__63
+msgid "63"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__64
+msgid "64"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__65
+msgid "65"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__71
+msgid "71"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__72
+msgid "72"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__73
+msgid "73"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__74
+msgid "74"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__75
+msgid "75"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__81
+msgid "81"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__82
+msgid "82"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__83
+msgid "83"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__84
+msgid "84"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__85
+msgid "85"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_needaction
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Adult (11–48) — switch to Pediatric"
+msgstr "بالغ (11–48) — التبديل إلى الأطفال"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__appointment_id
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__appointment_id
 msgid "Appointment"
-msgstr "الموعد"
+msgstr "موعد"
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__treatment_id
-msgid "Treatment"
-msgstr "العلاج"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__arch
+msgid "Arch"
+msgstr "الفك"
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__doctor_id
-msgid "Doctor"
-msgstr "الطبيب"
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_tooth_record_imaging
+msgid "Attached Images"
+msgstr "الصور المرفقة"
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__record_date
-msgid "Date"
-msgstr "التاريخ"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_attachment_count
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__is_current
-msgid "Current Status"
-msgstr "الحالة الحالية"
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_list
+msgid "Avg PD"
+msgstr "متوسط عمق الجيب"
 
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__notes
-msgid "Clinical Notes"
-msgstr "ملاحظات سريرية"
-
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_dental_tooth_record__surfaces_label
-msgid "Surfaces"
-msgstr "الأسطح"
-
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_res_partner__tooth_record_ids
-#: model:ir.actions.act_window,name:dental_charting_pro.action_dental_tooth_record
-msgid "Tooth Records"
-msgstr "سجلات الأسنان"
-
-#. module: dental_charting_pro
-#: model:ir.model.fields,field_description:dental_charting_pro.field_res_partner__odontogram_data
-msgid "Odontogram"
-msgstr "مخطط الأسنان"
-
-#. module: dental_charting_pro
-#: model:ir.actions.act_window,name:dental_charting_pro.action_dental_charting_patient
-#: model:ir.ui.menu,name:dental_charting_pro.menu_dental_charting_patient
-msgid "Dental Charting"
-msgstr "تخطيط الأسنان"
-
-#. module: dental_charting_pro
-msgid "Dental Chart"
-msgstr "المخطط السني"
-
-#. module: dental_charting_pro
-msgid "Tooth Record"
-msgstr "سجل السن"
-
-#. module: dental_perio_charting
-#: model:ir.model,name:dental_perio_charting.model_dental_perio_exam
-msgid "Periodontal Examination"
-msgstr "فحص دواعم الأسنان"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__patient_id
-msgid "Patient"
-msgstr "المريض"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__dentist_id
-msgid "Dentist"
-msgstr "طبيب الأسنان"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__appointment_id
-msgid "Appointment"
-msgstr "الموعد"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__exam_date
-msgid "Exam Date"
-msgstr "تاريخ الفحص"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__state
-msgid "Status"
-msgstr "الحالة"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields.selection,name:dental_perio_charting.selection__dental_perio_exam__state__draft
-msgid "Draft"
-msgstr "مسودة"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields.selection,name:dental_perio_charting.selection__dental_perio_exam__state__signed
-msgid "Signed"
-msgstr "موقّع"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__bop_percent
-msgid "BOP %"
-msgstr "نسبة النزيف (%)"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__avg_pd
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__avg_pd
 msgid "Avg PD (mm)"
-msgstr "متوسط عمق الجيب (مم)"
+msgstr "متوسط عمق الجيب (ملم)"
 
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__pocket_4_count
-msgid "Pockets ≥ 4 mm"
-msgstr "جيوب ≥ 4 مم"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__pocket_6_count
-msgid "Pockets ≥ 6 mm"
-msgstr "جيوب ≥ 6 مم"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__notes
-msgid "Clinical Notes"
-msgstr "الملاحظات السريرية"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__reading_ids
-msgid "Tooth Readings"
-msgstr "قراءات الأسنان"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__upper_reading_ids
-msgid "Upper Arch"
-msgstr "القوس العلوي"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_perio_exam__lower_reading_ids
-msgid "Lower Arch"
-msgstr "القوس السفلي"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_appointment__perio_exam_count
-msgid "Perio"
-msgstr "دواعم"
-
-#. module: dental_perio_charting
-#: model:ir.model.fields,field_description:dental_perio_charting.field_dental_appointment__perio_exam_ids
-msgid "Perio Exams"
-msgstr "فحوصات دواعم الأسنان"
-
-#. module: dental_perio_charting
-#: model:ir.actions.act_window,name:dental_perio_charting.action_perio_exams
-#: model:ir.ui.menu,name:dental_perio_charting.menu_perio_exams
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_list
-msgid "Perio Exams"
-msgstr "فحوصات دواعم الأسنان"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Periodontal Examination"
-msgstr "فحص دواعم الأسنان"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Sign Exam"
-msgstr "توقيع الفحص"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Reset to Draft"
-msgstr "إعادة إلى المسودة"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Exam Summary"
-msgstr "ملخص الفحص"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "This Exam"
-msgstr "هذا الفحص"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Previous Exam Comparison"
-msgstr "مقارنة الفحص السابق"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Upper Arch (17 → 27)"
-msgstr "القوس العلوي (17 ← 27)"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Lower Arch (47 → 31)"
-msgstr "القوس السفلي (47 ← 31)"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Clinical Notes"
-msgstr "الملاحظات السريرية"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Signature"
-msgstr "التوقيع"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Tooth"
-msgstr "السن"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Miss."
-msgstr "مفقود"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Mob"
-msgstr "تحرك"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Furc"
-msgstr "تفرع"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Max"
-msgstr "أقصى"
-
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
 msgid "Avg Pocket Depth (mm)"
 msgstr "متوسط عمق الجيب (مم)"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Sites ≥ 4 mm"
-msgstr "مواضع ≥ 4 مم"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__b_bop
+msgid "B BOP"
+msgstr ""
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Sites ≥ 6 mm"
-msgstr "مواضع ≥ 6 مم"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__b_cal
+msgid "B CAL"
+msgstr ""
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
-msgid "Perio Exams"
-msgstr "فحوصات دواعم الأسنان"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__b_pd
+msgid "B PD"
+msgstr "عمق الجيب B"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
-msgid "Draft"
-msgstr "مسودة"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__b_rec
+msgid "B Rec"
+msgstr "انحسار B"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
-msgid "Signed"
-msgstr "موقّع"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__bop_percent
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_list
+msgid "BOP %"
+msgstr ""
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
-msgid "High BOP (≥ 30%)"
-msgstr "نزيف مرتفع (≥ 30%)"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__bop_count
+msgid "BOP Sites"
+msgstr "مواقع النزف (BOP)"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "BOP#"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__bridge
+msgid "Bridge"
+msgstr "جسر"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__surface_buccal
+msgid "Buccal/Labial (B)"
+msgstr "خدّي/شفوي (B)"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__caries
+msgid "Caries"
+msgstr "تسوس"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_partner_form_dental_chart
+msgid "Charting Records"
+msgstr "سجلات مخطط الأسنان"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Clear"
+msgstr "مسح"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid ""
+"Click a tooth to focus it, click its surfaces to stage a finding, set the condition/note, then Save\n"
+"                to log records for every staged tooth (FDI notation). M/D face toward/away from the midline, B/L are\n"
+"                outer/inner, O is the center."
+msgstr "انقر على السن لتحديده، وانقر على أسطحه لتجهيز نتيجة، وحدد الحالة/الملاحظة، ثم احفظ\n                لتسجيل السجلات لكل سن مُجهَّز (ترقيم FDI). M/D الوجه المتجه نحو/بعيدًا عن خط الوسط، B/L هما\n                الخارجي/الداخلي، O هو المركز."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Click a tooth to focus it, then click its surfaces to stage a finding."
+msgstr "انقر على سن لتحديده، ثم انقر على أسطحه لإضافة نتيجة."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Click surfaces above to stage them for this tooth."
+msgstr "انقر على الأسطح أعلاه لإضافتها لهذا السن."
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__notes
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__notes
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_dental_tooth_record_form
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Clinical Notes"
+msgstr "الملاحظات السريرية"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Clinical note (shared across staged teeth)"
+msgstr "ملاحظة سريرية (مشتركة بين الأسنان المحددة)"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__condition
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+msgid "Condition"
+msgstr "الحالة"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Condition (applies to all staged teeth)"
+msgstr "الحالة (تُطبَّق على جميع الأسنان المحددة)"
+
+#. module: dental_charting
+#: model:ir.model,name:dental_charting.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__create_uid
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__create_uid
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__create_date
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__create_date
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__crown
+msgid "Crown"
+msgstr "تاج"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__is_current
+msgid "Current Status"
+msgstr "الحالة الحالية"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "DB"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__db_bop
+msgid "DB BOP"
+msgstr "نزف DB"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__db_cal
+msgid "DB CAL"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__db_pd
+msgid "DB PD"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__db_rec
+msgid "DB Rec"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "DB↑"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "DB●"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "DL"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__dl_bop
+msgid "DL BOP"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__dl_cal
+msgid "DL CAL"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__dl_pd
+msgid "DL PD"
+msgstr "عمق الجيب DL"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__dl_rec
+msgid "DL Rec"
+msgstr "انحسار DL"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "DL↑"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "DL●"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__record_date
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
 msgid "Deep Pockets (has ≥ 6mm)"
-msgstr "جيوب عميقة (≥ 6 مم)"
+msgstr "جيوب عميقة (≥ 6 ملم)"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
-msgid "Group By"
-msgstr "تجميع حسب"
+#. module: dental_charting
+#: model:ir.model,name:dental_charting.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
-msgid "Patient"
-msgstr "المريض"
+#. module: dental_charting
+#: model:ir.actions.report,name:dental_charting.action_report_dental_chart
+#: model:ir.model.fields,field_description:dental_charting.field_res_partner__tooth_record_count
+#: model:ir.model.fields,field_description:dental_charting.field_res_users__tooth_record_count
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_partner_form_dental_button
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_partner_form_dental_chart
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_partner_form_odontogram
+msgid "Dental Chart"
+msgstr "مخطط الأسنان"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+msgid "Dental Chart —"
+msgstr "مخطط الأسنان —"
+
+#. module: dental_charting
+#: model:ir.ui.menu,name:dental_charting.menu_dental_tooth_record
+msgid "Dental Charting"
+msgstr "مخطط الأسنان"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__dentist_id
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
 msgid "Dentist"
 msgstr "طبيب الأسنان"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_search
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Diagnosis, treatment plan, referral notes…"
+msgstr "التشخيص، خطة العلاج، ملاحظات الإحالة…"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__display_label
+msgid "Display Label"
+msgstr "التسمية المعروضة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__display_name
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__display_name
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Distal"
+msgstr "وحشي"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__surface_distal
+msgid "Distal (D)"
+msgstr "بعيد (D)"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__doctor_id
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+msgid "Doctor"
+msgstr "الطبيب"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_exam__state__draft
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__exam_id
+msgid "Exam"
+msgstr "الفحص"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__exam_date
+msgid "Exam Date"
+msgstr "تاريخ الفحص"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
 msgid "Exam Month"
 msgstr "شهر الفحص"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.action_perio_exams
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Exam Summary"
+msgstr "ملخص الفحص"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__extracted
+msgid "Extracted"
+msgstr "مقلوع"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_reading__tooth_number
+msgid "FDI tooth number (e.g. 16, 24, 36)"
+msgstr "رقم السن حسب FDI (مثل 16، 24، 36)"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Facial/Buccal"
+msgstr "الوجهي/الشدقي"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__filled
+msgid "Filled"
+msgstr "محشو"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_follower_ids
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_partner_ids
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__fractured
+msgid "Fractured"
+msgstr "مكسور"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__furcation
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Furc"
+msgstr "التشعب"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_reading__furcation
+msgid "Furcation involvement class (multi-rooted teeth)."
+msgstr "درجة إصابة مفترق الجذور (الأسنان متعددة الجذور)."
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__has_message
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__healthy
+msgid "Healthy"
+msgstr "سليم"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
+msgid "High BOP (≥ 30%)"
+msgstr "نزف عند السبر مرتفع (≥ 30%)"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_reading__max_pd
+msgid "Highest pocket depth on this tooth (all 6 sites)."
+msgstr "أعلى عمق جيب لهذا السن (جميع المواقع الستة)."
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__id
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__id
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__furcation__2
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__mobility__2
+msgid "II"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__furcation__3
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__mobility__3
+msgid "III"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__message_needaction
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__message_has_error
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__message_has_sms_error
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__message_has_error
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_appointment__visit_image_count
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__image_count
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_appointment_imaging
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_tooth_record_list_imaging
+msgid "Images"
+msgstr "الصور"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__image_ids
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_tooth_record_imaging
+msgid "Images / X-rays"
+msgstr "الصور / الأشعة"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__implant
+msgid "Implant"
+msgstr "زرعة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_is_follower
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__l_bop
+msgid "L BOP"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__l_cal
+msgid "L CAL"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__l_pd
+msgid "L PD"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__l_rec
+msgid "L Rec"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__write_uid
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__write_uid
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__write_date
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__write_date
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__is_current
+msgid "Latest clinical status of this tooth. Older records form the history."
+msgstr "أحدث حالة سريرية لهذا السن. السجلات الأقدم تُشكّل التاريخ المرضي."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Lingual/Palatal"
+msgstr "لساني/حنكي"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__surface_lingual
+msgid "Lingual/Palatal (L)"
+msgstr "لساني/حنكي (L)"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__arch__lower
+msgid "Lower"
+msgstr "سفلي"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__lower_reading_ids
+msgid "Lower Arch"
+msgstr "الفك السفلي"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Lower Arch (47 → 31)"
+msgstr "الفك السفلي (47 → 31)"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "MB"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__mb_bop
+msgid "MB BOP"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__mb_cal
+msgid "MB CAL"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__mb_pd
+msgid "MB PD"
+msgstr "عمق الجيب MB"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__mb_rec
+msgid "MB Rec"
+msgstr "انحسار MB"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "MB↑"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "MB●"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "ML"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__ml_bop
+msgid "ML BOP"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__ml_cal
+msgid "ML CAL"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__ml_pd
+msgid "ML PD"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__ml_rec
+msgid "ML Rec"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "ML↑"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "ML●"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Max"
+msgstr "الحد الأقصى"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__max_pd
+msgid "Max PD"
+msgstr ""
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Mesial"
+msgstr "إنسي"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__surface_mesial
+msgid "Mesial (M)"
+msgstr "إنسي (M)"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_has_error
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_ids
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Miss."
+msgstr "مفقود"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__is_missing
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__missing
+msgid "Missing"
+msgstr "مفقود"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__mobility
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Mob"
+msgstr "الحركة"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__mobile
+msgid "Mobility"
+msgstr "الحركة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: dental_charting
+#: model_terms:ir.actions.act_window,help:dental_charting.action_perio_exams
 msgid "No periodontal exams yet."
-msgstr "لا توجد فحوصات دواعم أسنان بعد."
+msgstr "لا توجد فحوصات لثة بعد."
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.action_perio_exams
-msgid "Open an appointment and click"
-msgstr "افتح موعداً وانقر على"
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__furcation__0
+msgid "None"
+msgstr "لا شيء"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.action_perio_exams
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_needaction_counter
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_has_error_counter
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__message_needaction_counter
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__message_has_error_counter
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_reading__bop_count
+msgid "Number of probing sites that bled (0–6)."
+msgstr "عدد مواقع السبر التي نزفت (0–6)."
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__surface_occlusal
+msgid "Occlusal/Incisal (O)"
+msgstr "إطباقي/قاطع (O)"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_res_partner__odontogram_data
+#: model:ir.model.fields,field_description:dental_charting.field_res_users__odontogram_data
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_partner_form_dental_chart
+msgid "Odontogram"
+msgstr "مخطط الأسنان"
+
+#. module: dental_charting
+#: model_terms:ir.actions.act_window,help:dental_charting.action_perio_exams
+msgid ""
+"Open an appointment and click <b>Perio</b> to start a new exam,\n"
+"               or create one here and link it to a patient."
+msgstr "افتح موعداً وانقر على <b>Perio</b> لبدء فحص جديد،\n               أو أنشئ فحصاً هنا واربطه بمريض."
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__patient_id
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__patient_id
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
+msgid "Patient"
+msgstr "مريض"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Pediatric (51–85) — switch to Adult"
+msgstr "أسنان الأطفال (51–85) — التبديل إلى البالغين"
+
+#. module: dental_charting
+#: model:ir.model,name:dental_charting.model_dental_tooth_record
+msgid "Per-Tooth Clinical Record"
+msgstr "السجل السريري لكل سن"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__bop_percent
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__prev_bop_percent
+msgid "Percentage of probing sites that bled."
+msgstr "نسبة مواقع السبر التي نزفت."
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_appointment__perio_exam_count
 msgid "Perio"
-msgstr "دواعم"
+msgstr "اللثة"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.action_perio_exams
-msgid "to start a new exam, or create one here and link it to a patient."
-msgstr "لبدء فحص جديد، أو أنشئ فحصاً هنا واربطه بمريض."
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_appointment_perio_button
+msgid "Perio Chart"
+msgstr "مخطط اللثة"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Reset this signed perio exam to Draft?"
-msgstr "هل تريد إعادة هذا الفحص الموقّع إلى المسودة؟"
+#. module: dental_charting
+#: model:ir.actions.act_window,name:dental_charting.action_perio_exams
+#: model:ir.model.fields,field_description:dental_charting.field_dental_appointment__perio_exam_ids
+#: model:ir.ui.menu,name:dental_charting.menu_perio_exams
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_list
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
+msgid "Perio Exams"
+msgstr "فحوصات اللثة"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Visit"
-msgstr "الزيارة"
+#. module: dental_charting
+#: model:ir.model,name:dental_charting.model_dental_perio_exam
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Periodontal Examination"
+msgstr "فحص اللثة"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
-msgid "Prev BOP %"
-msgstr "نسبة النزيف السابقة (%)"
+#. module: dental_charting
+#: model:ir.model,name:dental_charting.model_dental_perio_reading
+msgid "Periodontal Reading (per tooth)"
+msgstr "قراءة اللثة (لكل سن)"
 
-#. module: dental_perio_charting
-#: model_terms:ir.ui.view,arch_db:dental_perio_charting.view_perio_exam_form
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_appointment_imaging
+msgid "Photos / X-rays for this visit"
+msgstr "صور / أشعة لهذه الزيارة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__pocket_4_count
+msgid "Pockets ≥ 4 mm"
+msgstr "جيوب ≥ 4 مم"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__pocket_6_count
+msgid "Pockets ≥ 6 mm"
+msgstr "جيوب ≥ 6 مم"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__prev_avg_pd
+msgid "Prev Avg PD"
+msgstr "متوسط عمق الجيب السابق"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
 msgid "Prev Avg PD (mm)"
 msgstr "متوسط عمق الجيب السابق (مم)"
 
-#. module: dental_imaging
-#: model:ir.model.fields,field_description:dental_imaging.field_dental_tooth_record__image_ids
-msgid "Images / X-rays"
-msgstr "الصور / الأشعة السينية"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__prev_bop_percent
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Prev BOP %"
+msgstr "نسبة النزف السابقة %"
 
-#. module: dental_imaging
-#: model:ir.model.fields,field_description:dental_imaging.field_dental_tooth_record__image_count
-msgid "Images"
-msgstr "الصور"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__prev_exam_date
+msgid "Prev Exam Date"
+msgstr "تاريخ الفحص السابق"
 
-#. module: dental_imaging
-#: model:ir.model.fields,field_description:dental_imaging.field_dental_appointment__visit_image_ids
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__prev_exam_id
+msgid "Previous Exam"
+msgstr "الفحص السابق"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Previous Exam Comparison"
+msgstr "مقارنة بالفحص السابق"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_partner_form_dental_chart
+msgid "Print Chart"
+msgstr "طباعة المخطط"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Reset this signed perio exam to Draft?"
+msgstr "إعادة فحص اللثة الموقَّع هذا إلى مسودة؟"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__root_canal
+msgid "Root Canal"
+msgstr "علاج العصب"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__message_has_sms_error
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Save ("
+msgstr "حفظ ("
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Saved:"
+msgstr "تم الحفظ:"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Sign Exam"
+msgstr "توقيع الفحص"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Signature"
+msgstr "التوقيع"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_exam__state__signed
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_search
+msgid "Signed"
+msgstr "موقّع"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__signed_by
+msgid "Signed By"
+msgstr "الموقِّع"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__signed_date
+msgid "Signed Date"
+msgstr "تاريخ التوقيع"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Sites ≥ 4 mm"
+msgstr "المواقع ≥ 4 مم"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Sites ≥ 6 mm"
+msgstr "مواقع ≥ 6 ملم"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__state
+msgid "Status"
+msgstr "الحالة"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__surfaces_label
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_dental_tooth_record_form
+msgid "Surfaces"
+msgstr "الأسطح"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "This Exam"
+msgstr "هذا الفحص"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__tooth_number
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Tooth"
+msgstr "السن"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__tooth_fdi
+msgid "Tooth (FDI)"
+msgstr "السن (FDI)"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__reading_ids
+msgid "Tooth Readings"
+msgstr "قراءات السن"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_dental_tooth_record_form
+msgid "Tooth Record"
+msgstr "سجل السن"
+
+#. module: dental_charting
+#: model:ir.actions.act_window,name:dental_charting.action_dental_tooth_record
+#: model:ir.model.fields,field_description:dental_charting.field_res_partner__tooth_record_ids
+#: model:ir.model.fields,field_description:dental_charting.field_res_users__tooth_record_ids
+msgid "Tooth Records"
+msgstr "سجلات الأسنان"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_reading__is_missing
+msgid "Tooth is absent — skip probing."
+msgstr "السن مفقود — تخطَّ السبر."
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_reading__mobility
+msgid "Tooth mobility: 0 = none, I–III = increasing mobility."
+msgstr "حركة السن: 0 = لا توجد، I–III = حركة متزايدة."
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__treatment_id
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+msgid "Treatment"
+msgstr "العلاج"
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__arch__upper
+msgid "Upper"
+msgstr "العلوي"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__upper_reading_ids
+msgid "Upper Arch"
+msgstr "الفك العلوي"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Upper Arch (17 → 27)"
+msgstr "الفك العلوي (17 → 27)"
+
+#. module: dental_charting
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__veneer
+msgid "Veneer"
+msgstr "قشرة تجميلية"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_form
+msgid "Visit"
+msgstr "الزيارة"
+
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_appointment__visit_image_ids
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_appointment_imaging
 msgid "Visit Images"
 msgstr "صور الزيارة"
 
-#. module: dental_imaging
-#: model:ir.model.fields,field_description:dental_imaging.field_dental_appointment__visit_image_count
-msgid "Images"
-msgstr "الصور"
+#. module: dental_charting
+#: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__website_message_ids
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__website_message_ids
+msgid "Website Messages"
+msgstr ""
 
-#. module: dental_imaging
-#: model_terms:ir.ui.view,arch_db:dental_imaging.view_appointment_imaging
-msgid "Visit Images"
-msgstr "صور الزيارة"
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_perio_exam__website_message_ids
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__website_message_ids
+msgid "Website communication history"
+msgstr ""
 
-#. module: dental_imaging
-#: model_terms:ir.ui.view,arch_db:dental_imaging.view_appointment_imaging
-msgid "Photos / X-rays for this visit"
-msgstr "صور وأشعة هذه الزيارة"
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "staged, unsaved"
+msgstr "محدد، غير محفوظ"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "tooth"
+msgstr "سن"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_list
+msgid "≥4 mm"
+msgstr "≥4 ملم"
+
+#. module: dental_charting
+#: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_list
+msgid "≥6 mm"
+msgstr "≥6 ملم"

@@ -1,104 +1,119 @@
-# Translation for dental_treatment_plan - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_treatment_plan
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_treatment_plan
-#: model:ir.ui.menu,name:dental_treatment_plan.menu_dental_treatment_plans
-msgid "Treatment Plans"
-msgstr "خطط العلاج"
+#: model:ir.actions.report,print_report_name:dental_treatment_plan.action_report_treatment_plan_proposal
+msgid "'Treatment Plan - %s' % (object.name)"
+msgstr "'خطة العلاج - %s' % (object.name)"
 
 #. module: dental_treatment_plan
-#: model:ir.model,name:dental_treatment_plan.model_dental_treatment_plan
-msgid "Dental Treatment Plan"
-msgstr "خطة العلاج السنية"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid ""
+"<br/>\n"
+"                                <strong>Dentist:</strong>"
+msgstr "<br/>\n                                <strong>طبيب الأسنان:</strong>"
 
 #. module: dental_treatment_plan
-#: model:ir.model,name:dental_treatment_plan.model_dental_treatment_plan_line
-msgid "Treatment Plan Session"
-msgstr "جلسة خطة العلاج"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid ""
+"<br/>\n"
+"                                <strong>Status:</strong>"
+msgstr "<br/>\n                                <strong>الحالة:</strong>"
 
 #. module: dental_treatment_plan
-#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
-msgid "Start Plan"
-msgstr "بدء الخطة"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "<span>Name &amp; signature / الاسم والتوقيع</span>"
+msgstr ""
 
 #. module: dental_treatment_plan
-#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
-msgid "Mark Complete"
-msgstr "تحديد كمكتمل"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "<strong>Date Presented:</strong>"
+msgstr "<strong>تاريخ العرض:</strong>"
 
 #. module: dental_treatment_plan
-#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
-msgid "Cancel"
-msgstr "إلغاء"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "<strong>Dentist</strong><br/>"
+msgstr "<strong>طبيب الأسنان</strong><br/>"
 
 #. module: dental_treatment_plan
-#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__line_ids
-msgid "Sessions"
-msgstr "الجلسات"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "<strong>Patient acceptance</strong><br/>"
+msgstr "<strong>موافقة المريض</strong><br/>"
 
 #. module: dental_treatment_plan
-#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
-msgid "Notes"
-msgstr "ملاحظات"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "<strong>Patient:</strong>"
+msgstr "<strong>المريض:</strong>"
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__name
-msgid "Plan Ref"
-msgstr "مرجع الخطة"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "<strong>Total</strong>"
+msgstr "<strong>الإجمالي</strong>"
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__patient_id
-msgid "Patient"
-msgstr "المريض"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "Accept (Signed)"
+msgstr "قبول (موقَّع)"
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__dentist_id
-msgid "Dentist"
-msgstr "طبيب الأسنان"
+#: model_terms:ir.actions.act_window,help:dental_treatment_plan.action_case_acceptance_analysis
+msgid ""
+"Acceptance rate = Accepted (+ started/completed) ÷ all presented plans."
+msgstr "نسبة القبول = المقبولة (+ الجارية/المكتملة) ÷ جميع الخطط المعروضة."
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__diagnosis
-msgid "Diagnosis / Chief Complaint"
-msgstr "التشخيص / الشكوى الرئيسية"
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__accepted
+msgid "Accepted"
+msgstr "مقبول"
 
 #. module: dental_treatment_plan
-msgid "Draft"
-msgstr "مسودة"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__accepted_by
+msgid "Accepted By (Printed Name)"
+msgstr "قُبل من قِبل (الاسم بخط واضح)"
 
 #. module: dental_treatment_plan
-msgid "In Progress"
-msgstr "قيد التنفيذ"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__accepted_date
+msgid "Accepted On"
+msgstr "تاريخ القبول"
 
 #. module: dental_treatment_plan
-msgid "Completed"
-msgstr "مكتمل"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_needaction
+msgid "Action Needed"
+msgstr ""
 
 #. module: dental_treatment_plan
-msgid "Cancelled"
-msgstr "ملغى"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_ids
+msgid "Activities"
+msgstr ""
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__progress_pct
-msgid "Progress %"
-msgstr "نسبة التقدم %"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__name
-msgid "Session Description"
-msgstr "وصف الجلسة"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_state
+msgid "Activity State"
+msgstr ""
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__treatment_ids
-msgid "Treatments"
-msgstr "العلاجات"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
 
 #. module: dental_treatment_plan
 #: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__appointment_id
@@ -106,9 +121,131 @@ msgid "Appointment"
 msgstr "الموعد"
 
 #. module: dental_treatment_plan
-#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__scheduled_date
-msgid "Scheduled Date"
-msgstr "التاريخ المجدول"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: dental_treatment_plan
+#: model:ir.actions.act_window,name:dental_treatment_plan.action_case_acceptance_analysis
+#: model:ir.ui.menu,name:dental_treatment_plan.menu_case_acceptance_analysis
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_graph
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_pivot
+msgid "Case Acceptance"
+msgstr "قبول خطط العلاج"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__completed
+msgid "Completed"
+msgstr "مكتمل"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__completed_sessions
+msgid "Completed Sessions"
+msgstr "الجلسات المكتملة"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__create_uid
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__create_date
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__days_to_decision
+msgid "Days between presentation and patient decision."
+msgstr "عدد الأيام بين عرض الخطة وقرار المريض."
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__days_to_decision
+msgid "Days to Decision"
+msgstr "الأيام حتى القرار"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "Decision"
+msgstr "القرار"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "Decline"
+msgstr "رفض"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__decline_reason
+msgid "Decline Reason"
+msgstr "سبب الرفض"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__declined
+msgid "Declined"
+msgstr "مرفوض"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__declined_date
+msgid "Declined On"
+msgstr "تاريخ الرفض"
+
+#. module: dental_treatment_plan
+#: model:ir.model,name:dental_treatment_plan.model_dental_treatment_plan
+msgid "Dental Treatment Plan"
+msgstr "خطة العلاج السنية"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__dentist_id
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Diagnosis"
+msgstr "التشخيص"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__diagnosis
+msgid "Diagnosis / Chief Complaint"
+msgstr "التشخيص / الشكوى الرئيسية"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
+msgid "Diagnosis / Chief Complaint..."
+msgstr "التشخيص / الشكوى الرئيسية..."
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__display_name
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan_line__state__done
+msgid "Done"
+msgstr "تم"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__draft
+msgid "Draft"
+msgstr "مسودة"
 
 #. module: dental_treatment_plan
 #: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__cost
@@ -116,102 +253,358 @@ msgid "Estimated Cost"
 msgstr "التكلفة التقديرية"
 
 #. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__id
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "If Declined"
+msgstr "في حال الرفض"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__message_has_error
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__in_progress
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__write_uid
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__write_date
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
+msgid "Mark Complete"
+msgstr "تحديد كمكتمل"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__accepted_by
+msgid "Name of the patient or guardian who signed."
+msgstr "اسم المريض أو ولي الأمر الذي وقّع."
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model_terms:ir.actions.act_window,help:dental_treatment_plan.action_case_acceptance_analysis
+msgid "No presented plans yet"
+msgstr "لا توجد خطط معروضة بعد"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__notes
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__notes
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__patient_id
+msgid "Patient"
+msgstr "المريض"
+
+#. module: dental_treatment_plan
+#: model:ir.model,name:dental_treatment_plan.model_dental_consent_form
+msgid "Patient Consent Form"
+msgstr "نموذج موافقة المريض"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__patient_signature
+msgid "Patient Signature"
+msgstr "توقيع المريض"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "Patient Signature (sign on screen/tablet)"
+msgstr "توقيع المريض (التوقيع على الشاشة/الجهاز اللوحي)"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan_line__state__pending
 msgid "Pending"
 msgstr "قيد الانتظار"
 
 #. module: dental_treatment_plan
-msgid "Scheduled"
-msgstr "مجدولة"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__plan_id
+msgid "Plan"
+msgstr "الخطة"
 
 #. module: dental_treatment_plan
-msgid "Done"
-msgstr "منجزة"
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__name
+msgid "Plan Ref"
+msgstr "مرجع الخطة"
 
 #. module: dental_treatment_plan
-msgid "Skipped"
-msgstr "متجاوَزة"
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Planned Date"
+msgstr "التاريخ المخطط"
 
-#. module: dental_case_acceptance
-#: model:ir.model.fields.selection,name:dental_case_acceptance.selection__dental_treatment_plan__state__proposed
-msgid "Proposed"
-msgstr "معروض"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields.selection,name:dental_case_acceptance.selection__dental_treatment_plan__state__accepted
-msgid "Accepted"
-msgstr "مقبول"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields.selection,name:dental_case_acceptance.selection__dental_treatment_plan__state__declined
-msgid "Declined"
-msgstr "مرفوض"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__presented_date
-msgid "Presented On"
-msgstr "تاريخ العرض"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__accepted_date
-msgid "Accepted On"
-msgstr "تاريخ القبول"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__declined_date
-msgid "Declined On"
-msgstr "تاريخ الرفض"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__accepted_by
-msgid "Accepted By (Printed Name)"
-msgstr "اسم الموقّع"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__patient_signature
-msgid "Patient Signature"
-msgstr "توقيع المريض"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__decline_reason
-msgid "Decline Reason"
-msgstr "سبب الرفض"
-
-#. module: dental_case_acceptance
-#: model:ir.model.fields,field_description:dental_case_acceptance.field_dental_treatment_plan__days_to_decision
-msgid "Days to Decision"
-msgstr "أيام حتى القرار"
-
-#. module: dental_case_acceptance
-#: model:ir.ui.menu,name:dental_case_acceptance.menu_case_acceptance_analysis
-msgid "Case Acceptance"
-msgstr "قبول الخطط العلاجية"
-
-#. module: dental_case_acceptance
-#: model_terms:ir.ui.view,arch_db:dental_case_acceptance.view_treatment_plan_form_acceptance
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
 msgid "Present to Patient"
 msgstr "عرض على المريض"
 
-#. module: dental_case_acceptance
-#: model_terms:ir.ui.view,arch_db:dental_case_acceptance.view_treatment_plan_form_acceptance
-msgid "Accept (Signed)"
-msgstr "قبول (موقّع)"
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__presented_date
+msgid "Presented On"
+msgstr "تاريخ العرض"
 
-#. module: dental_case_acceptance
-#: model_terms:ir.ui.view,arch_db:dental_case_acceptance.view_treatment_plan_form_acceptance
-msgid "Decline"
-msgstr "رفض"
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid ""
+"Prices are estimates; final charges may vary with clinical findings.\n"
+"                            الأسعار تقديرية وقد تتغير حسب المعطيات السريرية."
+msgstr ""
 
-#. module: dental_case_acceptance
-#: model_terms:ir.ui.view,arch_db:dental_case_acceptance.view_treatment_plan_form_acceptance
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__progress_pct
+msgid "Progress %"
+msgstr "نسبة التقدم %"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan__state__proposed
+msgid "Proposed"
+msgstr "مقترح"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Proposed Sessions"
+msgstr "الجلسات المقترحة"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
 msgid "Re-Present (Revised)"
-msgstr "إعادة العرض (معدّل)"
+msgstr "إعادة العرض (معدّلة)"
 
-#. module: dental_case_acceptance
-#: model_terms:ir.ui.view,arch_db:dental_case_acceptance.view_treatment_plan_form_acceptance
-msgid "Patient Signature (sign on screen/tablet)"
-msgstr "توقيع المريض (وقّع على الشاشة/الجهاز اللوحي)"
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__activity_user_id
+msgid "Responsible User"
+msgstr ""
 
-#. module: dental_case_acceptance
-#: model:ir.actions.report,name:dental_case_acceptance.action_report_treatment_plan_proposal
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan_line__state__scheduled
+msgid "Scheduled"
+msgstr "مجدول"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__scheduled_date
+msgid "Scheduled Date"
+msgstr "التاريخ المجدول"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Session"
+msgstr "الجلسة"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__name
+msgid "Session Description"
+msgstr "وصف الجلسة"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__line_ids
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
+msgid "Sessions"
+msgstr "الجلسات"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "Signature"
+msgstr "التوقيع"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields.selection,name:dental_treatment_plan.selection__dental_treatment_plan_line__state__skipped
+msgid "Skipped"
+msgstr "تم التخطي"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form
+msgid "Start Plan"
+msgstr "بدء الخطة"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__state
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__total_cost
+msgid "Total Cost"
+msgstr "التكلفة الإجمالية"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__total_sessions
+msgid "Total Sessions"
+msgstr "إجمالي الجلسات"
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Treatment Plan"
+msgstr "خطة العلاج"
+
+#. module: dental_treatment_plan
+#: model:ir.actions.report,name:dental_treatment_plan.action_report_treatment_plan_proposal
 msgid "Treatment Plan Proposal"
-msgstr "عرض خطة العلاج"
+msgstr "مقترح خطة العلاج"
+
+#. module: dental_treatment_plan
+#: model:ir.model,name:dental_treatment_plan.model_dental_treatment_plan_line
+msgid "Treatment Plan Session"
+msgstr "جلسة خطة العلاج"
+
+#. module: dental_treatment_plan
+#: model:ir.actions.act_window,name:dental_treatment_plan.action_treatment_plan
+#: model:ir.ui.menu,name:dental_treatment_plan.menu_dental_treatment_plans
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_list
+msgid "Treatment Plans"
+msgstr "خطط العلاج"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan_line__treatment_ids
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.report_treatment_plan_proposal
+msgid "Treatments"
+msgstr "العلاجات"
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,field_description:dental_treatment_plan.field_dental_treatment_plan__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model:ir.model.fields,help:dental_treatment_plan.field_dental_treatment_plan__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: dental_treatment_plan
+#: model_terms:ir.ui.view,arch_db:dental_treatment_plan.view_treatment_plan_form_acceptance
+msgid "Why was the plan declined? (price, time, second opinion...)"
+msgstr "لماذا رُفضت الخطة؟ (السعر، الوقت، رأي ثانٍ...)"

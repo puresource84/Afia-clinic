@@ -61,7 +61,8 @@ class TestBackup(TransactionCase):
             'afia_backup.copy_directory', '/proc/afia-no-such-drive')
         record = self.env['afia.backup']._run_backup()
         self.assertEqual(record.state, 'done')
-        self.assertIn('Second copy failed', record.message)
+        self.assertFalse(record.copy_path)
+        self.assertIn('afia-no-such-drive', record.message)
 
     def test_failure_is_recorded(self):
         self.env['ir.config_parameter'].sudo().set_param(

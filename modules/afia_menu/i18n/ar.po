@@ -4,16 +4,36 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-01 00:41+0000\n"
-"PO-Revision-Date: 2026-11-01 00:41+0000\n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
+
+#. module: afia_menu
+#: model_terms:ir.ui.view,arch_db:afia_menu.view_partner_kanban_dental_patient
+msgid "<i class=\"fa fa-envelope me-1\" title=\"Email\"/>"
+msgstr "<i class=\"fa fa-envelope me-1\" title=\"البريد الإلكتروني\"/>"
+
+#. module: afia_menu
+#: model_terms:ir.ui.view,arch_db:afia_menu.view_partner_kanban_dental_patient
+msgid "<i class=\"fa fa-id-card-o me-1\" title=\"ID\"/>"
+msgstr "<i class=\"fa fa-id-card-o me-1\" title=\"المعرّف\"/>"
+
+#. module: afia_menu
+#: model_terms:ir.ui.view,arch_db:afia_menu.view_partner_kanban_dental_patient
+msgid "<i class=\"fa fa-map-marker me-1\" title=\"Address\"/>"
+msgstr "<i class=\"fa fa-map-marker me-1\" title=\"العنوان\"/>"
+
+#. module: afia_menu
+#: model_terms:ir.ui.view,arch_db:afia_menu.view_partner_kanban_dental_patient
+msgid "<i class=\"fa fa-phone me-1\" title=\"Phone\"/>"
+msgstr "<i class=\"fa fa-phone me-1\" title=\"الهاتف\"/>"
 
 #. module: afia_menu
 #: model_terms:ir.ui.view,arch_db:afia_menu.view_dental_appointment_form_workflow_fix

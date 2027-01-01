@@ -1,47 +1,39 @@
-# Translation for dental_communication - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_reminders
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
-#. module: dental_communication
-#: model:ir.model.fields,field_description:dental_communication.field_dental_appointment__reminder_sent
-msgid "Reminder Sent"
-msgstr "تم إرسال التذكير"
+#. module: dental_reminders
+#: model:ir.actions.report,print_report_name:dental_reminders.action_report_telegram_card
+msgid "'Telegram Card - %s' % (object.name)"
+msgstr ""
 
-#. module: dental_communication
-#: model:ir.model.fields,field_description:dental_communication.field_dental_appointment__recall_due_date
-msgid "Recall Due Date"
-msgstr "تاريخ استحقاق المتابعة"
-
-#. module: dental_communication
-#: model:ir.cron,name:dental_communication.cron_appointment_reminders
-msgid "Dental: Send Appointment Reminders"
-msgstr "طب الأسنان: إرسال تذكيرات المواعيد"
-
-#. module: dental_communication
-#: model:ir.cron,name:dental_communication.cron_patient_recall
-msgid "Dental: Patient Recall Notices"
-msgstr "طب الأسنان: إشعارات متابعة المرضى"
-
-#. module: dental_communication
-#: model:mail.template,name:dental_communication.email_template_appointment_reminder
-msgid "Dental: Appointment Reminder"
-msgstr "طب الأسنان: تذكير بالموعد"
-
-#. module: dental_communication
-#: model:mail.template,subject:dental_communication.email_template_appointment_reminder
-msgid "Reminder: Your Dental Appointment Tomorrow"
-msgstr "تذكير: موعد طب الأسنان الخاص بك غداً"
-
-#. module: dental_communication
-#: model:mail.template,body_html:dental_communication.email_template_appointment_reminder
+#. module: dental_reminders
+#: model:mail.template,body_html:dental_reminders.email_template_patient_recall
 msgid ""
-"\n"
+"<p>Dear {{ object.patient_id.name }},</p>\n"
+"<p>It has been about 6 months since your last visit. Regular dental check-ups help keep your\n"
+"smile healthy!</p>\n"
+"<p>Please call us or visit our website to book your next appointment.</p>\n"
+"<p>Thank you,<br/>{{ object.company_id.name }}</p>\n"
+"        "
+msgstr "<p>عزيزي/عزيزتي {{ object.patient_id.name }}،</p>\n<p>مرّ نحو 6 أشهر على زيارتك الأخيرة. الفحوصات الدورية للأسنان تساعد في الحفاظ على\nابتسامة صحية!</p>\n<p>يرجى الاتصال بنا أو زيارة موقعنا الإلكتروني لحجز موعدك القادم.</p>\n<p>شكراً لك،<br/>{{ object.company_id.name }}</p>\n        "
+
+#. module: dental_reminders
+#: model:mail.template,body_html:dental_reminders.email_template_appointment_reminder
+msgid ""
 "<p>Dear {{ object.patient_id.name }},</p>\n"
 "<p>This is a friendly reminder that you have a dental appointment scheduled for\n"
 "<strong>{{ object.appointment_date }}</strong>\n"
@@ -49,308 +41,769 @@ msgid ""
 "<p>Please arrive 10 minutes early. If you need to reschedule, contact us as soon as possible.</p>\n"
 "<p>Thank you,<br/>{{ object.company_id.name }}</p>\n"
 "        "
-msgstr ""
-"\n"
-"<p>عزيزي/عزيزتي {{ object.patient_id.name }}،</p>\n"
-"<p>هذا تذكير ودي بأن لديك موعداً لطب الأسنان محدداً بتاريخ\n"
-"<strong>{{ object.appointment_date }}</strong>\n"
-"مع <strong>{{ object.dentist_id.name }}</strong>.</p>\n"
-"<p>يرجى الحضور قبل 10 دقائق من الموعد. إذا كنت بحاجة لإعادة الجدولة، يرجى التواصل معنا في أقرب وقت ممكن.</p>\n"
-"<p>شكراً لك،<br/>{{ object.company_id.name }}</p>\n"
-"        "
+msgstr "<p>عزيزي/عزيزتي {{ object.patient_id.name }}،</p>\n<p>نود تذكيرك بأن لديك موعداً لدى عيادة الأسنان بتاريخ\n<strong>{{ object.appointment_date }}</strong>\nمع <strong>{{ object.dentist_id.name }}</strong>.</p>\n<p>يرجى الحضور قبل الموعد بـ 10 دقائق. إذا احتجت إلى تغيير الموعد، يرجى التواصل معنا في أقرب وقت ممكن.</p>\n<p>شكراً لك،<br/>{{ object.company_id.name }}</p>\n        "
 
-#. module: dental_communication
-#: model:mail.template,name:dental_communication.email_template_patient_recall
-msgid "Dental: Patient Recall"
-msgstr "طب الأسنان: متابعة المريض"
-
-#. module: dental_communication
-#: model:mail.template,subject:dental_communication.email_template_patient_recall
-msgid "Time for Your Regular Dental Check-up!"
-msgstr "حان وقت فحصك الدوري لطب الأسنان!"
-
-#. module: dental_communication
-#: model:mail.template,body_html:dental_communication.email_template_patient_recall
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
 msgid ""
-"\n"
-"<p>Dear {{ object.patient_id.name }},</p>\n"
-"<p>It has been about 6 months since your last visit. Regular dental check-ups help keep your\n"
-"smile healthy!</p>\n"
-"<p>Please call us or visit our website to book your next appointment.</p>\n"
-"<p>Thank you,<br/>{{ object.company_id.name }}</p>\n"
-"        "
-msgstr ""
-"\n"
-"<p>عزيزي/عزيزتي {{ object.patient_id.name }}،</p>\n"
-"<p>لقد مرّ حوالي 6 أشهر منذ زيارتك الأخيرة. الفحوصات الدورية لطب الأسنان تساعد في الحفاظ على\n"
-"ابتسامتك صحية!</p>\n"
-"<p>يرجى الاتصال بنا أو زيارة موقعنا الإلكتروني لحجز موعدك القادم.</p>\n"
-"<p>شكراً لك،<br/>{{ object.company_id.name }}</p>\n"
-"        "
+"<strong>Placeholders / المتغيرات: </strong>\n"
+"                        <code>{patient_name}</code> patient name ·\n"
+"                        <code>{patient_no}</code> patient number ·\n"
+"                        <code>{clinic_name}</code> clinic ·\n"
+"                        <code>{date}</code> appointment date ·\n"
+"                        <code>{time}</code> appointment time (HH:MM) ·\n"
+"                        <code>{shift}</code> booking time/shift ·\n"
+"                        <code>{dentist}</code> dentist name ·\n"
+"                        <code>{review_link}</code> Google review link.\n"
+"                        Unknown placeholders are sent as-is. Deactivating a\n"
+"                        template falls back to the built-in default text."
+msgstr "<strong>المتغيرات: </strong>\n                        <code>{patient_name}</code> اسم المريض ·\n                        <code>{patient_no}</code> رقم المريض ·\n                        <code>{clinic_name}</code> العيادة ·\n                        <code>{date}</code> تاريخ الموعد ·\n                        <code>{time}</code> وقت الموعد (HH:MM) ·\n                        <code>{shift}</code> وقت الحجز/المناوبة ·\n                        <code>{dentist}</code> اسم طبيب الأسنان ·\n                        <code>{review_link}</code> رابط التقييم على Google.\n                        المتغيرات غير المعروفة تُرسل كما هي. عند إلغاء تفعيل\n                        القالب يُستخدم النص الافتراضي المدمج."
 
-#. module: dental_reminders_whatsapp
-#: model:ir.model.fields,field_description:dental_reminders_whatsapp.field_res_config_settings__dental_wa_api_url
-msgid "WhatsApp Gateway URL"
-msgstr "رابط بوابة واتساب"
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
+msgid ""
+"<strong>Timing matrix: </strong>\n"
+"                        timed messages support <em>N hours/days BEFORE or\n"
+"                        AFTER the visit</em> and may have SEVERAL active\n"
+"                        templates — e.g. reminder 1 day before + 1 hour\n"
+"                        before, or care instructions 2 hours after + review\n"
+"                        request 1 day after. Each template sends once per\n"
+"                        appointment. BEFORE targets confirmed appointments;\n"
+"                        AFTER targets done visits. Hour-based timing needs an\n"
+"                        appointment time (online-booking slot or shift) and\n"
+"                        skips time-less appointments."
+msgstr "<strong>مصفوفة التوقيت: </strong>\n                        تدعم الرسائل المجدولة <em>عدد N من الساعات/الأيام قبل\n                        الزيارة أو بعدها</em> ويمكن أن يكون لها عدة قوالب\n                        نشطة — مثل تذكير قبل يوم + قبل ساعة،\n                        أو تعليمات العناية بعد ساعتين + طلب تقييم\n                        بعد يوم. يُرسل كل قالب مرة واحدة لكل\n                        موعد. رسائل «قبل» تستهدف المواعيد المؤكدة؛\n                        ورسائل «بعد» تستهدف الزيارات المنتهية. التوقيت بالساعات يحتاج إلى\n                        وقت للموعد (فترة حجز إلكتروني أو وردية) ويتخطى\n                        المواعيد التي ليس لها وقت."
 
-#. module: dental_reminders_whatsapp
-#: model:ir.model.fields,field_description:dental_reminders_whatsapp.field_res_config_settings__dental_wa_api_token
-msgid "WhatsApp API Token"
-msgstr "رمز واجهة برمجة واتساب"
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__test_partner_id
+msgid "A Telegram-linked patient to receive a [TEST] message."
+msgstr "مريض مرتبط بـ Telegram لاستلام رسالة [TEST]."
 
-#. module: dental_reminders_whatsapp
-#: model:ir.model.fields,field_description:dental_reminders_whatsapp.field_dental_appointment__wa_reminder_sent
-msgid "WhatsApp Reminder Sent"
-msgstr "تم إرسال التذكير عبر واتساب"
+#. module: dental_reminders
+#: model:ir.model.constraint,message:dental_reminders.constraint_dental_telegram_template_template_key_uniq
+msgid "A template for this message with the same offset already exists."
+msgstr "يوجد بالفعل قالب لهذه الرسالة بنفس الإزاحة."
 
-#. module: dental_reminders_whatsapp
-#: model_terms:ir.ui.view,arch_db:dental_reminders_whatsapp.res_config_settings_view_form_wa
-msgid "Dental WhatsApp"
-msgstr "واتساب العيادة"
-
-#. module: dental_reminders_whatsapp
-#: model_terms:ir.ui.view,arch_db:dental_reminders_whatsapp.res_config_settings_view_form_wa
-msgid "WhatsApp Gateway"
-msgstr "بوابة واتساب"
-
-#. module: dental_reminders_whatsapp
-#: model_terms:ir.ui.view,arch_db:dental_reminders_whatsapp.res_config_settings_view_form_wa
-msgid "Gateway URL"
-msgstr "رابط البوابة"
-
-#. module: dental_reminders_whatsapp
-#: model_terms:ir.ui.view,arch_db:dental_reminders_whatsapp.res_config_settings_view_form_wa
-msgid "WhatsApp Business API endpoint used for reminders"
-msgstr "نقطة اتصال واجهة برمجة واتساب للأعمال المستخدمة للتذكيرات"
-
-#. module: dental_reminders_whatsapp
-#: model_terms:ir.ui.view,arch_db:dental_reminders_whatsapp.res_config_settings_view_form_wa
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_wa
 msgid "API Token"
 msgstr "رمز API"
 
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_config_settings__dental_tg_enabled
-msgid "Enable Telegram"
-msgstr "تفعيل تيليغرام"
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__active
+msgid "Active"
+msgstr "نشط"
 
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_config_settings__dental_tg_bot_token
-msgid "Telegram Bot Token"
-msgstr "رمز بوت تيليغرام"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_config_settings__dental_tg_bot_username
-msgid "Bot Username"
-msgstr "اسم مستخدم البوت"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_config_settings__dental_tg_recall_months
-msgid "Recall After (months)"
-msgstr "الاستدعاء بعد (أشهر)"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_config_settings__dental_tg_review_link
-msgid "Review Link (Google Maps)"
-msgstr "رابط التقييم (خرائط جوجل)"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_config_settings__dental_tg_clinic_tz
-msgid "Clinic Timezone"
-msgstr "المنطقة الزمنية للعيادة"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_res_partner__telegram_chat_id
-msgid "Telegram Chat ID"
-msgstr "معرف محادثة تيليغرام"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_dental_appointment__tg_reminder_sent
-msgid "Telegram Reminder Sent"
-msgstr "تم إرسال التذكير عبر تيليغرام"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_dental_appointment__tg_recall_sent
-msgid "Telegram Recall Sent"
-msgstr "تم إرسال الاستدعاء عبر تيليغرام"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_dental_appointment__review_sent
-msgid "Review Request Sent"
-msgstr "تم إرسال طلب التقييم"
-
-#. module: dental_reminders_telegram
-#: model:ir.model.fields,field_description:dental_reminders_telegram.field_dental_appointment__review_score
-msgid "Review Score"
-msgstr "درجة التقييم"
-
-#. module: dental_reminders_telegram
-#: model_terms:ir.ui.view,arch_db:dental_reminders_telegram.res_config_settings_view_form_tg
-msgid "Telegram"
-msgstr "تيليغرام"
-
-#. module: dental_reminders_telegram
-#: model_terms:ir.ui.view,arch_db:dental_reminders_telegram.res_config_settings_view_form_tg
-msgid ""
-"Automated appointment reminders and patient self-linking through the "
-"clinic's Telegram bot"
-msgstr "تذكيرات المواعيد الآلية وربط المريض تلقائياً عبر بوت عيادة تيليغرام"
-
-#. module: dental_reminders_telegram
-#: model_terms:ir.ui.view,arch_db:dental_reminders_telegram.res_config_settings_view_form_tg
-msgid "From @BotFather (e.g. 123456:ABC-DEF...)"
-msgstr "من @BotFather (مثال: 123456:ABC-DEF...)"
-
-#. module: dental_telegram_templates
-#: model:ir.actions.act_window,name:dental_telegram_templates.action_telegram_templates
-#: model:ir.ui.menu,name:dental_telegram_templates.menu_telegram_templates
-msgid "Telegram Messages"
-msgstr "رسائل تيليجرام"
-
-#. module: dental_telegram_templates
-#: model:ir.model,name:dental_telegram_templates.model_dental_telegram_template
-msgid "Telegram Message Template"
-msgstr "قالب رسالة تيليجرام"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__body
-msgid "Message Text"
-msgstr "نص الرسالة"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__days_offset
-msgid "Days Before/After Visit"
-msgstr "أيام قبل/بعد الزيارة"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__send_after_hour
-msgid "Earliest Send Hour (clinic time)"
-msgstr "أبكر ساعة إرسال (بتوقيت العيادة)"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__test_partner_id
-msgid "Send Test To"
-msgstr "إرسال تجربة إلى"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__offset_value
-msgid "Send Offset"
-msgstr "مقدار الإزاحة"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__offset_unit
-msgid "Offset Unit"
-msgstr "وحدة الإزاحة"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields.selection,name:dental_telegram_templates.selection__dental_telegram_template__offset_unit__days
-msgid "Day(s)"
-msgstr "يوم/أيام"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields.selection,name:dental_telegram_templates.selection__dental_telegram_template__offset_unit__hours
-msgid "Hour(s)"
-msgstr "ساعة/ساعات"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields,field_description:dental_telegram_templates.field_dental_telegram_template__offset_direction
-msgid "Direction"
-msgstr "الاتجاه"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields.selection,name:dental_telegram_templates.selection__dental_telegram_template__offset_direction__before
-msgid "Before the visit"
-msgstr "قبل الزيارة"
-
-#. module: dental_telegram_templates
-#: model:ir.model.fields.selection,name:dental_telegram_templates.selection__dental_telegram_template__offset_direction__after
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__offset_direction__after
 msgid "After the visit"
 msgstr "بعد الزيارة"
 
-#. module: dental_telegram_templates
-#: model:ir.actions.act_window,name:dental_telegram_templates.action_telegram_log
-#: model:ir.ui.menu,name:dental_telegram_templates.menu_telegram_log
-msgid "Telegram Sent Log"
-msgstr "سجل رسائل تيليجرام"
-
-#. module: dental_telegram_templates
-#: model:ir.model,name:dental_telegram_templates.model_dental_telegram_message_log
-msgid "Telegram Sent Message"
-msgstr "رسالة تيليجرام مرسلة"
-
-#. module: dental_telegram_templates
-#: code:addons/dental_telegram_templates/models/telegram_template.py:0
-#, python-format
-msgid "Test message sent to %s."
-msgstr "تم إرسال رسالة اختبارية إلى %s."
-
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__appointment_id
 msgid "Appointment"
-msgstr "الموعد"
+msgstr "موعد"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__reminder
+msgid "Appointment Reminder (before visit)"
+msgstr "تذكير بالموعد (قبل الزيارة)"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_reminder
+msgid "Appointment Reminder — 1 day before"
+msgstr "تذكير بالموعد — قبل يوم واحد"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_reminder_1h
+msgid "Appointment Reminder — 1 hour before"
+msgstr "تذكير الموعد — قبل ساعة واحدة"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid ""
+"Automated appointment reminders and patient self-linking through the "
+"clinic's Telegram bot"
+msgstr "تذكيرات تلقائية بالمواعيد وربط المرضى لحساباتهم بأنفسهم عبر بوت Telegram الخاص بالعيادة"
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__offset_direction__before
+msgid "Before the visit"
+msgstr "قبل الزيارة"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__offset_direction
+msgid ""
+"Before the visit targets confirmed/in-progress appointments (reminders); "
+"after the visit targets DONE appointments (care instructions, review "
+"requests)."
+msgstr "خيار «قبل الزيارة» يستهدف المواعيد المؤكدة/الجارية (للتذكير)؛ وخيار «بعد الزيارة» يستهدف المواعيد المنجزة (تعليمات العناية وطلبات التقييم)."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Bot Token"
+msgstr "رمز البوت (Token)"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_tg_bot_username
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Bot Username"
+msgstr "اسم مستخدم البوت"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_tg_clinic_tz
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Clinic Timezone"
+msgstr "المنطقة الزمنية للعيادة"
+
+#. module: dental_reminders
+#: model:ir.model,name:dental_reminders.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات "
+
+#. module: dental_reminders
+#: model_terms:ir.actions.act_window,help:dental_reminders.action_telegram_templates
+msgid "Configure the messages your patients receive on Telegram"
+msgstr "إعداد الرسائل التي يستلمها مرضاك على Telegram"
+
+#. module: dental_reminders
+#: model:ir.model,name:dental_reminders.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__create_uid
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__create_date
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_appointment__recall_due_date
+msgid ""
+"Date when the patient is due for their next hygiene recall. Set "
+"automatically when the appointment is marked Done."
+msgstr "تاريخ استحقاق موعد المراجعة الدورية القادم للمريض لتنظيف الأسنان. يُحدد تلقائياً عند وضع علامة منجز على الموعد."
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__offset_unit__days
+msgid "Day(s)"
+msgstr "يوم/أيام"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__send_after_hour
+msgid ""
+"Day-offset and recall messages wait until this hour in the clinic timezone. "
+"9.0 = 09:00. Hour-offset messages and instant replies ignore this."
+msgstr "رسائل الإزاحة بالأيام ورسائل موعد المراجعة الدورية تنتظر حتى هذه الساعة بتوقيت العيادة. 9.0 = 09:00. رسائل الإزاحة بالساعات والردود الفورية تتجاهل هذا الإعداد."
+
+#. module: dental_reminders
+#: model:ir.model,name:dental_reminders.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_wa
+msgid "Dental WhatsApp"
+msgstr "WhatsApp العيادة"
+
+#. module: dental_reminders
+#: model:mail.template,name:dental_reminders.email_template_appointment_reminder
+msgid "Dental: Appointment Reminder"
+msgstr "الأسنان: تذكير بالموعد"
+
+#. module: dental_reminders
+#: model:mail.template,name:dental_reminders.email_template_patient_recall
+msgid "Dental: Patient Recall"
+msgstr "الأسنان: موعد المراجعة الدورية"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_patient_recall_ir_actions_server
+msgid "Dental: Patient Recall Notices"
+msgstr "طب الأسنان: إشعارات موعد المراجعة الدورية"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_appointment_reminders_ir_actions_server
+msgid "Dental: Send Appointment Reminders"
+msgstr "الأسنان: إرسال تذكيرات المواعيد"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_telegram_reminders_ir_actions_server
+msgid "Dental: Telegram Appointment Reminders"
+msgstr "الأسنان: تذكيرات المواعيد عبر Telegram"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_telegram_poll_updates_ir_actions_server
+msgid "Dental: Telegram Patient Linking (poll)"
+msgstr "الأسنان: ربط المرضى عبر Telegram (استعلام دوري)"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_telegram_recalls_ir_actions_server
+msgid "Dental: Telegram Recall Campaign"
+msgstr "الأسنان: حملة المراجعة الدورية عبر Telegram"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_telegram_reviews_ir_actions_server
+msgid "Dental: Telegram Review Requests"
+msgstr "طب الأسنان: طلبات التقييم عبر Telegram"
+
+#. module: dental_reminders
+#: model:ir.actions.server,name:dental_reminders.cron_whatsapp_appointment_reminders_ir_actions_server
+msgid "Dental: WhatsApp Appointment Reminders"
+msgstr "طب الأسنان: تذكيرات المواعيد عبر WhatsApp"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__offset_direction
+msgid "Direction"
+msgstr "الاتجاه"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__display_name
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__send_after_hour
+msgid "Earliest Send Hour (clinic time)"
+msgstr "أبكر ساعة للإرسال (بتوقيت العيادة)"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_tg_enabled
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Enable Telegram"
+msgstr "تفعيل Telegram"
+
+#. module: dental_reminders
+#: model_terms:ir.actions.act_window,help:dental_reminders.action_telegram_log
+msgid "Every Telegram message sent to a patient is logged here."
+msgstr "تُسجَّل هنا كل رسالة Telegram مرسلة إلى مريض."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_log_view_search
 msgid "Exclude Tests"
 msgstr "استبعاد الاختبارات"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_partner__telegram_chat_id
+#: model:ir.model.fields,help:dental_reminders.field_res_users__telegram_chat_id
+msgid ""
+"Filled automatically when the patient opens the clinic bot deep link "
+"(t.me/<bot>?start=<link token>)."
+msgstr "يُملأ تلقائياً عندما يفتح المريض رابط بوت العيادة (t.me/<bot>?start=<link token>)."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "From @BotFather (e.g. 123456:ABC-DEF...)"
+msgstr "من @BotFather (مثل 123456:ABC-DEF...)"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_wa
+msgid "Gateway URL"
+msgstr "رابط البوابة"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Google Review Link"
+msgstr "رابط تقييم Google"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_log_view_search
 msgid "Group By"
 msgstr "تجميع حسب"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_config_settings__dental_wa_api_url
+msgid ""
+"HTTP endpoint of the WhatsApp Business API / gateway (e.g. "
+"https://graph.facebook.com/v19.0/<phone_id>/messages)."
+msgstr "نقطة اتصال HTTP لواجهة WhatsApp Business API / البوابة (مثال: https://graph.facebook.com/v19.0/<phone_id>/messages)."
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__offset_unit__hours
+msgid "Hour(s)"
+msgstr "ساعة/ساعات"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__offset_unit
+msgid ""
+"Hour-based offsets use the appointment time (online-booking slot, or the "
+"shift start time). Appointments without any time are skipped by hour-based "
+"messages."
+msgstr "الفروقات المحسوبة بالساعات تعتمد على وقت الموعد (فترة الحجز الإلكتروني، أو وقت بدء المناوبة). المواعيد التي ليس لها وقت تُتجاهل في الرسائل المحسوبة بالساعات."
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_config_settings__dental_tg_recall_months
+msgid "Hygiene recall interval set automatically when an appointment is done."
+msgstr "فترة موعد المراجعة الدورية لتنظيف الأسنان تُحدَّد تلقائياً عند إنجاز الموعد."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Hygiene recall interval, auto-set when an appointment is Done"
+msgstr "فترة المراجعة الدورية لتنظيف الأسنان، تُحدَّد تلقائياً عند إنجاز الموعد"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__id
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__write_uid
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__write_date
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__patient_not_found
+msgid "Linking Failed — Invalid or Used Link"
+msgstr "فشل الربط — الرابط غير صالح أو مستخدم"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_patient_not_found
+msgid "Linking Failed — Not Found"
+msgstr "فشل الربط — غير موجود"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_config_settings__dental_tg_enabled
+msgid "Master switch for Telegram reminders and patient linking."
+msgstr "المفتاح الرئيسي لتذكيرات Telegram وربط المرضى."
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__body
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__template_key
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_log_view_search
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
 msgid "Message"
 msgstr "الرسالة"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__body
+msgid "Message Text"
+msgstr "نص الرسالة"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__template_key
 msgid "Message Type"
 msgstr "نوع الرسالة"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
 msgid "Message name"
 msgstr "اسم الرسالة"
 
-#. module: dental_telegram_templates
-msgid "Patient"
-msgstr "المريض"
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__name
+msgid "Name"
+msgstr "الاسم"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model_terms:ir.actions.act_window,help:dental_reminders.action_telegram_log
+msgid "No messages sent yet"
+msgstr "لم تُرسل أي رسائل بعد"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__offset_unit
+msgid "Offset Unit"
+msgstr "وحدة الإزاحة"
+
+#. module: dental_reminders
+#. odoo-python
+#: code:addons/dental_reminders/models/telegram_template.py:0
+msgid ""
+"Only the timed messages (Reminder / Review Request) may have several active "
+"templates. \"%s\" already has one — edit it instead."
+msgstr "الرسائل المجدولة فقط (تذكير / طلب تقييم) يمكن أن يكون لها عدة قوالب نشطة. \"%s\" لديها قالب بالفعل — عدّله بدلاً من ذلك."
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__patient_id
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_log_view_search
+msgid "Patient"
+msgstr "مريض"
+
+#. module: dental_reminders
+#. odoo-python
+#: code:addons/dental_reminders/models/telegram_template.py:0
+msgid ""
+"Pick a Telegram-linked patient in \"Send Test To\" first (patients link via "
+"the bot deep link)."
+msgstr "اختر أولاً مريضاً مرتبطاً بـ Telegram في \"إرسال اختبار إلى\" (يرتبط المرضى عبر رابط البوت)."
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__body
+msgid ""
+"Placeholders: {patient_name} {patient_no} {clinic_name} {date} {time} "
+"{shift} {dentist} {review_link}. Unknown placeholders are left as-is. Keep "
+"AR + EN in one message."
+msgstr "العناصر النائبة: {patient_name} {patient_no} {clinic_name} {date} {time} {shift} {dentist} {review_link}. العناصر النائبة غير المعروفة تبقى كما هي. اجعل العربية والإنجليزية في رسالة واحدة."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
 msgid "Preview on a real phone"
 msgstr "معاينة على هاتف حقيقي"
 
-#. module: dental_telegram_templates
-msgid "Send Test"
-msgstr "إرسال اختبار"
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_recall
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__recall
+msgid "Recall / Recare Campaign"
+msgstr "حملة موعد المراجعة الدورية"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_tg_recall_months
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Recall After (months)"
+msgstr "المراجعة بعد (أشهر)"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__recall_due_date
+msgid "Recall Due Date"
+msgstr "تاريخ موعد المراجعة الدورية"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__reminder_sent
+msgid "Reminder Sent"
+msgstr "تم إرسال التذكير"
+
+#. module: dental_reminders
+#: model:mail.template,subject:dental_reminders.email_template_appointment_reminder
+msgid "Reminder: Your Dental Appointment Tomorrow"
+msgstr "تذكير: موعدك لدى طبيب الأسنان غداً"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__offset_value
+msgid ""
+"Reminder: how long BEFORE the appointment. Review request: how long AFTER "
+"the visit."
+msgstr "التذكير: كم من الوقت قبل الموعد. طلب التقييم: كم من الوقت بعد الزيارة."
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_cancel_ack
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__cancel_ack
+msgid "Reply — Appointment Cancelled"
+msgstr "الرد — تم إلغاء الموعد"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_confirm_ack
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__confirm_ack
+msgid "Reply — Appointment Confirmed"
+msgstr "رد — تم تأكيد الموعد"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_no_upcoming
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__no_upcoming
+msgid "Reply — No Upcoming Appointment"
+msgstr "رد — لا يوجد موعد قادم"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_tg_review_link
+msgid "Review Link (Google Maps)"
+msgstr "رابط التقييم (خرائط Google)"
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__review_request
+msgid "Review Request (after visit)"
+msgstr "طلب تقييم (بعد الزيارة)"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_review_request
+msgid "Review Request (day after)"
+msgstr "طلب تقييم (في اليوم التالي)"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__review_sent
+msgid "Review Request Sent"
+msgstr "تم إرسال طلب التقييم"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__review_score
+msgid "Review Score"
+msgstr "درجة التقييم"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_review_thanks
+msgid "Review Thanks (1–4)"
+msgstr "شكر التقييم (1–4)"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_review_thanks_5
+msgid "Review Thanks (5 ★ → link)"
+msgstr "شكر التقييم (5 ★ → رابط)"
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__review_thanks
+msgid "Review Thanks (score 1–4)"
+msgstr "شكر التقييم (درجة 1–4)"
+
+#. module: dental_reminders
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__review_thanks_5
+msgid "Review Thanks (score 5 → review link)"
+msgstr "شكر على التقييم (تقييم 5 ← رابط التقييم)"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__offset_value
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
+msgid "Send Offset"
+msgstr "فارق وقت الإرسال"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
+msgid "Send Test"
+msgstr "إرسال تجريبي"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__test_partner_id
+msgid "Send Test To"
+msgstr "إرسال اختبار إلى"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__sent_date
 msgid "Sent At"
 msgstr "وقت الإرسال"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_log_view_search
 msgid "Sent Date"
 msgstr "تاريخ الإرسال"
 
-#. module: dental_telegram_templates
-msgid "Telegram Message"
-msgstr "رسالة تيليجرام"
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Sent to patients who rate their visit 5/5"
+msgstr "يُرسل إلى المرضى الذين يقيّمون زيارتهم 5/5"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_config_settings__dental_tg_review_link
+msgid "Sent to patients who rate their visit 5/5."
+msgstr "تُرسل إلى المرضى الذين يقيّمون زيارتهم بـ 5/5."
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__show_hour
+msgid "Show Hour"
+msgstr "إظهار الساعة"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_template__show_timing
+msgid "Show Timing"
+msgstr "إظهار التوقيت"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Telegram"
+msgstr ""
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_tg_bot_token
+msgid "Telegram Bot Token"
+msgstr "رمز بوت Telegram"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_partner__telegram_chat_id
+#: model:ir.model.fields,field_description:dental_reminders.field_res_users__telegram_chat_id
+msgid "Telegram Chat ID"
+msgstr "معرّف محادثة Telegram"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_partner__telegram_link_token
+#: model:ir.model.fields,field_description:dental_reminders.field_res_users__telegram_link_token
+msgid "Telegram Link Token"
+msgstr "رمز ربط Telegram"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
+msgid "Telegram Message"
+msgstr "رسالة Telegram"
+
+#. module: dental_reminders
+#: model:ir.model,name:dental_reminders.model_dental_telegram_template
+msgid "Telegram Message Template"
+msgstr "قالب رسالة Telegram"
+
+#. module: dental_reminders
+#: model:ir.actions.act_window,name:dental_reminders.action_telegram_templates
+#: model:ir.ui.menu,name:dental_reminders.menu_telegram_templates
+msgid "Telegram Messages"
+msgstr "رسائل Telegram"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__tg_recall_sent
+msgid "Telegram Recall Sent"
+msgstr "تم إرسال تذكير المراجعة الدورية عبر Telegram"
+
+#. module: dental_reminders
+#: model:ir.actions.report,name:dental_reminders.action_report_telegram_card
+msgid "Telegram Reminder Card"
+msgstr "بطاقة تذكير Telegram"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__tg_reminder_sent
+msgid "Telegram Reminder Sent"
+msgstr "تم إرسال تذكير Telegram"
+
+#. module: dental_reminders
+#: model:ir.actions.act_window,name:dental_reminders.action_telegram_log
+#: model:ir.ui.menu,name:dental_reminders.menu_telegram_log
+msgid "Telegram Sent Log"
+msgstr "سجل رسائل Telegram المرسلة"
+
+#. module: dental_reminders
+#: model:ir.model,name:dental_reminders.model_dental_telegram_message_log
+msgid "Telegram Sent Message"
+msgstr "رسالة Telegram مرسلة"
+
+#. module: dental_reminders
+#: model:ir.actions.act_window,name:dental_reminders.action_telegram_settings
+#: model:ir.ui.menu,name:dental_reminders.menu_telegram_settings
+msgid "Telegram Settings"
+msgstr "إعدادات Telegram"
+
+#. module: dental_reminders
+#. odoo-python
+#: code:addons/dental_reminders/models/telegram_template.py:0
+msgid ""
+"Telegram send failed — check that Telegram is enabled and the bot token is "
+"valid (Settings → Clinic Core → Telegram)."
+msgstr "فشل الإرسال عبر Telegram — تأكد من تفعيل Telegram وصحة رمز البوت (الإعدادات → أساسيات العيادة → Telegram)."
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__template_id
 msgid "Template"
 msgstr "القالب"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model_terms:ir.actions.act_window,help:dental_reminders.action_telegram_templates
+msgid ""
+"Templates are pre-seeded — open one to edit its text, timing, or send a "
+"test."
+msgstr "القوالب مُعدّة مسبقاً — افتح أحدها لتعديل نصه أو توقيته أو لإرسال رسالة تجريبية."
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_telegram_message_log__is_test
 msgid "Test"
 msgstr "اختبار"
 
-#. module: dental_telegram_templates
-msgid "Text (Arabic + English in one message)"
-msgstr "النص (عربي + إنجليزي في رسالة واحدة)"
+#. module: dental_reminders
+#. odoo-python
+#: code:addons/dental_reminders/models/telegram_template.py:0
+msgid "Test message sent to %s."
+msgstr "تم إرسال رسالة اختبار إلى %s."
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
+msgid "Text (Arabic + English in one message)"
+msgstr "نص (العربية + الإنجليزية في رسالة واحدة)"
+
+#. module: dental_reminders
+#: model:mail.template,subject:dental_reminders.email_template_patient_recall
+msgid "Time for Your Regular Dental Check-up!"
+msgstr "حان وقت فحص أسنانك الدوري!"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
 msgid "Timing (clinic timezone)"
 msgstr "التوقيت (المنطقة الزمنية للعيادة)"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_log_view_search
 msgid "Today"
 msgstr "اليوم"
 
-#. module: dental_telegram_templates
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_config_settings__dental_tg_bot_token
+msgid "Token from @BotFather (e.g. 123456:ABC-DEF...)."
+msgstr "الرمز من @BotFather (مثل 123456:ABC-DEF...)."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Used for reminder/recall date calculations (e.g. Asia/Baghdad)"
+msgstr "يُستخدم لحساب تواريخ التذكير والمراجعة الدورية (مثال: Asia/Baghdad)"
+
+#. module: dental_reminders
+#: model:dental.telegram.template,name:dental_reminders.tmpl_welcome_linked
+#: model:ir.model.fields.selection,name:dental_reminders.selection__dental_telegram_template__template_key__welcome_linked
+msgid "Welcome — Patient Linked"
+msgstr "مرحبًا — تم ربط المريض"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_wa_api_token
+msgid "WhatsApp API Token"
+msgstr "رمز WhatsApp API"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_wa
+msgid "WhatsApp Business API endpoint used for reminders"
+msgstr "نقطة اتصال WhatsApp Business API المستخدمة للتذكيرات"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_wa
+msgid "WhatsApp Gateway"
+msgstr "بوابة WhatsApp"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_res_config_settings__dental_wa_api_url
+msgid "WhatsApp Gateway URL"
+msgstr "رابط بوابة WhatsApp"
+
+#. module: dental_reminders
+#: model:ir.model.fields,field_description:dental_reminders.field_dental_appointment__wa_reminder_sent
+msgid "WhatsApp Reminder Sent"
+msgstr "تم إرسال تذكير WhatsApp"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_dental_telegram_template__template_key
+msgid ""
+"Which automated message this template controls. The Appointment Reminder may"
+" have several templates with different offsets (e.g. 1 day before AND 1 hour"
+" before)."
+msgstr "الرسالة التلقائية التي يتحكم بها هذا القالب. يمكن أن يكون لتذكير الموعد عدة قوالب بتوقيتات مختلفة (مثلًا قبل يوم واحد وقبل ساعة واحدة)."
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.res_config_settings_view_form_tg
+msgid "Without @. Patient deep link: t.me/<bot>?start=<PatientNo>"
+msgstr "بدون @. رابط المريض المباشر: t.me/<bot>?start=<PatientNo>"
+
+#. module: dental_reminders
+#: model:ir.model.fields,help:dental_reminders.field_res_config_settings__dental_tg_bot_username
+msgid ""
+"Without @. Used to build patient deep links: t.me/<bot>?start=<link token>"
+msgstr "بدون @. يُستخدم لإنشاء روابط مباشرة للمرضى: t.me/<bot>?start=<link token>"
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.report_telegram_card
+msgid ""
+"امسح الرمز وافتح المحادثة ثم اضغط START لتصلك تذكيرات\n"
+"                            مواعيدك تلقائياً على تيليجرام.<br/>\n"
+"                            Scan the code, open the chat and press START to receive\n"
+"                            your appointment reminders on Telegram."
+msgstr ""
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.report_telegram_card
+msgid ""
+"بطاقة تذكيرات المواعيد — تيليجرام<br/>\n"
+"                            Appointment Reminders Card — Telegram"
+msgstr ""
+
+#. module: dental_reminders
+#: model_terms:ir.ui.view,arch_db:dental_reminders.telegram_template_view_form
 msgid "مرحباً {patient_name}… / Hello {patient_name}…"
-msgstr "مرحباً {patient_name}… / Hello {patient_name}…"
+msgstr ""

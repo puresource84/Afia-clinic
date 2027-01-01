@@ -1,0 +1,416 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* itcs_license_manager
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_apply_code_wizard_form
+msgid "AFIA-XXXX-XXXX-XXXX-XXXX"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.model.fields.selection,name:itcs_license_manager.selection__itcs_license__state__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__active_dentist_count
+msgid "Active Dentist Count"
+msgstr "عدد أطباء الأسنان النشطين"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__active_patient_count
+msgid "Active Patient Count"
+msgstr "عدد المرضى النشطين"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__active_dentist_count
+msgid "Active dentists right now, for reference on this form."
+msgstr "أطباء الأسنان النشطون حالياً، للرجوع إليهم في هذا النموذج."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__active_patient_count
+msgid "Active patients right now, for reference on this form."
+msgstr "المرضى النشطون حالياً، للاطلاع عند تعبئة هذا النموذج."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_hr_employee__afia_dentist_banner_text
+msgid "Afia Dentist Banner Text"
+msgstr "نص شريط طبيب الأسنان في Afia"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_hr_employee__afia_dentist_banner_type
+msgid "Afia Dentist Banner Type"
+msgstr "نوع شعار طبيب الأسنان في Afia"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_res_partner__afia_patient_banner_text
+#: model:ir.model.fields,field_description:itcs_license_manager.field_res_users__afia_patient_banner_text
+msgid "Afia Patient Banner Text"
+msgstr "نص شريط المريض في Afia"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_res_partner__afia_patient_banner_type
+#: model:ir.model.fields,field_description:itcs_license_manager.field_res_users__afia_patient_banner_type
+msgid "Afia Patient Banner Type"
+msgstr "نوع شريط المريض في Afia"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__applied_on
+msgid "Applied On"
+msgstr "تاريخ التطبيق"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_apply_code_wizard_form
+msgid "Apply"
+msgstr "تطبيق"
+
+#. module: itcs_license_manager
+#: model:ir.model,name:itcs_license_manager.model_itcs_license_apply_code_wizard
+msgid "Apply ITCS License Renewal Code (internal)"
+msgstr "تطبيق رمز تجديد ترخيص ITCS (داخلي)"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_apply_code_wizard_form
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_form
+msgid "Apply Renewal Code"
+msgstr "تطبيق رمز التجديد"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__telegram_bot_token
+msgid ""
+"Bot token for the ITCS alert bot (separate from any patient-facing reminder "
+"bot). Alerts go to telegram_chat_id below."
+msgstr "رمز البوت الخاص ببوت تنبيهات ITCS (منفصل عن أي بوت تذكير موجّه للمرضى). تُرسل التنبيهات إلى telegram_chat_id أدناه."
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_apply_code_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__clinic_code
+msgid "Clinic Code"
+msgstr "رمز العيادة"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__clinic_name
+msgid "Clinic Name"
+msgstr "اسم العيادة"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__code
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: itcs_license_manager
+#: model:ir.model,name:itcs_license_manager.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__create_uid
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__create_uid
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__create_date
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__create_date
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__expiry_date
+msgid ""
+"Current license/AMC expiry date. Set automatically when a valid renewal code"
+" is applied — do not edit by hand."
+msgstr "تاريخ انتهاء الترخيص/عقد الصيانة الحالي. يُضبط تلقائياً عند تطبيق رمز تجديد صالح — لا تعدّله يدوياً."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__days_to_expiry
+msgid "Days To Expiry"
+msgstr "الأيام المتبقية للانتهاء"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__grace_days
+msgid ""
+"Days after expiry_date before the instance switches to read-only mode. Never"
+" a full lockout — see module description."
+msgstr "عدد الأيام بعد expiry_date قبل تحوّل النظام إلى وضع القراءة فقط. لا يتم القفل الكامل أبداً — راجع وصف الوحدة."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__display_name
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__display_name
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.model,name:itcs_license_manager.model_hr_employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__expiry_date
+msgid "Expiry Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__grace_days
+msgid "Grace Days"
+msgstr "أيام السماح"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields.selection,name:itcs_license_manager.selection__itcs_license__state__grace
+msgid "Grace period"
+msgstr "فترة السماح"
+
+#. module: itcs_license_manager
+#: model:res.groups,comment:itcs_license_manager.group_itcs_license_admin
+msgid ""
+"Grants access to ITCS's internal license/AMC tracking for this instance. "
+"Reserved for ITCS staff only."
+msgstr "يمنح الوصول إلى متابعة الترخيص/عقد الصيانة الداخلية لدى ITCS لهذا النظام. مخصص لموظفي ITCS فقط."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__clinic_name
+msgid ""
+"Human-readable clinic name, for your own reference only (e.g. 'Amal Medical "
+"Clinic 1'). Not encoded in renewal codes — only clinic_code is."
+msgstr "اسم العيادة المقروء، للرجوع إليه فقط (مثال: 'عيادة أمل الطبية 1'). لا يُضمَّن في رموز التجديد — فقط clinic_code."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__id
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__id
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__id
+msgid "ID"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.module.category,name:itcs_license_manager.module_category_itcs_internal
+msgid "ITCS Internal"
+msgstr "داخلي ITCS"
+
+#. module: itcs_license_manager
+#: model:ir.actions.act_window,name:itcs_license_manager.action_itcs_license
+#: model:ir.ui.menu,name:itcs_license_manager.menu_itcs_license_root
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_form
+msgid "ITCS License"
+msgstr "ترخيص ITCS"
+
+#. module: itcs_license_manager
+#: model:ir.model,name:itcs_license_manager.model_itcs_license
+msgid "ITCS License (internal — clinic staff must never see this model)"
+msgstr "ترخيص ITCS (داخلي — يجب ألا يرى موظفو العيادة هذا النموذج أبدًا)"
+
+#. module: itcs_license_manager
+#: model:res.groups,name:itcs_license_manager.group_itcs_license_admin
+msgid "ITCS License Administrator"
+msgstr "مسؤول تراخيص ITCS"
+
+#. module: itcs_license_manager
+#: model:ir.model,name:itcs_license_manager.model_itcs_license_renewal
+msgid "ITCS License Renewal Log (internal)"
+msgstr "سجل تجديد ترخيص ITCS (داخلي)"
+
+#. module: itcs_license_manager
+#: model:ir.actions.server,name:itcs_license_manager.ir_cron_itcs_license_check_ir_actions_server
+msgid "ITCS License: daily expiry check & alert"
+msgstr "ترخيص ITCS: فحص وتنبيه يومي لانتهاء الصلاحية"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_list
+msgid "ITCS Licenses"
+msgstr "تراخيص ITCS"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_form
+msgid "Instance"
+msgstr "النسخة"
+
+#. module: itcs_license_manager
+#: model:ir.module.category,description:itcs_license_manager.module_category_itcs_internal
+msgid "Internal ITCS tools, hidden from all clinic-facing roles."
+msgstr "أدوات ITCS الداخلية، مخفية عن جميع أدوار العيادة."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__last_alert_sent
+msgid "Last Alert Sent"
+msgstr "آخر تنبيه مُرسل"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__last_cap_alert_dentist
+msgid "Last Cap Alert Dentist"
+msgstr "آخر تنبيه لطبيب الأسنان بالحد الأقصى"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__last_cap_alert_patient
+msgid "Last Cap Alert Patient"
+msgstr "آخر مريض لتنبيه الحد"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__write_uid
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__write_uid
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__write_date
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__write_date
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_apply_code_wizard__license_id
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__license_id
+#: model:ir.ui.menu,name:itcs_license_manager.menu_itcs_license
+msgid "License"
+msgstr "الترخيص"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__max_dentists
+msgid ""
+"Max ACTIVE dentists (hr.employee, is_dentist=True, active) allowed under "
+"this plan. 0 = not enforced (unlimited)."
+msgstr "الحد الأقصى لأطباء الأسنان النشطين (hr.employee, is_dentist=True, active) المسموح به في هذه الخطة. 0 = غير مطبَّق (غير محدود)."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__max_patients
+msgid ""
+"Max ACTIVE patients (res.partner, is_patient=True, active) allowed under "
+"this plan. 0 = not enforced (unlimited)."
+msgstr "الحد الأقصى للمرضى النشطين (res.partner, is_patient=True, active) المسموح به في هذه الباقة. 0 = غير مطبق (غير محدود)."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__max_dentists
+msgid "Max Dentists"
+msgstr "الحد الأقصى لأطباء الأسنان"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__max_patients
+msgid "Max Patients"
+msgstr "الحد الأقصى للمرضى"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields.selection,name:itcs_license_manager.selection__itcs_license__plan__multi_branch
+msgid "Multi-Branch"
+msgstr "تعدد الفروع"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__new_expiry
+msgid "New Expiry"
+msgstr "تاريخ الانتهاء الجديد"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license_apply_code_wizard__code
+msgid "Paste the AFIA-... renewal code here."
+msgstr "الصق رمز التجديد AFIA-... هنا."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__plan
+msgid "Plan"
+msgstr "الخطة"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_form
+msgid "Plan / Capacity (dentists & patients)"
+msgstr "الباقة / السعة (أطباء الأسنان والمرضى)"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__plan
+msgid ""
+"Plan tier the clinic purchased. Informational + shown on the availability "
+"banners; only max_dentists/max_patients below are actually enforced."
+msgstr "فئة الباقة التي اشترتها العيادة. للعلم فقط وتظهر في شرائط التوفر؛ الحدود max_dentists/max_patients أدناه فقط هي المطبقة فعلياً."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_renewal__previous_expiry
+msgid "Previous Expiry"
+msgstr "تاريخ الانتهاء السابق"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields.selection,name:itcs_license_manager.selection__itcs_license__plan__professional
+msgid "Professional"
+msgstr "مهني"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields.selection,name:itcs_license_manager.selection__itcs_license__state__read_only
+msgid "Read-only"
+msgstr "قراءة فقط"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__renewal_ids
+msgid "Renewal"
+msgstr "التجديد"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_form
+msgid "Renewal History"
+msgstr "سجل التجديد"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields.selection,name:itcs_license_manager.selection__itcs_license__plan__starter
+msgid "Starter"
+msgstr "الأساسية"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__telegram_bot_token
+msgid "Telegram Bot Token"
+msgstr "رمز بوت Telegram"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license__telegram_chat_id
+msgid "Telegram Chat"
+msgstr "محادثة Telegram"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_form
+msgid "Telegram alerts to ITCS"
+msgstr "تنبيهات Telegram إلى ITCS"
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/itcs_license.py:0
+msgid ""
+"This clinic's plan allows %(max_allowed)s active %(kind)ss (a small buffer "
+"is already included). You're at %(current_count)s. Please contact ITCS to "
+"upgrade the plan before adding more."
+msgstr "تسمح باقة هذه العيادة بحد أقصى %(max_allowed)s من %(kind)s النشطين (مع هامش إضافي صغير مضمَّن مسبقاً). العدد الحالي لديك %(current_count)s. يرجى التواصل مع ITCS لترقية الباقة قبل إضافة المزيد."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__clinic_code
+msgid ""
+"Unique identifier for this clinic instance, agreed with ITCS at onboarding "
+"(e.g. AFIA-ALNOOR). Must match the clinic_code encoded in any renewal code "
+"applied here."
+msgstr "معرّف فريد لنسخة العيادة هذه، يُتفق عليه مع ITCS عند التفعيل (مثال: AFIA-ALNOOR). يجب أن يطابق clinic_code المضمّن في أي رمز تجديد يُطبَّق هنا."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license__telegram_chat_id
+msgid ""
+"Your (ITCS) personal or group Telegram chat ID that should receive expiry "
+"alerts for this clinic."
+msgstr "معرّف محادثة Telegram الشخصية أو الجماعية (لـ ITCS) التي ستستلم تنبيهات انتهاء الترخيص لهذه العيادة."

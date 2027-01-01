@@ -1,43 +1,37 @@
-# Translation for dental_allergy_guard - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_allergy_guard
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_allergy_guard
-#: model:ir.actions.act_window,name:dental_allergy_guard.action_allergy_substances
-#: model:ir.ui.menu,name:dental_allergy_guard.menu_allergy_substances
-msgid "Allergy Substances"
-msgstr "مواد الحساسية"
+#. odoo-python
+#: code:addons/dental_allergy_guard/models/prescription_guard.py:0
+msgid ""
+"%(patient)s is allergic to %(sub)s — \"%(med)s\" matches. Saving will be "
+"blocked unless an override reason is documented."
+msgstr "لدى %(patient)s حساسية من %(sub)s — ويتطابق ذلك مع \"%(med)s\". سيُمنع الحفظ ما لم يُوثَّق سبب التجاوز."
 
 #. module: dental_allergy_guard
-#: model:ir.model,name:dental_allergy_guard.model_dental_allergy_substance
-msgid "Allergy Substance (with cross-reactivity keywords)"
-msgstr "مادة الحساسية (مع كلمات التفاعل المتصالب)"
+#: model_terms:ir.ui.view,arch_db:dental_allergy_guard.dental_prescription_form_allergy_guard
+msgid "<strong>⚠ ALLERGY / CLINICAL ALERT: </strong>"
+msgstr "<strong>⚠ حساسية / تنبيه سريري: </strong>"
 
 #. module: dental_allergy_guard
-#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__keywords
-msgid "Match Keywords"
-msgstr "كلمات المطابقة"
-
-#. module: dental_allergy_guard
-#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__note
-msgid "Clinical Note"
-msgstr "ملاحظة سريرية"
-
-#. module: dental_allergy_guard
-#: model:ir.model,name:dental_allergy_guard.model_dental_patient_allergy
-msgid "Patient Allergy"
-msgstr "حساسية المريض"
-
-#. module: dental_allergy_guard
-#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_prescription__patient_allergy_summary
-msgid "Patient Allergies"
-msgstr "حساسيات المريض"
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__active
+msgid "Active"
+msgstr "نشط"
 
 #. module: dental_allergy_guard
 #: model:ir.model.fields,field_description:dental_allergy_guard.field_res_partner__allergy_ids
@@ -46,14 +40,136 @@ msgid "Allergies"
 msgstr "الحساسيات"
 
 #. module: dental_allergy_guard
-#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__substance_id
-msgid "Substance"
-msgstr "المادة"
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_prescription__allergy_override_reason
+msgid "Allergy Override Reason"
+msgstr "سبب تجاوز الحساسية"
 
 #. module: dental_allergy_guard
-#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__severity
-msgid "Severity"
-msgstr "الشدة"
+#: model_terms:ir.ui.view,arch_db:dental_allergy_guard.allergy_substance_view_form
+msgid "Allergy Substance"
+msgstr "مادة الحساسية"
+
+#. module: dental_allergy_guard
+#: model:ir.model,name:dental_allergy_guard.model_dental_allergy_substance
+msgid "Allergy Substance (with cross-reactivity keywords)"
+msgstr "مادة الحساسية (مع كلمات التفاعل المتصالب)"
+
+#. module: dental_allergy_guard
+#: model:ir.actions.act_window,name:dental_allergy_guard.action_allergy_substances
+#: model:ir.ui.menu,name:dental_allergy_guard.menu_allergy_substances
+msgid "Allergy Substances"
+msgstr "مواد الحساسية"
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_chlorhexidine
+msgid "Chlorhexidine"
+msgstr "كلورهيكسيدين"
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_clindamycin
+msgid "Clindamycin"
+msgstr "كليندامايسين"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__note
+msgid "Clinical Note"
+msgstr "ملاحظة سريرية"
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_codeine
+msgid "Codeine / Opioids"
+msgstr "الكوديين / الأفيونات"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,help:dental_allergy_guard.field_dental_allergy_substance__keywords
+msgid ""
+"Comma-separated names/brands/cross-reactive drugs, EN + AR. A prescription "
+"medicine matching ANY keyword triggers the hard stop for patients allergic "
+"to this substance."
+msgstr "أسماء/علامات تجارية/أدوية ذات تفاعل متصالب مفصولة بفواصل، بالإنجليزية والعربية. أي دواء في الوصفة الطبية يطابق أي كلمة مفتاحية يُفعّل التوقف الإلزامي للمرضى المصابين بحساسية من هذه المادة."
+
+#. module: dental_allergy_guard
+#: model:ir.model,name:dental_allergy_guard.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__create_uid
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__create_date
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_allergy_guard
+#: model:ir.model,name:dental_allergy_guard.model_dental_prescription
+msgid "Dental Prescription"
+msgstr "وصفة الأسنان"
+
+#. module: dental_allergy_guard
+#: model:ir.model,name:dental_allergy_guard.model_dental_prescription_lines
+msgid "Dental Prescription Line"
+msgstr "سطر الوصفة الطبية للأسنان"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__display_name
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,help:dental_allergy_guard.field_dental_prescription__allergy_override_reason
+msgid ""
+"Filling this allows saving DESPITE an allergy conflict (e.g. desensitisation"
+" completed, tolerance confirmed). The override is logged for audit."
+msgstr "ملء هذا الحقل يسمح بالحفظ رغم وجود تعارض مع الحساسية (مثلًا بعد اكتمال إزالة التحسس أو تأكيد التحمّل). يُسجَّل التجاوز للتدقيق."
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__id
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_iodine
+msgid "Iodine / Povidone"
+msgstr "اليود / البوفيدون"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__write_uid
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__write_date
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_latex
+msgid "Latex"
+msgstr "اللاتكس"
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_local_anesthetic
+msgid "Local anesthetics"
+msgstr "مخدّرات موضعية"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__keywords
+msgid "Match Keywords"
+msgstr "كلمات المطابقة"
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_metronidazole
+msgid "Metronidazole"
+msgstr "ميترونيدازول"
 
 #. module: dental_allergy_guard
 #: model:ir.model.fields.selection,name:dental_allergy_guard.selection__dental_patient_allergy__severity__mild
@@ -66,9 +182,39 @@ msgid "Moderate"
 msgstr "متوسطة"
 
 #. module: dental_allergy_guard
-#: model:ir.model.fields.selection,name:dental_allergy_guard.selection__dental_patient_allergy__severity__severe
-msgid "Severe"
-msgstr "شديدة"
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_nsaid
+msgid "NSAIDs / Aspirin"
+msgstr "مضادات الالتهاب غير الستيرويدية / الأسبرين"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_allergy_substance__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: dental_allergy_guard
+#: model_terms:ir.ui.view,arch_db:dental_allergy_guard.dental_prescription_form_allergy_guard
+msgid "Only fill to bypass the allergy hard stop — logged for audit"
+msgstr "املأ هذا الحقل فقط لتجاوز منع الحساسية الإلزامي — يُسجّل للتدقيق"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__partner_id
+msgid "Patient"
+msgstr "مريض"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_prescription__patient_allergy_summary
+msgid "Patient Allergies"
+msgstr "حساسيات المريض"
+
+#. module: dental_allergy_guard
+#: model:ir.model,name:dental_allergy_guard.model_dental_patient_allergy
+msgid "Patient Allergy"
+msgstr "حساسية المريض"
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_penicillin
+msgid "Penicillin"
+msgstr "بنسلين"
 
 #. module: dental_allergy_guard
 #: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__reaction
@@ -76,11 +222,70 @@ msgid "Reaction"
 msgstr "رد الفعل"
 
 #. module: dental_allergy_guard
-#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_prescription__allergy_override_reason
-msgid "Allergy Override Reason"
-msgstr "سبب تجاوز الحساسية"
+#: model:ir.model.fields.selection,name:dental_allergy_guard.selection__dental_patient_allergy__severity__severe
+msgid "Severe"
+msgstr "شديدة"
 
 #. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__severity
+msgid "Severity"
+msgstr "الشدة"
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,field_description:dental_allergy_guard.field_dental_patient_allergy__substance_id
+msgid "Substance"
+msgstr "المادة"
+
+#. module: dental_allergy_guard
+#: model:ir.model.constraint,message:dental_allergy_guard.constraint_dental_allergy_substance_name_uniq
+msgid "Substance already exists."
+msgstr "المادة موجودة مسبقًا."
+
+#. module: dental_allergy_guard
+#: model:dental.allergy.substance,name:dental_allergy_guard.substance_sulfa
+msgid "Sulfa drugs"
+msgstr "أدوية السلفا"
+
+#. module: dental_allergy_guard
+#: model:ir.model.constraint,message:dental_allergy_guard.constraint_dental_patient_allergy_partner_substance_uniq
+msgid "This allergy is already recorded for the patient."
+msgstr "هذه الحساسية مسجلة مسبقًا لهذا المريض."
+
+#. module: dental_allergy_guard
+#: model:ir.model.fields,help:dental_allergy_guard.field_dental_patient_allergy__reaction
+msgid "e.g. rash, anaphylaxis, swelling"
+msgstr "مثل: طفح جلدي، تأق، تورم"
+
+#. module: dental_allergy_guard
+#: model_terms:ir.ui.view,arch_db:dental_allergy_guard.allergy_substance_view_form
+msgid "penicillin,amoxicillin,augmentin,بنسلين"
+msgstr ""
+
+#. module: dental_allergy_guard
+#. odoo-python
 #: code:addons/dental_allergy_guard/models/prescription_guard.py:0
 msgid "⚠ ALLERGY CONFLICT"
-msgstr "⚠ تعارض حساسية"
+msgstr "⚠ تعارض مع الحساسية"
+
+#. module: dental_allergy_guard
+#. odoo-python
+#: code:addons/dental_allergy_guard/models/prescription_guard.py:0
+msgid ""
+"⚠ ALLERGY OVERRIDE by %(user)s — conflicts:\n"
+"%(detail)s\n"
+"Reason: %(reason)s"
+msgstr "⚠ تجاوز تحذير الحساسية بواسطة %(user)s — التعارضات:\n%(detail)s\nالسبب: %(reason)s"
+
+#. module: dental_allergy_guard
+#. odoo-python
+#: code:addons/dental_allergy_guard/models/prescription_guard.py:0
+msgid ""
+"⛔ ALLERGY HARD STOP — %(patient)s\n"
+"\n"
+"The prescription contains medicine(s) matching recorded allergies:\n"
+"%(detail)s\n"
+"\n"
+"Remove the medicine or, if clinically justified, fill \"Allergy Override Reason\" (logged for audit).\n"
+"\n"
+"توقف! الوصفة تحتوي دواءً يتعارض مع حساسية مسجلة لدى المريض. احذف الدواء أو وثّق سبب التجاوز."
+msgstr "⛔ توقف إلزامي بسبب الحساسية — %(patient)s\n\nتحتوي الوصفة الطبية على دواء (أو أدوية) يطابق حساسية مسجلة:\n%(detail)s\n\nاحذف الدواء أو، إذا كان هناك مبرر سريري، املأ حقل \"سبب تجاوز الحساسية\" (يُسجَّل للتدقيق).\n\nتوقف! الوصفة تحتوي دواءً يتعارض مع حساسية مسجلة لدى المريض. احذف الدواء أو وثّق سبب التجاوز."

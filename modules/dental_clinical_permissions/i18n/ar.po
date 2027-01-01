@@ -1,14 +1,484 @@
-# Translation for dental_clinical_permissions - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_clinical_permissions
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_clinical_permissions
-#: model:res.groups,name:dental_clinical_permissions.group_clinic_hygienist
-msgid "Clinic Hygienist"
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid " An invitation email has been sent to %s."
+msgstr " تم إرسال بريد دعوة إلى %s."
+
+#. module: dental_clinical_permissions
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid " No invitation was sent — set a password for them manually."
+msgstr " لم تُرسل أي دعوة — عيّن كلمة مرور لهم يدوياً."
+
+#. module: dental_clinical_permissions
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid "A user with the login \"%s\" already exists."
+msgstr "يوجد بالفعل مستخدم باسم الدخول \"%s\"."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.actions.act_window,name:dental_clinical_permissions.action_clinic_user_wizard
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_user_wizard_form
+msgid "Add Staff User"
+msgstr "إضافة مستخدم من الموظفين"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_user_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__clinic_user_wizard__role__admin
+msgid "Clinic Administrator"
+msgstr "مدير العيادة"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_res_users__clinic_role_label
+msgid "Clinic Role"
+msgstr "الدور في العيادة"
+
+#. module: dental_clinical_permissions
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid ""
+"Could not find the security group for role \"%s\" (%s). Please check with "
+"your administrator before continuing."
+msgstr "تعذّر العثور على مجموعة الصلاحيات للدور \"%s\" (%s). يرجى مراجعة المسؤول قبل المتابعة."
+
+#. module: dental_clinical_permissions
+#: model:ir.model,name:dental_clinical_permissions.model_clinic_user_wizard
+msgid "Create Clinic Staff User"
+msgstr "إنشاء مستخدم من موظفي العيادة"
+
+#. module: dental_clinical_permissions
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_user_wizard_form
+msgid "Create User"
+msgstr "إنشاء مستخدم"
+
+#. module: dental_clinical_permissions
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_user_wizard_form
+msgid ""
+"Create a login for a new clinic staff member. Each role\n"
+"                        includes everything the one above it can do — hover the\n"
+"                        Role label for what each one covers."
+msgstr "أنشئ حساب دخول لموظف جديد في العيادة. كل دور\n                        يشمل كل ما يستطيع الدور الذي فوقه فعله — مرّر المؤشر على\n                        تسمية الدور لمعرفة ما يغطيه كل دور."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__dob
+msgid "Date of Birth"
+msgstr "تاريخ الميلاد"
+
+#. module: dental_clinical_permissions
+#: model:ir.actions.server,name:dental_clinical_permissions.ir_cron_reapply_access_overrides_ir_actions_server
+msgid "Dental Clinical Permissions: re-apply ACL overrides"
+msgstr "الصلاحيات السريرية للأسنان: إعادة تطبيق تجاوزات صلاحيات الوصول"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__clinic_user_wizard__role__dentist
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__clinic_user_wizard__role__dentist_admin
+msgid "Dentist (also manages the clinic)"
+msgstr "طبيب أسنان (يدير العيادة أيضاً)"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__doctor_age
+msgid "Doctor Age"
+msgstr "عمر الطبيب"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_clinic_user_wizard__role
+msgid ""
+"Each role includes everything the one above it can do.\n"
+"\n"
+"Receptionist — appointments, patients, billing, lab orders.\n"
+"Hygienist — the above, plus charting and periodontal exams.\n"
+"Dentist — the above, plus prescriptions, clinical notes and treatment plans.\n"
+"Dentist (also manages the clinic) — a dentist who also gets clinic Configuration. Choose this for the owner-dentist of a small practice.\n"
+"Clinic Administrator — full access, including staff accounts and reports."
+msgstr "يشمل كل دور جميع صلاحيات الدور الذي يسبقه.\n\nموظف الاستقبال — المواعيد، المرضى، الفوترة، طلبات المختبر.\nأخصائي صحة الفم — ما سبق، إضافة إلى مخطط الأسنان وفحوصات اللثة.\nطبيب الأسنان — ما سبق، إضافة إلى الوصفات الطبية والملاحظات السريرية وخطط العلاج.\nطبيب الأسنان (يدير العيادة أيضاً) — طبيب أسنان يحصل أيضاً على إعدادات العيادة. اختر هذا الدور للطبيب المالك في عيادة صغيرة.\nمدير العيادة — صلاحيات كاملة، بما فيها حسابات الموظفين والتقارير."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__login
+msgid "Email / Username"
+msgstr "البريد الإلكتروني / اسم المستخدم"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__hr_employee_public__sex__female
+msgid "Female"
+msgstr "أنثى"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__name
+msgid "Full Name"
+msgstr "الاسم الكامل"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__clinic_user_wizard__role__hygienist
+msgid "Hygienist"
 msgstr "أخصائي صحة الفم"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__message_has_error
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_clinic_user_wizard__send_invite
+msgid ""
+"If enabled, the new staff member receives an email to set their own "
+"password. If disabled, you will need to set a password for them manually "
+"afterwards."
+msgstr "عند التفعيل، يتلقى الموظف الجديد بريدًا إلكترونيًا لتعيين كلمة المرور الخاصة به. عند التعطيل، ستحتاج إلى تعيين كلمة مرور له يدويًا لاحقًا."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__is_dentist
+msgid "Is Dentist"
+msgstr "طبيب أسنان"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__job_position
+msgid "Job Position"
+msgstr "المسمى الوظيفي"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__employee_id
+msgid "Link to Employee Record"
+msgstr "ربط بسجل الموظف"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_clinic_user_wizard__capacity_info
+msgid ""
+"Live dentist-seat usage against the clinic's ITCS license plan. Only "
+"shown/enforced for the Clinic Dentist role — see itcs_license_manager for "
+"what this counts."
+msgstr "الاستخدام الحالي لمقاعد أطباء الأسنان مقابل خطة ترخيص ITCS للعيادة. يُعرض ويُطبَّق فقط لدور طبيب أسنان العيادة — راجع itcs_license_manager لمعرفة ما يتم احتسابه."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__hr_employee_public__sex__male
+msgid "Male"
+msgstr "ذكر"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_clinic_user_wizard__employee_id
+msgid "Optional: attach this login to an existing employee/dentist record."
+msgstr "اختياري: اربط حساب الدخول هذا بسجل موظف/طبيب أسنان موجود."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__hr_employee_public__sex__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__capacity_info
+msgid "Plan Capacity"
+msgstr "سعة الخطة"
+
+#. module: dental_clinical_permissions
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid "Please enter a valid email address for the login."
+msgstr "يرجى إدخال بريد إلكتروني صالح لتسجيل الدخول."
+
+#. module: dental_clinical_permissions
+#: model:ir.model,name:dental_clinical_permissions.model_hr_employee_public
+msgid "Public Employee"
+msgstr "موظف في القطاع العام"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields.selection,name:dental_clinical_permissions.selection__clinic_user_wizard__role__receptionist
+msgid "Receptionist"
+msgstr "موظف الاستقبال"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__reg_no
+msgid "Registration No."
+msgstr "رقم التسجيل"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__role
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_staff_list
+msgid "Role"
+msgstr "الدور"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_clinic_user_wizard__send_invite
+msgid "Send invitation email"
+msgstr "إرسال بريد دعوة"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__sex
+msgid "Sex"
+msgstr "الجنس"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_hr_employee_public__specialised_in_id
+msgid "Specialisation"
+msgstr "التخصص"
+
+#. module: dental_clinical_permissions
+#: model:ir.actions.act_window,name:dental_clinical_permissions.action_clinic_staff_list
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_staff_list
+msgid "Staff"
+msgstr "الموظفون"
+
+#. module: dental_clinical_permissions
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid "Staff account created for %s."
+msgstr "تم إنشاء حساب موظف لـ %s."
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_clinic_user_wizard__login
+msgid ""
+"Used as the login and, if an invitation is sent, the address it is sent to."
+msgstr "يُستخدم لتسجيل الدخول، وإذا أُرسلت دعوة فهو العنوان الذي تُرسل إليه."
+
+#. module: dental_clinical_permissions
+#: model:ir.model,name:dental_clinical_permissions.model_res_users
+msgid "User"
+msgstr "المستخدم"
+
+#. module: dental_clinical_permissions
+#. odoo-python
+#: code:addons/dental_clinical_permissions/wizards/clinic_user_wizard.py:0
+msgid "User Created"
+msgstr "تم إنشاء المستخدم"
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,field_description:dental_clinical_permissions.field_xray_report__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_xray_report__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: dental_clinical_permissions
+#: model:ir.model.fields,help:dental_clinical_permissions.field_res_users__clinic_role_label
+msgid ""
+"Which of the 4 Afia Clinic staff roles this login belongs to, for display on"
+" the Staff list. Not stored — computed live from group membership, same "
+"groups the Add Staff User wizard assigns."
+msgstr "أيّ من أدوار موظفي Afia Clinic الأربعة ينتمي إليه حساب الدخول هذا، للعرض في قائمة الموظفين. غير مخزَّن — يُحسب مباشرة من عضوية المجموعات، وهي نفس المجموعات التي يعيّنها معالج إضافة مستخدم موظف."
+
+#. module: dental_clinical_permissions
+#: model:ir.model,name:dental_clinical_permissions.model_xray_report
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.xray_report_view_form
+msgid "X-Ray Report"
+msgstr "تقرير الأشعة"
+
+#. module: dental_clinical_permissions
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_user_wizard_form
+msgid "e.g. Sara Kareem"
+msgstr "مثال: سارة كريم"
+
+#. module: dental_clinical_permissions
+#: model_terms:ir.ui.view,arch_db:dental_clinical_permissions.view_clinic_user_wizard_form
+msgid "e.g. sara@yourclinic.com"
+msgstr "مثال: sara@yourclinic.com"

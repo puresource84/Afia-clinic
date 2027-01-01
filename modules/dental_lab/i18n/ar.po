@@ -1,17 +1,89 @@
-# Translation for dental_lab - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_lab
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_lab
-#: model:ir.ui.menu,name:dental_lab.menu_dental_lab
-msgid "Lab Orders"
-msgstr "طلبات المختبر"
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__aligner
+msgid "Aligner / Retainer"
+msgstr "مقوّم شفاف / مثبّت"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__appointment_id
+msgid "Appointment"
+msgstr "موعد"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__bridge
+msgid "Bridge"
+msgstr "جسر"
+
+#. module: dental_lab
+#: model_terms:ir.ui.view,arch_db:dental_lab.view_lab_order_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__crown
+msgid "Crown"
+msgstr "تاج"
 
 #. module: dental_lab
 #: model:ir.model,name:dental_lab.model_dental_lab_order
@@ -19,14 +91,136 @@ msgid "Dental Lab Work Order"
 msgstr "أمر عمل مختبر الأسنان"
 
 #. module: dental_lab
-#: model_terms:ir.ui.view,arch_db:dental_lab.view_lab_order_form
-msgid "Send to Lab"
-msgstr "إرسال إلى المختبر"
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__dentist_id
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__denture
+msgid "Denture"
+msgstr "طقم أسنان"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__state__fitted
+msgid "Fitted"
+msgstr "تم التركيب"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__message_has_error
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__implant
+msgid "Implant Component"
+msgstr "مكوّن الزرعة"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__state__in_progress
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__lab_contact
+msgid "Lab Contact No."
+msgstr "رقم التواصل مع المختبر"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__cost
+msgid "Lab Cost"
+msgstr "تكلفة المختبر"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__instructions
+msgid "Lab Instructions"
+msgstr "تعليمات المختبر"
+
+#. module: dental_lab
+#: model:ir.actions.act_window,name:dental_lab.action_lab_order
+#: model:ir.ui.menu,name:dental_lab.menu_dental_lab
+msgid "Lab Orders"
+msgstr "طلبات المختبر"
 
 #. module: dental_lab
 #: model_terms:ir.ui.view,arch_db:dental_lab.view_lab_order_form
-msgid "Mark Received"
-msgstr "تحديد كمُستلَم"
+msgid "Lab instructions..."
+msgstr "تعليمات المختبر..."
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__lab_name
+msgid "Laboratory Name"
+msgstr "اسم المختبر"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__write_date
+msgid "Last Updated on"
+msgstr ""
 
 #. module: dental_lab
 #: model_terms:ir.ui.view,arch_db:dental_lab.view_lab_order_form
@@ -35,56 +229,8 @@ msgstr "تحديد كمُركَّب"
 
 #. module: dental_lab
 #: model_terms:ir.ui.view,arch_db:dental_lab.view_lab_order_form
-msgid "Cancel"
-msgstr "إلغاء"
-
-#. module: dental_lab
-#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__name
-msgid "Order No."
-msgstr "رقم الطلب"
-
-#. module: dental_lab
-#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__lab_name
-msgid "Laboratory Name"
-msgstr "اسم المختبر"
-
-#. module: dental_lab
-#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__lab_contact
-msgid "Lab Contact No."
-msgstr "رقم التواصل مع المختبر"
-
-#. module: dental_lab
-msgid "Crown"
-msgstr "تاج"
-
-#. module: dental_lab
-msgid "Bridge"
-msgstr "جسر"
-
-#. module: dental_lab
-msgid "Veneer"
-msgstr "قشرة تجميلية"
-
-#. module: dental_lab
-msgid "Denture"
-msgstr "طقم أسنان"
-
-#. module: dental_lab
-msgid "Implant Component"
-msgstr "مكوّن زراعة الأسنان"
-
-#. module: dental_lab
-msgid "Aligner / Retainer"
-msgstr "مصفف / مثبّت أسنان"
-
-#. module: dental_lab
-msgid "Other"
-msgstr "أخرى"
-
-#. module: dental_lab
-#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__tooth_ids
-msgid "Teeth"
-msgstr "الأسنان"
+msgid "Mark Received"
+msgstr "تحديد كمُستلَم"
 
 #. module: dental_lab
 #: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__material
@@ -92,40 +238,160 @@ msgid "Material / Alloy"
 msgstr "المادة / السبيكة"
 
 #. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__order_date
+msgid "Order Date"
+msgstr "تاريخ الطلب"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__name
+msgid "Order No."
+msgstr "رقم الطلب"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__patient_id
+msgid "Patient"
+msgstr "مريض"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__state__received
+msgid "Received"
+msgstr "مستلم"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__received_date
+msgid "Received Date"
+msgstr "تاريخ الاستلام"
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: dental_lab
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_lab
+#: model_terms:ir.ui.view,arch_db:dental_lab.view_lab_order_form
+msgid "Send to Lab"
+msgstr "إرسال إلى المختبر"
+
+#. module: dental_lab
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__state__sent
+msgid "Sent to Lab"
+msgstr "أُرسل إلى المختبر"
+
+#. module: dental_lab
 #: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__shade
 msgid "Shade"
 msgstr "درجة اللون"
 
 #. module: dental_lab
-#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__cost
-msgid "Lab Cost"
-msgstr "تكلفة المختبر"
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__state
+msgid "State"
+msgstr "الحالة"
 
 #. module: dental_lab
-msgid "Draft"
-msgstr "مسودة"
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
 
 #. module: dental_lab
-msgid "Sent to Lab"
-msgstr "أُرسل إلى المختبر"
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__tooth_ids
+msgid "Teeth"
+msgstr "الأسنان"
 
 #. module: dental_lab
-msgid "In Progress"
-msgstr "قيد التنفيذ"
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
 
 #. module: dental_lab
-msgid "Received"
-msgstr "تم الاستلام"
+#: model:ir.model.fields.selection,name:dental_lab.selection__dental_lab_order__work_type__veneer
+msgid "Veneer"
+msgstr "قشرة تجميلية"
 
 #. module: dental_lab
-msgid "Fitted"
-msgstr "تم التركيب"
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__website_message_ids
+msgid "Website Messages"
+msgstr ""
 
 #. module: dental_lab
-msgid "Cancelled"
-msgstr "ملغى"
+#: model:ir.model.fields,help:dental_lab.field_dental_lab_order__website_message_ids
+msgid "Website communication history"
+msgstr ""
 
 #. module: dental_lab
-#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__instructions
-msgid "Lab Instructions"
-msgstr "تعليمات المختبر"
+#: model:ir.model.fields,field_description:dental_lab.field_dental_lab_order__work_type
+msgid "Work Type"
+msgstr "نوع العمل"

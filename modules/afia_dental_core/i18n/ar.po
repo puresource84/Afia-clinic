@@ -1,690 +1,681 @@
-# Translation of Afia Dental Clinic (afia_dental_core).
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* afia_dental_core
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:13+0000\n"
+"PO-Revision-Date: 2027-01-01 13:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-
-#. module: afia_dental_core
-msgid "A user with this login already exists."
-msgstr "يوجد مستخدم بهذا الاسم مسبقاً."
-
-#. module: afia_dental_core
-msgid "Access Groups"
-msgstr "مجموعات الصلاحيات"
-
-#. module: afia_dental_core
-msgid "After Food"
-msgstr "بعد الطعام"
-
-#. module: afia_dental_core
-msgid "Afternoon"
-msgstr "بعد الظهر"
-
-#. module: afia_dental_core
-msgid "Age"
-msgstr "العمر"
-
-#. module: afia_dental_core
-msgid "Answer"
-msgstr "الإجابة"
-
-#. module: afia_dental_core
-msgid "Appointment"
-msgstr "الموعد"
-
-#. module: afia_dental_core
-msgid "Appointment No."
-msgstr "رقم الموعد"
-
-#. module: afia_dental_core
-msgid "Appointments"
-msgstr "المواعيد"
-
-#. module: afia_dental_core
-msgid "Available Times"
-msgstr "الأوقات المتاحة"
-
-#. module: afia_dental_core
-msgid "Balance Due"
-msgstr "الرصيد المستحق"
-
-#. module: afia_dental_core
-msgid "Before Food"
-msgstr "قبل الطعام"
-
-#. module: afia_dental_core
-msgid "Booking Time"
-msgstr "وقت الحجز"
-
-#. module: afia_dental_core
-msgid "Calendar Entry"
-msgstr "إدخال التقويم"
-
-#. module: afia_dental_core
-msgid "Cancel"
-msgstr "إلغاء"
-
-#. module: afia_dental_core
-msgid "Cancelled"
-msgstr "ملغى"
-
-#. module: afia_dental_core
-msgid "Capsules"
-msgstr "كبسولات"
-
-#. module: afia_dental_core
-msgid "Category"
-msgstr "الفئة"
-
-#. module: afia_dental_core
-msgid "Cavity"
-msgstr "تسوس"
-
-#. module: afia_dental_core
-msgid "Choose a different dentist when referring the patient onward."
-msgstr "اختر طبيب أسنان آخر عند إحالة المريض."
-
-#. module: afia_dental_core
-msgid "Clinic"
-msgstr "العيادة"
-
-#. module: afia_dental_core
-msgid "Close"
-msgstr "إغلاق"
-
-#. module: afia_dental_core
-msgid "Confirm"
-msgstr "تأكيد"
-
-#. module: afia_dental_core
-msgid "Confirmed"
-msgstr "مؤكد"
-
-#. module: afia_dental_core
-msgid "Cost"
-msgstr "التكلفة"
-
-#. module: afia_dental_core
-msgid "Create Invoice(s)"
-msgstr "إنشاء فاتورة (فواتير)"
-
-#. module: afia_dental_core
-msgid "Date"
-msgstr "التاريخ"
-
-#. module: afia_dental_core
-msgid "Date of Birth"
-msgstr "تاريخ الميلاد"
-
-#. module: afia_dental_core
-msgid "Day"
-msgstr "اليوم"
-
-#. module: afia_dental_core
-msgid "Dentist"
-msgstr "طبيب الأسنان"
-
-#. module: afia_dental_core
-msgid "Designation"
-msgstr "المسمى الوظيفي"
-
-#. module: afia_dental_core
-msgid "Doctor"
-msgstr "الطبيب"
-
-#. module: afia_dental_core
-msgid "Done"
-msgstr "منجز"
-
-#. module: afia_dental_core
-msgid "Dosage Strength"
-msgstr "قوة الجرعة"
-
-#. module: afia_dental_core
-msgid "Draft"
-msgstr "مسودة"
-
-#. module: afia_dental_core
-msgid "Duration (hours)"
-msgstr "المدة (ساعات)"
-
-#. module: afia_dental_core
-msgid "Email is preferred. Falls back to mobile number if the"
-msgstr "يفضل البريد الإلكتروني. يتم الرجوع لرقم الجوال إذا لم يتوفر"
-
-#. module: afia_dental_core
-msgid "End"
-msgstr "النهاية"
-
-#. module: afia_dental_core
-msgid "End Time"
-msgstr "وقت الانتهاء"
-
-#. module: afia_dental_core
-msgid "Evening"
-msgstr "المساء"
-
-#. module: afia_dental_core
-msgid "Expected chair time for this appointment."
-msgstr "الوقت المتوقع لهذا الموعد على الكرسي."
-
-#. module: afia_dental_core
-msgid "Female"
-msgstr "أنثى"
-
-#. module: afia_dental_core
-msgid "Filename"
-msgstr "اسم الملف"
-
-#. module: afia_dental_core
-msgid "Filled"
-msgstr "محشو"
-
-#. module: afia_dental_core
-msgid "Frequency"
-msgstr "التكرار"
-
-#. module: afia_dental_core
-msgid "Gender"
-msgstr "الجنس"
-
-#. module: afia_dental_core
-msgid "Generic Name"
-msgstr "الاسم العلمي"
-
-#. module: afia_dental_core
-msgid "Grant Access"
-msgstr "منح الصلاحية"
-
-#. module: afia_dental_core
-msgid "Grant System Access"
-msgstr "منح صلاحية الدخول للنظام"
-
-#. module: afia_dental_core
-msgid "Group By"
-msgstr "تجميع حسب"
-
-#. module: afia_dental_core
-msgid "Healthy"
-msgstr "سليم"
-
-#. module: afia_dental_core
-msgid "In Progress"
-msgstr "قيد التنفيذ"
-
-#. module: afia_dental_core
-msgid "Injections"
-msgstr "حقن"
-
-#. module: afia_dental_core
-msgid "Invoice Total"
-msgstr "إجمالي الفاتورة"
-
-#. module: afia_dental_core
-msgid "Invoiced"
-msgstr "تمت الفوترة"
-
-#. module: afia_dental_core
-msgid "Is Medicine"
-msgstr "دواء"
-
-#. module: afia_dental_core
-msgid "Is a Dentist"
-msgstr "طبيب أسنان"
-
-#. module: afia_dental_core
-msgid "Is a Patient"
-msgstr "مريض"
-
-#. module: afia_dental_core
-msgid "Linked Odoo Calendar entry, kept in sync automatically so"
-msgstr "إدخال تقويم أودو المرتبط، ويتم مزامنته تلقائياً بحيث"
-
-#. module: afia_dental_core
-msgid "Liquid"
-msgstr "سائل"
-
-#. module: afia_dental_core
-msgid "Login"
-msgstr "اسم الدخول"
-
-#. module: afia_dental_core
-msgid "Male"
-msgstr "ذكر"
-
-#. module: afia_dental_core
-msgid "Mark Done"
-msgstr "وضع علامة منجز"
-
-#. module: afia_dental_core
-msgid "Mark Prescribed"
-msgstr "وضع علامة موصوف"
-
-#. module: afia_dental_core
-msgid "Medical Questionnaire"
-msgstr "الاستبيان الطبي"
-
-#. module: afia_dental_core
-msgid "Medicament"
-msgstr "الدواء"
-
-#. module: afia_dental_core
-msgid "Medicine Distributor"
-msgstr "موزع الدواء"
-
-#. module: afia_dental_core
-msgid "Medicines"
-msgstr "الأدوية"
-
-#. module: afia_dental_core
-msgid "Missing"
-msgstr "مفقود"
-
-#. module: afia_dental_core
-msgid "Mobile"
-msgstr "الجوال"
-
-#. module: afia_dental_core
-msgid "Morning"
-msgstr "الصباح"
-
-#. module: afia_dental_core
-msgid "New"
-msgstr "جديد"
-
-#. module: afia_dental_core
-msgid "Next Appointment Date"
-msgstr "تاريخ الموعد القادم"
-
-#. module: afia_dental_core
-msgid "Night"
-msgstr "الليل"
-
-#. module: afia_dental_core
-msgid "No"
-msgstr "لا"
-
-#. module: afia_dental_core
-msgid "Normal"
-msgstr "طبيعي"
-
-#. module: afia_dental_core
-msgid "Notes"
-msgstr "ملاحظات"
-
-#. module: afia_dental_core
-msgid "Only confirmed appointments can be started."
-msgstr "يمكن بدء المواعيد المؤكدة فقط."
-
-#. module: afia_dental_core
-msgid "Patient"
-msgstr "المريض"
-
-#. module: afia_dental_core
-msgid "Patient Category"
-msgstr "فئة المريض"
-
-#. module: afia_dental_core
-msgid "Patient Details"
-msgstr "تفاصيل المريض"
-
-#. module: afia_dental_core
-msgid "Patient Name"
-msgstr "اسم المريض"
-
-#. module: afia_dental_core
-msgid "Patient No."
-msgstr "رقم المريض"
-
-#. module: afia_dental_core
-msgid "Patient Payments"
-msgstr "مدفوعات المريض"
-
-#. module: afia_dental_core
-msgid "Patient Signature"
-msgstr "توقيع المريض"
-
-#. module: afia_dental_core
-msgid "Payments"
-msgstr "المدفوعات"
-
-#. module: afia_dental_core
-msgid "Prescribed"
-msgstr "موصوف"
-
-#. module: afia_dental_core
-msgid "Prescribed Doctor"
-msgstr "الطبيب الواصف"
-
-#. module: afia_dental_core
-msgid "Prescription"
-msgstr "الوصفة الطبية"
-
-#. module: afia_dental_core
-msgid "Prescription Invoice"
-msgstr "فاتورة الوصفة الطبية"
-
-#. module: afia_dental_core
-msgid "Prescriptions"
-msgstr "الوصفات الطبية"
-
-#. module: afia_dental_core
-msgid "Print"
-msgstr "طباعة"
-
-#. module: afia_dental_core
-msgid "Provide an email or mobile number to use as the login."
-msgstr "أدخل بريداً إلكترونياً أو رقم جوال لاستخدامه كاسم دخول."
-
-#. module: afia_dental_core
-msgid "Purpose"
-msgstr "الغرض"
-
-#. module: afia_dental_core
-msgid "Question"
-msgstr "السؤال"
-
-#. module: afia_dental_core
-msgid "Receptionist"
-msgstr "موظف الاستقبال"
-
-#. module: afia_dental_core
-msgid "Referred Dentist"
-msgstr "طبيب الأسنان المحال إليه"
-
-#. module: afia_dental_core
-msgid "Register No."
-msgstr "رقم السجل"
-
-#. module: afia_dental_core
-msgid "Related Invoice"
-msgstr "الفاتورة المرتبطة"
-
-#. module: afia_dental_core
-msgid "Responsible"
-msgstr "المسؤول"
-
-#. module: afia_dental_core
-msgid "Responsible Name"
-msgstr "اسم المسؤول"
-
-#. module: afia_dental_core
-msgid "Returning"
-msgstr "مراجع سابق"
-
-#. module: afia_dental_core
-msgid "Revoke Access"
-msgstr "إلغاء الصلاحية"
-
-#. module: afia_dental_core
-msgid "Scan Image"
-msgstr "صورة ممسوحة ضوئياً"
-
-#. module: afia_dental_core
-msgid "Select a treatment before invoicing."
-msgstr "اختر علاجاً قبل إصدار الفاتورة."
-
-#. module: afia_dental_core
-msgid "Selected Teeth"
-msgstr "الأسنان المحددة"
-
-#. module: afia_dental_core
-msgid "Sequence No"
-msgstr "الرقم التسلسلي"
-
-#. module: afia_dental_core
-msgid "Sex"
-msgstr "الجنس"
-
-#. module: afia_dental_core
-msgid "Shift Type"
-msgstr "نوع الوردية"
-
-#. module: afia_dental_core
-msgid "Show All"
-msgstr "عرض الكل"
-
-#. module: afia_dental_core
-msgid "Specialised In"
-msgstr "التخصص في"
-
-#. module: afia_dental_core
-msgid "Start"
-msgstr "البدء"
-
-#. module: afia_dental_core
-msgid "Start Time"
-msgstr "وقت البدء"
-
-#. module: afia_dental_core
-msgid "Status"
-msgstr "الحالة"
-
-#. module: afia_dental_core
-msgid "System Access Granted"
-msgstr "تم منح صلاحية الدخول للنظام"
-
-#. module: afia_dental_core
-msgid "Tablets"
-msgstr "أقراص"
-
-#. module: afia_dental_core
-msgid "Teeth Affected"
-msgstr "الأسنان المتأثرة"
-
-#. module: afia_dental_core
-msgid "Teeth Chart (legacy)"
-msgstr "مخطط الأسنان (قديم)"
-
-#. module: afia_dental_core
-msgid "Time Shifts"
-msgstr "الورديات الزمنية"
-
-#. module: afia_dental_core
-msgid "Today"
-msgstr "اليوم"
-
-#. module: afia_dental_core
-msgid "Tooth 1"
-msgstr "السن رقم 1"
-
-#. module: afia_dental_core
-msgid "Tooth 10"
-msgstr "السن رقم 10"
-
-#. module: afia_dental_core
-msgid "Tooth 11"
-msgstr "السن رقم 11"
-
-#. module: afia_dental_core
-msgid "Tooth 12"
-msgstr "السن رقم 12"
-
-#. module: afia_dental_core
-msgid "Tooth 13"
-msgstr "السن رقم 13"
-
-#. module: afia_dental_core
-msgid "Tooth 14"
-msgstr "السن رقم 14"
-
-#. module: afia_dental_core
-msgid "Tooth 15"
-msgstr "السن رقم 15"
-
-#. module: afia_dental_core
-msgid "Tooth 16"
-msgstr "السن رقم 16"
-
-#. module: afia_dental_core
-msgid "Tooth 17"
-msgstr "السن رقم 17"
-
-#. module: afia_dental_core
-msgid "Tooth 18"
-msgstr "السن رقم 18"
-
-#. module: afia_dental_core
-msgid "Tooth 19"
-msgstr "السن رقم 19"
-
-#. module: afia_dental_core
-msgid "Tooth 2"
-msgstr "السن رقم 2"
-
-#. module: afia_dental_core
-msgid "Tooth 20"
-msgstr "السن رقم 20"
-
-#. module: afia_dental_core
-msgid "Tooth 21"
-msgstr "السن رقم 21"
-
-#. module: afia_dental_core
-msgid "Tooth 22"
-msgstr "السن رقم 22"
-
-#. module: afia_dental_core
-msgid "Tooth 23"
-msgstr "السن رقم 23"
-
-#. module: afia_dental_core
-msgid "Tooth 24"
-msgstr "السن رقم 24"
-
-#. module: afia_dental_core
-msgid "Tooth 25"
-msgstr "السن رقم 25"
-
-#. module: afia_dental_core
-msgid "Tooth 26"
-msgstr "السن رقم 26"
-
-#. module: afia_dental_core
-msgid "Tooth 27"
-msgstr "السن رقم 27"
-
-#. module: afia_dental_core
-msgid "Tooth 28"
-msgstr "السن رقم 28"
-
-#. module: afia_dental_core
-msgid "Tooth 29"
-msgstr "السن رقم 29"
-
-#. module: afia_dental_core
-msgid "Tooth 3"
-msgstr "السن رقم 3"
-
-#. module: afia_dental_core
-msgid "Tooth 30"
-msgstr "السن رقم 30"
-
-#. module: afia_dental_core
-msgid "Tooth 31"
-msgstr "السن رقم 31"
-
-#. module: afia_dental_core
-msgid "Tooth 32"
-msgstr "السن رقم 32"
-
-#. module: afia_dental_core
-msgid "Tooth 4"
-msgstr "السن رقم 4"
-
-#. module: afia_dental_core
-msgid "Tooth 5"
-msgstr "السن رقم 5"
-
-#. module: afia_dental_core
-msgid "Tooth 6"
-msgstr "السن رقم 6"
-
-#. module: afia_dental_core
-msgid "Tooth 7"
-msgstr "السن رقم 7"
-
-#. module: afia_dental_core
-msgid "Tooth 8"
-msgstr "السن رقم 8"
-
-#. module: afia_dental_core
-msgid "Tooth 9"
-msgstr "السن رقم 9"
-
-#. module: afia_dental_core
-msgid "Tooth Number"
-msgstr "رقم السن"
-
-#. module: afia_dental_core
-msgid "Treatment"
-msgstr "العلاج"
-
-#. module: afia_dental_core
-msgid "Treatment & Prescription Invoices"
-msgstr "فواتير العلاج والوصفات الطبية"
-
-#. module: afia_dental_core
-msgid "Treatment Cost"
-msgstr "تكلفة العلاج"
-
-#. module: afia_dental_core
-msgid "Treatment Done"
-msgstr "العلاج منجز"
-
-#. module: afia_dental_core
-msgid "Treatment Invoice"
-msgstr "فاتورة العلاج"
-
-#. module: afia_dental_core
-msgid "Treatment Name"
-msgstr "اسم العلاج"
-
-#. module: afia_dental_core
-msgid "Treatment Type"
-msgstr "نوع العلاج"
-
-#. module: afia_dental_core
-msgid "Treatments"
-msgstr "العلاجات"
-
-#. module: afia_dental_core
-msgid "Urgent"
-msgstr "عاجل"
-
-#. module: afia_dental_core
-msgid "X-Ray Reports"
-msgstr "تقارير الأشعة السينية"
-
-#. module: afia_dental_core
-msgid "Yes"
-msgstr "نعم"
-
-#. module: afia_dental_core
-msgid "doctor@example.com or mobile number"
-msgstr "doctor@example.com أو رقم الجوال"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: afia_dental_core
 #. odoo-python
 #: code:addons/afia_dental_core/models/dental_appointment.py:0
-msgid "Only draft appointments can be confirmed."
-msgstr "يمكن تأكيد المواعيد المسودة فقط."
+msgid "%(patient)s with Dr. %(dentist)s"
+msgstr "%(patient)s مع د. %(dentist)s"
 
 #. module: afia_dental_core
-#. odoo-python
-#: code:addons/afia_dental_core/models/dental_appointment.py:0
-msgid "Only confirmed or in-progress appointments can be marked done."
-msgstr "يمكن إنهاء المواعيد المؤكدة أو الجارية فقط."
+#: model:ir.actions.report,print_report_name:afia_dental_core.report_pdf_dental_prescription
+msgid "'Prescription - %s' % (object.patient_id.name or '')"
+msgstr "'وصفة طبية - %s' % (object.patient_id.name or '')"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid ""
+"<br/>\n"
+"                                <strong>Date:</strong>"
+msgstr "<br/>\n                                <strong>التاريخ:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Appointment No:</strong>"
+msgstr "<strong>رقم الموعد:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "<strong>Doctor:</strong>"
+msgstr "<strong>الطبيب:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "<strong>Next Appointment:</strong>"
+msgstr "<strong>الموعد القادم:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid ""
+"<strong>Note:</strong>\n"
+"                        Please follow the prescribed medication schedule strictly."
+msgstr "<strong>ملاحظة:</strong>\n                        يرجى الالتزام التام بجدول تناول الأدوية الموصوفة."
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Patient Name:</strong>"
+msgstr "<strong>اسم المريض:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Patient No:</strong>"
+msgstr "<strong>رقم المريض:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "<strong>Patient:</strong>"
+msgstr "<strong>المريض:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Prescribed Doctor:</strong>"
+msgstr "<strong>الطبيب الواصف:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Prescription Date:</strong>"
+msgstr "<strong>تاريخ الوصفة الطبية:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Prescription No:</strong>"
+msgstr "<strong>رقم الوصفة الطبية:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "<strong>Referred to:</strong>"
+msgstr "<strong>مُحال إلى:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Teeth:</strong>"
+msgstr "<strong>الأسنان:</strong>"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "<strong>Treatment:</strong>"
+msgstr "<strong>العلاج:</strong>"
 
 #. module: afia_dental_core
 #. odoo-python
 #: code:addons/afia_dental_core/models/dental_appointment.py:0
 msgid "A completed appointment cannot be cancelled."
 msgstr "لا يمكن إلغاء موعد مكتمل."
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/wizard/doctor_invite.py:0
+msgid "A user with this login already exists."
+msgstr "يوجد مستخدم بهذا اسم الدخول مسبقاً."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__group_ids
+msgid "Access Groups"
+msgstr "مجموعات الصلاحيات"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+msgid "Access granted. Login:"
+msgstr "تم منح الوصول. اسم الدخول:"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_needaction
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__active
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__active
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_exception_decoration
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_state
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_type_icon
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.ui.menu,name:afia_dental_core.hospital_root_menu
+msgid "Afia Clinic"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription_lines__medicine_take__after
+msgid "After Food"
+msgstr "بعد الطعام"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__noon
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Afternoon"
+msgstr "بعد الظهر"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__age
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__doctor_age
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__patient_age
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__patient_age
+msgid "Age"
+msgstr "العمر"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__allergy_alert
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__allergy_alert
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Allergies / Clinical Alerts"
+msgstr "الحساسيات / التنبيهات السريرية"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Allergies / clinical alerts (e.g. PENICILLIN)"
+msgstr "الحساسية / التنبيهات السريرية (مثل البنسلين)"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__yes_no
+msgid "Answer"
+msgstr "الإجابة"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Any other internal notes..."
+msgstr "أي ملاحظات داخلية أخرى..."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__appointment_id
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_form
+msgid "Appointment"
+msgstr "موعد"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__appointment_count
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__appointment_count
+msgid "Appointment Count"
+msgstr "عدد المواعيد"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_clinic_core_res_config_settings
+msgid "Appointment Duration"
+msgstr "مدة الموعد"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_config_settings__clinic_appointment_grace_period
+msgid "Appointment Grace Period (minutes)"
+msgstr "فترة السماح للموعد (بالدقائق)"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__appointment_no
+msgid "Appointment No."
+msgstr "رقم الموعد"
+
+#. module: afia_dental_core
+#: model:ir.model.constraint,message:afia_dental_core.constraint_dental_appointment_duration_positive
+msgid "Appointment duration must be greater than zero."
+msgstr "يجب أن تكون مدة الموعد أكبر من صفر."
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/res_partner.py:0
+#: model:ir.actions.act_window,name:afia_dental_core.dental_appointment_menu_action
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__appointment_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__appointment_ids
+#: model:ir.ui.menu,name:afia_dental_core.hospital_appointment_info
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_calendar
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_list
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental
+msgid "Appointments"
+msgstr "المواعيد"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_attachment_count
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__time_shift_ids
+msgid "Available Times"
+msgstr "الأوقات المتاحة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_payment__amount_due
+msgid "Balance Due"
+msgstr "الرصيد المستحق"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription_lines__medicine_take__before
+msgid "Before Food"
+msgstr "قبل الأكل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__shift_id
+msgid "Booking Time"
+msgstr "وقت الحجز"
+
+#. module: afia_dental_core
+#: model:res.groups,comment:afia_dental_core.group_clinic_receptionist
+msgid ""
+"Books appointments, registers patients, takes payment, raises lab orders and"
+" insurance claims. No clinical record access."
+msgstr "يحجز المواعيد، ويسجّل المرضى، ويستلم المدفوعات، وينشئ طلبات المختبر ومطالبات التأمين. بدون صلاحية الوصول إلى السجلات السريرية."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__branch_id
+msgid "Branch / Location"
+msgstr "الفرع / الموقع"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_company__branch_ids
+msgid "Branch Clinics"
+msgstr "العيادات الفرعية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_company__branch_code
+msgid "Branch Code"
+msgstr "رمز الفرع"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_company__branch_count
+msgid "Branch Count"
+msgstr "عدد الفروع"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_company_branch_form
+msgid "Branch Info"
+msgstr "معلومات الفرع"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__calendar_event_id
+msgid "Calendar Entry"
+msgstr "إدخال التقويم"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription_lines__medicament_form__capsule
+msgid "Capsules"
+msgstr "كبسولات"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_hr_employee__employee_type
+msgid ""
+"Categorize your Employees by type. This field also has an impact on "
+"contracts. Only Employees, Students and Trainee will have contract history."
+msgstr ""
+"قم بتصنيف الموظفين حسب النوع. يؤثر هذا الحقل أيضاً على العقود. وحدهم "
+"الموظفون والطلاب والمتدربون من سيكون لديهم سجل عقود. "
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__treatment_categ_id
+msgid "Category"
+msgstr "الفئة"
+
+#. module: afia_dental_core
+#: model:ir.module.category,description:afia_dental_core.clinic_category
+msgid "Category for Clinic modules"
+msgstr "فئة وحدات العيادة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_tooth__condition__cavity
+msgid "Cavity"
+msgstr "تسوّس"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__referred_dentist_id
+msgid "Choose a different dentist when referring the patient onward."
+msgstr "اختر طبيباً آخر عند إحالة المريض."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__company_id
+#: model:ir.module.category,name:afia_dental_core.clinic_category
+msgid "Clinic"
+msgstr "العيادة"
+
+#. module: afia_dental_core
+#: model:res.groups,name:afia_dental_core.group_clinic_admin
+msgid "Clinic Administrator"
+msgstr "مدير العيادة"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_clinic_core_res_config_settings
+msgid "Clinic Core"
+msgstr "أساسيات العيادة"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_clinic_core_settings_window
+msgid "Clinic Core Settings"
+msgstr "إعدادات أساسيات العيادة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__allergy_alert
+msgid "Clinical Alerts"
+msgstr "التنبيهات السريرية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__clinical_notes
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__clinical_notes
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Clinical Notes"
+msgstr "الملاحظات السريرية"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__code
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__company_type
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__company_type
+msgid "Company Type"
+msgstr "نوع الشركة "
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__condition
+msgid "Condition"
+msgstr "الحالة"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات "
+
+#. module: afia_dental_core
+#: model:ir.ui.menu,name:afia_dental_core.dental_configure
+msgid "Configuration"
+msgstr "التهيئة"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__state__confirmed
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Consent"
+msgstr "الموافقة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__consent_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__consent_date
+msgid "Consent Date"
+msgstr "تاريخ الموافقة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__consent_signed
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__consent_signed
+msgid "Consent Form Signed"
+msgstr "تم توقيع نموذج الموافقة"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: afia_dental_core
+#: model:ir.ui.menu,name:afia_dental_core.menu_clinic_core_settings
+msgid "Core Settings"
+msgstr "الإعدادات الأساسية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__cost
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.dental_prescription_view_form
+msgid "Create Invoice(s)"
+msgstr "إنشاء الفاتورة/الفواتير"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__create_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__create_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__currency_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__appointment_date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__dob
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__dob
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__dob
+msgid "Date of Birth"
+msgstr "تاريخ الميلاد"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_res_partner__consent_date
+#: model:ir.model.fields,help:afia_dental_core.field_res_users__consent_date
+msgid "Date the patient signed the consent form."
+msgstr "تاريخ توقيع المريض على نموذج الموافقة."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_time_shift__shift_type__day
+msgid "Day"
+msgstr "يوم"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__days
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Days"
+msgstr "الأيام"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_config_settings__clinic_default_appointment_duration
+msgid "Default Appointment Duration (minutes)"
+msgstr "مدة الموعد الافتراضية (بالدقائق)"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
+
+#. module: afia_dental_core
+#: model:res.groups,name:afia_dental_core.group_dental_clinician
+msgid "Dental Clinician"
+msgstr "طبيب الأسنان المعالج"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_prescription
+msgid "Dental Prescription"
+msgstr "وصفة الأسنان"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_prescription_lines
+msgid "Dental Prescription Line"
+msgstr "سطر الوصفة الطبية للأسنان"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Dental Prescription Report"
+msgstr "تقرير الوصفة الطبية للأسنان"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_specialist
+msgid "Dental Specialist"
+msgstr "أخصائي أسنان"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_time_shift
+msgid "Dental Time Shift"
+msgstr "فترة دوام العيادة"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_tooth
+msgid "Dental Tooth"
+msgstr "سن"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_treatment
+msgid "Dental Treatment"
+msgstr "علاج الأسنان"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_purpose
+msgid "Dental Treatment Purpose"
+msgstr "غرض علاج الأسنان"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__dentist_id
+#: model:res.groups,name:afia_dental_core.group_clinic_dentist
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.view_employee_list_dentists
+#: model:ir.ui.menu,name:afia_dental_core.dental_staff
+msgid "Dentists"
+msgstr "أطباء الأسنان"
+
+#. module: afia_dental_core
+#: model:res.groups,comment:afia_dental_core.group_dental_clinician
+msgid ""
+"Dentists/hygienists: may create and edit clinical tooth records. Reception "
+"stays read-only."
+msgstr "أطباء الأسنان/أخصائيو صحة الفم: يمكنهم إنشاء سجلات الأسنان السريرية وتعديلها. يبقى الاستقبال للقراءة فقط."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__job_position
+msgid "Designation"
+msgstr "المسمى الوظيفي"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__display_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__hr_employee__employee_type__doctor
+msgid "Doctor"
+msgstr "الطبيب"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__state__done
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_doctor_invite__state__done
+msgid "Done"
+msgstr "تم"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Dosage"
+msgstr "الجرعة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__dosage_strength
+#: model:ir.model.fields,field_description:afia_dental_core.field_product_product__dosage_strength
+#: model:ir.model.fields,field_description:afia_dental_core.field_product_template__dosage_strength
+msgid "Dosage Strength"
+msgstr "تركيز الجرعة"
 
 #. module: afia_dental_core
 #. odoo-python
@@ -696,62 +687,1175 @@ msgstr ""
 "د. %(dentist)s محجوز مسبقاً في %(when)s (%(ref)s). اختر وقتاً آخر، أو اجعل "
 "الموعد طارئاً لإدخاله بين المواعيد."
 
-#. module: clinic_core
-#: model:ir.ui.menu,name:clinic_core.menu_clinic_core_settings
-msgid "Core Settings"
-msgstr "الإعدادات الأساسية"
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__state__draft
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_doctor_invite__state__draft
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Draft"
+msgstr "مسودة"
 
-#. module: clinic_core
-#: model_terms:ir.ui.view,arch_db:clinic_core.view_clinic_core_res_config_settings
-msgid "Clinic Core"
-msgstr "عيادة عافية"
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__duration
+msgid "Duration (hours)"
+msgstr "المدة (بالساعات)"
 
-#. module: clinic_core
-#: model_terms:ir.ui.view,arch_db:clinic_core.view_clinic_core_res_config_settings
-msgid "Appointment Duration"
-msgstr "مدة الموعد"
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_doctor_invite__login
+msgid ""
+"Email is preferred. Falls back to mobile number if the clinic has no mail "
+"server configured yet."
+msgstr "يُفضّل البريد الإلكتروني. يُستخدم رقم الهاتف المحمول بدلاً منه إذا لم يكن لدى العيادة خادم بريد مُعدّ بعد."
 
-#. module: clinic_core
-#: model_terms:ir.ui.view,arch_db:clinic_core.view_clinic_core_res_config_settings
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_hr_employee
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__employee_type
+msgid "Employee Type"
+msgstr "نوع الموظف "
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_config_settings__clinic_enable_whatsapp_reminders
+msgid "Enable WhatsApp Reminders"
+msgstr "تفعيل التذكيرات عبر WhatsApp"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__stop_datetime
+msgid "End"
+msgstr "النهاية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__end_time
+msgid "End Time"
+msgstr "وقت الانتهاء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_time_shift__shift_type__evening
+msgid "Evening"
+msgstr "المساء"
+
+#. module: afia_dental_core
+#: model:res.groups,comment:afia_dental_core.group_clinic_hygienist
+msgid ""
+"Everything a receptionist can do, plus charting and medical questionnaires. "
+"Cannot prescribe or edit treatment plans."
+msgstr "كل ما يستطيع موظف الاستقبال القيام به، بالإضافة إلى مخطط الأسنان والاستبيانات الطبية. لا يمكنه كتابة الوصفات الطبية أو تعديل خطط العلاج."
+
+#. module: afia_dental_core
+#: model:res.groups,comment:afia_dental_core.group_clinic_admin
+msgid "Everything, including clinic configuration and staff accounts."
+msgstr "كل شيء، بما في ذلك إعدادات العيادة وحسابات الموظفين."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__duration
+msgid "Expected chair time for this appointment."
+msgstr "المدة المتوقعة على كرسي العلاج لهذا الموعد."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__hr_employee__sex__female
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__res_partner__gender__female
+msgid "Female"
+msgstr "أنثى"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__image_filename
+msgid "Filename"
+msgstr "اسم الملف"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_tooth__condition__filled
+msgid "Filled"
+msgstr "محشو"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_follower_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_partner_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__activity_type_icon
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Form"
+msgstr "النموذج"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_res_partner__clinical_notes
+#: model:ir.model.fields,help:afia_dental_core.field_res_users__clinical_notes
+msgid "Free-text clinical observations, ongoing conditions, treatment notes."
+msgstr "ملاحظات سريرية حرة، الحالات المستمرة، ملاحظات العلاج."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__frequency_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__medicament_frequency
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "Frequency"
+msgstr "التكرار"
+
+#. module: afia_dental_core
+#: model:res.groups,comment:afia_dental_core.group_clinic_dentist
+msgid ""
+"Full clinical access: charting, perio, clinical notes, treatment plans and "
+"prescriptions."
+msgstr "وصول سريري كامل: مخطط الأسنان، اللثة، الملاحظات السريرية، خطط العلاج والوصفات الطبية."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__gender
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__gender
+msgid "Gender"
+msgstr "الجنس"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "General Notes"
+msgstr "ملاحظات عامة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__generic_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_product_product__generic_name
+#: model:ir.model.fields,field_description:afia_dental_core.field_product_template__generic_name
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Generic Name"
+msgstr "الاسم العلمي"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_clinic_core_res_config_settings
 msgid "Grace Period"
 msgstr "فترة السماح"
 
-#. module: clinic_core
-#: model_terms:ir.ui.view,arch_db:clinic_core.view_clinic_core_res_config_settings
-msgid "Require Patient Mobile"
-msgstr "إلزام رقم الجوال"
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+msgid "Grant Access"
+msgstr "منح الوصول"
 
-#. module: clinic_core
-#: model_terms:ir.ui.view,arch_db:clinic_core.view_clinic_core_res_config_settings
-msgid "WhatsApp Reminders"
-msgstr "تذكيرات واتساب"
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_dental_doctor_invite
+msgid "Grant Doctor System Access"
+msgstr "منح الطبيب صلاحية الدخول إلى النظام"
 
-#. module: dental_branch
-#: model_terms:ir.ui.view,arch_db:dental_branch.view_company_branch_form
-msgid "Branch Info"
-msgstr "معلومات الفرع"
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/hr_employee.py:0
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_employee_form_dental
+msgid "Grant System Access"
+msgstr "منح صلاحية الوصول للنظام"
 
-#. module: dental_branch
-#: model:ir.model.fields,field_description:dental_branch.field_res_company__is_branch
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__has_message
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_tooth__condition__healthy
+msgid "Healthy"
+msgstr "سليم"
+
+#. module: afia_dental_core
+#: model:res.groups,name:afia_dental_core.group_clinic_hygienist
+msgid "Hygienist"
+msgstr "أخصائي صحة الفم"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__id
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__id
+msgid "ID"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_exception_icon
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__activity_exception_icon
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__message_needaction
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__message_has_error
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__message_has_sms_error
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__message_has_error
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+msgid "If outgoing email is configured, a password-reset email was also sent."
+msgstr "إذا كان البريد الصادر مُعدّاً، فقد تم أيضاً إرسال بريد لإعادة تعيين كلمة المرور."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__state__in_progress
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription_lines__medicament_form__injection
+msgid "Injections"
+msgstr "الحقن"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Insurance / Coverage"
+msgstr "التأمين / التغطية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__insurance_notes
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__insurance_notes
+msgid "Insurance / Coverage Notes"
+msgstr "ملاحظات التأمين / التغطية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_res_partner__insurance_notes
+#: model:ir.model.fields,help:afia_dental_core.field_res_users__insurance_notes
+msgid "Insurance provider, policy number, coverage limits, pre-auth notes."
+msgstr "شركة التأمين، رقم الوثيقة، حدود التغطية، ملاحظات الموافقة المسبقة."
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Internal Notes"
+msgstr "ملاحظات داخلية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_payment__treatment_cost
+msgid "Invoice Total"
+msgstr "إجمالي الفاتورة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription__state__invoiced
+msgid "Invoiced"
+msgstr "مفوتر"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_dental_invoices
+#: model:ir.ui.menu,name:afia_dental_core.hospital_invoice_info
+msgid "Invoices"
+msgstr "الفواتير"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_company__is_branch
 msgid "Is Branch Clinic"
 msgstr "عيادة فرعية"
 
-#. module: dental_branch
-#: model:ir.model.fields,field_description:dental_branch.field_res_company__parent_clinic_id
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_is_follower
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_product_product__is_medicine
+#: model:ir.model.fields,field_description:afia_dental_core.field_product_template__is_medicine
+msgid "Is Medicine"
+msgstr "دواء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__is_dentist
+msgid "Is a Dentist"
+msgstr "طبيب أسنان"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__is_patient
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__is_patient
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Is a Patient"
+msgstr "مريض"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__write_uid
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_medicine_frequency__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__write_date
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__calendar_event_id
+msgid ""
+"Linked Odoo Calendar entry, kept in sync automatically so dentists see "
+"appointments on their normal calendar with reminders, ICS export and "
+"conflict checks."
+msgstr "إدخال مرتبط في تقويم Odoo، تتم مزامنته تلقائياً ليرى أطباء الأسنان المواعيد في تقويمهم المعتاد مع التذكيرات وتصدير ICS والتحقق من التعارضات."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription_lines__medicament_form__liquid
+msgid "Liquid"
+msgstr "سائل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__login
+msgid "Login"
+msgstr "تسجيل الدخول"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__hr_employee__sex__male
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__res_partner__gender__male
+msgid "Male"
+msgstr "ذكر"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_form
+msgid "Mark Done"
+msgstr "تحديد كمنتهٍ"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.dental_prescription_view_form
+msgid "Mark Prescribed"
+msgstr "تحديد كموصوف"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__medical_alert_summary
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__medical_alert_summary
+msgid "Medical Alerts"
+msgstr "التنبيهات الطبية"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_medical_questions
+msgid "Medical Question (master list)"
+msgstr "سؤال طبي (القائمة الرئيسية)"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__medical_questionnaire_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__medical_questionnaire_ids
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental
+msgid "Medical Questionnaire"
+msgstr "الاستبيان الطبي"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_medical_questionnaire
+msgid "Medical Questionnaire Answer"
+msgstr "إجابة الاستبيان الطبي"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_medical_questions
+#: model:ir.ui.menu,name:afia_dental_core.medical_question_menu
+msgid "Medical Questions"
+msgstr "الأسئلة الطبية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__medicament_id
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Medicament"
+msgstr "الدواء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__medicament_form
+msgid "Medicament Form"
+msgstr "الشكل الدوائي"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "Medicine"
+msgstr "الدواء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__res_partner__company_type__company
+msgid "Medicine Distributor"
+msgstr "الشركة "
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_medicine_frequency
+msgid "Medicine Frequency"
+msgstr "تكرار الدواء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__medicine_take
+msgid "Medicine Take"
+msgstr "طريقة تناول الدواء"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_dental_medicine
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__medicine_ids
+#: model:ir.ui.menu,name:afia_dental_core.medicines_menu
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.dental_prescription_view_form
+msgid "Medicines"
+msgstr "الأدوية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_has_error
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_tooth__condition__missing
+msgid "Missing"
+msgstr "مفقود"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__mobile
+msgid "Mobile"
+msgstr "الجوال"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__morning
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_time_shift__shift_type__morning
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Morning"
+msgstr "صباحاً"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__my_activity_date_deadline
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_specialist__name
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__name
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_appointment.py:0
+#: code:addons/afia_dental_core/models/dental_prescription.py:0
+#: code:addons/afia_dental_core/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__patient_categ__new
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription__state__new
+msgid "New"
+msgstr "جديد"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "New Appt"
+msgstr "موعد جديد"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_calendar_event_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_date_deadline
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_summary
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_type_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__next_appointment_date
+msgid "Next Appointment Date"
+msgstr "تاريخ الموعد القادم"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__night
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_time_shift__shift_type__night
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Night"
+msgstr "ليلاً"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__medical_questionnaire__yes_no__no
+msgid "No"
+msgstr "لا"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_prescription.py:0
+msgid ""
+"No income account is configured for the sales journal. Set one up in "
+"Accounting before invoicing treatments."
+msgstr "لم يتم تحديد حساب إيرادات لدفتر يومية المبيعات. قم بإعداده في المحاسبة قبل إصدار فواتير العلاجات."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__urgency__normal
+msgid "Normal"
+msgstr "طبيعي"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Notes..."
+msgstr "ملاحظات..."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_needaction_counter
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_has_error_counter
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__message_needaction_counter
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__message_has_error_counter
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Ongoing conditions, treatment observations, clinician notes..."
+msgstr "الحالات المستمرة، ملاحظات العلاج، ملاحظات الطبيب..."
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_appointment.py:0
+msgid "Only confirmed appointments can be started."
+msgstr "يمكن بدء المواعيد المؤكدة فقط."
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_appointment.py:0
+msgid "Only confirmed or in-progress appointments can be marked done."
+msgstr "يمكن إنهاء المواعيد المؤكدة أو الجارية فقط."
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_appointment.py:0
+msgid "Only draft appointments can be confirmed."
+msgstr "يمكن تأكيد المواعيد المسودة فقط."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_company__parent_clinic_id
 msgid "Parent Clinic"
 msgstr "العيادة الرئيسية"
 
-#. module: dental_branch
-#: model:ir.model.fields,field_description:dental_branch.field_res_company__branch_ids
-msgid "Branch Clinics"
-msgstr "العيادات الفرعية"
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_appointment.py:0
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__patient_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__patient_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__patient_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__patient_id
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__res_partner__company_type__person
+msgid "Patient"
+msgstr "المريض"
 
-#. module: dental_branch
-#: model:ir.model.fields,field_description:dental_branch.field_res_company__branch_code
-msgid "Branch Code"
-msgstr "رمز الفرع"
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__patient_categ
+msgid "Patient Category"
+msgstr "فئة المريض"
 
-#. module: dental_branch
-#: model:ir.model.fields,field_description:dental_branch.field_dental_appointment__branch_id
-msgid "Branch / Location"
-msgstr "الفرع / الموقع"
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental
+msgid "Patient Details"
+msgstr "تفاصيل المريض"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__patient_no
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__patient_no
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__patient_no
+msgid "Patient No."
+msgstr "رقم المريض"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__patient_notes
+msgid "Patient Notes"
+msgstr "ملاحظات المريض"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/res_partner.py:0
+msgid "Patient Payments"
+msgstr "مدفوعات المرضى"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_payment__patient_sign
+msgid "Patient Signature"
+msgstr "توقيع المريض"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_res_partner__consent_signed
+#: model:ir.model.fields,help:afia_dental_core.field_res_users__consent_signed
+msgid "Patient has signed the clinic consent form."
+msgstr "وقّع المريض نموذج الموافقة الخاص بالعيادة."
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.dental_patient_menu
+#: model:ir.ui.menu,name:afia_dental_core.hospital_patient_info
+msgid "Patients"
+msgstr "المرضى"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_dental_payments
+#: model:ir.model,name:afia_dental_core.model_account_payment
+#: model:ir.ui.menu,name:afia_dental_core.hospital_payment_info
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental
+msgid "Payments"
+msgstr "الدفعات"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_appointment_fixes.py:0
+msgid "Please set a Start Time before confirming appointment %s."
+msgstr "يرجى تحديد وقت البدء قبل تأكيد الموعد %s."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription__state__done
+msgid "Prescribed"
+msgstr "موصوف"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__prescribed_doctor_id
+msgid "Prescribed Doctor"
+msgstr "الطبيب الواصف"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/res_partner.py:0
+#: model:ir.actions.report,name:afia_dental_core.report_pdf_dental_prescription
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__prescription_id
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.dental_prescription_view_form
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental
+msgid "Prescription"
+msgstr "وصفة طبية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__prescription_date
+msgid "Prescription Date"
+msgstr "تاريخ الوصفة الطبية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__prescription_invoice_id
+msgid "Prescription Invoice"
+msgstr "فاتورة الوصفة الطبية"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/res_partner.py:0
+#: model:ir.actions.act_window,name:afia_dental_core.action_dental_prescription
+#: model:ir.ui.menu,name:afia_dental_core.dental_prescription_menu
+msgid "Prescriptions"
+msgstr "الوصفات الطبية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription_lines__price
+msgid "Price at which the product is sold to customers."
+msgstr "السعر الذي يُباع به المنتج للعملاء."
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.dental_prescription_view_form
+msgid "Print"
+msgstr "طباعة"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_product_template
+msgid "Product"
+msgstr "المنتج"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/wizard/doctor_invite.py:0
+msgid "Provide an email or mobile number to use as the login."
+msgstr "أدخل بريداً إلكترونياً أو رقم هاتف محمول لاستخدامه لتسجيل الدخول."
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Provider, policy number, coverage limits, pre-auth requirements..."
+msgstr "شركة التأمين، رقم الوثيقة، حدود التغطية، متطلبات الموافقة المسبقة..."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_purpose__name
+msgid "Purpose"
+msgstr "الغرض"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Qty"
+msgstr "الكمية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__question_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__question
+msgid "Question"
+msgstr "السؤال"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_res_partner__medical_alert_summary
+#: model:ir.model.fields,help:afia_dental_core.field_res_users__medical_alert_summary
+msgid ""
+"Questions answered \"Yes\" on the Medical Questionnaire tab — surfaced here "
+"so front-desk staff see it without opening the tab. Added 2026-08-24 to use "
+"the empty space next to Patient Details instead of burying this in a tab."
+msgstr "الأسئلة التي أُجيب عنها بـ \"نعم\" في تبويب الاستبيان الطبي — تظهر هنا ليراها موظفو الاستقبال دون فتح التبويب. أُضيفت في 2026-08-24 للاستفادة من المساحة الفارغة بجانب بيانات المريض بدلاً من إخفائها داخل تبويب."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questionnaire__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__hr_employee__employee_type__receptionist
+#: model:res.groups,name:afia_dental_core.group_clinic_receptionist
+msgid "Receptionist"
+msgstr "موظف الاستقبال"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__referred_dentist_id
+msgid "Referred Dentist"
+msgstr "الطبيب المُحال إليه"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__reg_no
+msgid "Register No."
+msgstr "رقم السجل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_payment__move_id
+msgid "Related Invoice"
+msgstr "قيد اليومية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__report_date
+msgid "Report Date"
+msgstr "تاريخ التقرير"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_config_settings__clinic_require_patient_mobile
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_clinic_core_res_config_settings
+msgid "Require Patient Mobile"
+msgstr "رقم هاتف المريض مطلوب"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__user_id
+msgid "Responsible"
+msgstr "المسؤول"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__user_name
+msgid "Responsible Name"
+msgstr "اسم المسؤول"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__activity_user_id
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__patient_categ__old
+msgid "Returning"
+msgstr "مراجع عائد"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_employee_form_dental
+msgid "Revoke Access"
+msgstr "إلغاء الصلاحية"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__message_has_sms_error
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription_lines__price
+msgid "Sales Price"
+msgstr "سعر البيع"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_xray_report__scan_image
+msgid "Scan Image"
+msgstr "صورة المسح"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_prescription.py:0
+msgid "Select a treatment before invoicing."
+msgstr "اختر علاجًا قبل إصدار الفاتورة."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__selected_teeth
+msgid "Selected Teeth"
+msgstr "الأسنان المحددة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_medical_questions__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__sequence_no
+msgid "Sequence No"
+msgstr "رقم التسلسل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__sex
+msgid "Sex"
+msgstr "الجنس"
+
+#. module: afia_dental_core
+#: model:ir.ui.menu,name:afia_dental_core.Shift_time_menu
+msgid "Shift Times"
+msgstr "أوقات المناوبات"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__shift_type
+msgid "Shift Type"
+msgstr "نوع المناوبة"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Show All"
+msgstr "عرض الكل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__allergy_alert
+#: model:ir.model.fields,help:afia_dental_core.field_res_partner__allergy_alert
+#: model:ir.model.fields,help:afia_dental_core.field_res_users__allergy_alert
+msgid ""
+"Shown as a red alert on the patient and every appointment. E.g. \"PENICILLIN"
+" allergy\", \"anticoagulant therapy\", \"diabetic\"."
+msgstr ""
+"يظهر كتنبيه أحمر على بطاقة المريض وعلى كل موعد. مثال: «حساسية من البنسلين»، "
+"«علاج مضاد للتخثّر»، «مريض سكّري»."
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__specialised_in_id
+msgid "Specialised In"
+msgstr "التخصص"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_dental_specialist
+#: model:ir.ui.menu,name:afia_dental_core.dental_specialist_menu
+msgid "Specialties"
+msgstr "التخصصات"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__start_datetime
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_form
+msgid "Start"
+msgstr "البدء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_time_shift__start_time
+msgid "Start Time"
+msgstr "وقت البدء"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__state
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__state
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__activity_state
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__portal_access_granted
+msgid "System Access Granted"
+msgstr "تم منح صلاحية الدخول إلى النظام"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/wizard/doctor_invite.py:0
+msgid ""
+"System access granted (login: %(login)s). Ask the doctor to change the "
+"temporary password on first login."
+msgstr "تم منح صلاحية الدخول إلى النظام (اسم الدخول: %(login)s). اطلب من الطبيب تغيير كلمة المرور المؤقتة عند أول تسجيل دخول."
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/hr_employee.py:0
+msgid "System access revoked for %(user)s."
+msgstr "تم إلغاء صلاحية الدخول إلى النظام للمستخدم %(user)s."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_prescription_lines__medicament_form__tablet
+msgid "Tablets"
+msgstr "أقراص"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription_rtl_fix
+msgid "Take"
+msgstr "التناول"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__tooth_ids
+msgid "Teeth Affected"
+msgstr "الأسنان المعنية"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "Telegram Link"
+msgstr "رابط Telegram"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_doctor_invite__temp_password
+msgid "Temp Password"
+msgstr "كلمة مرور مؤقتة"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+msgid ""
+"Temporary password (shown once — ask the doctor to change it immediately):"
+msgstr "كلمة المرور المؤقتة (تظهر مرة واحدة فقط — اطلب من الطبيب تغييرها فوراً):"
+
+#. module: afia_dental_core
+#: model:ir.model.constraint,message:afia_dental_core.constraint_dental_time_shift_end_after_start
+msgid "The shift must end after it starts."
+msgstr "يجب أن تنتهي المناوبة بعد بدايتها."
+
+#. module: afia_dental_core
+#: model:ir.model.constraint,message:afia_dental_core.constraint_medical_questionnaire_patient_question_unique
+msgid "This question has already been asked for this patient."
+msgstr "تم طرح هذا السؤال مسبقاً لهذا المريض."
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_dental_time_shift
+#: model:ir.model.fields,field_description:afia_dental_core.field_hr_employee__time_shift_ids
+msgid "Time Shifts"
+msgstr "فترات الدوام"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.report_prescription
+msgid "Timing"
+msgstr "التوقيت"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_search
+msgid "Today"
+msgstr "اليوم"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_tooth__name
+msgid "Tooth Number"
+msgstr "رقم السن"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__treatment_id
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_appointment_form
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_treatment_form
+msgid "Treatment"
+msgstr "العلاج"
+
+#. module: afia_dental_core
+#. odoo-python
+#: code:addons/afia_dental_core/models/dental_prescription.py:0
+msgid "Treatment & Prescription Invoices"
+msgstr "فواتير العلاج والوصفات الطبية"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.action_treatment_category
+#: model:ir.ui.menu,name:afia_dental_core.treatment_category_menu
+msgid "Treatment Categories"
+msgstr "فئات العلاج"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_treatment_category
+msgid "Treatment Category"
+msgstr "فئة العلاج"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__cost
+msgid "Treatment Cost"
+msgstr "تكلفة العلاج"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_payment__treatment_name
+msgid "Treatment Done"
+msgstr "العلاج المنجز"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_bank_statement_line__is_treatment_invoice
+#: model:ir.model.fields,field_description:afia_dental_core.field_account_move__is_treatment_invoice
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__treatment_invoice_id
+msgid "Treatment Invoice"
+msgstr "فاتورة العلاج"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_treatment__name
+msgid "Treatment Name"
+msgstr "اسم العلاج"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__urgency
+msgid "Treatment Type"
+msgstr "نوع العلاج"
+
+#. module: afia_dental_core
+#: model:ir.actions.act_window,name:afia_dental_core.dental_treatment_menu_action
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__treatments
+#: model:ir.model.fields,field_description:afia_dental_core.field_treatment_category__treatment_ids
+#: model:ir.ui.menu,name:afia_dental_core.dental_treatment_menu
+msgid "Treatments"
+msgstr "العلاجات"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__activity_exception_decoration
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__active
+msgid ""
+"Uncheck to archive this appointment. Archived appointments are hidden from "
+"normal views but kept in the database for audit."
+msgstr "ألغِ التحديد لأرشفة هذا الموعد. المواعيد المؤرشفة مخفية من العروض العادية لكنها تبقى في قاعدة البيانات لأغراض التدقيق."
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__dental_appointment__urgency__urgent
+msgid "Urgent"
+msgstr "عاجل"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_appointment__website_message_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_dental_prescription__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: afia_dental_core
+#: model:ir.model.fields,help:afia_dental_core.field_dental_appointment__website_message_ids
+#: model:ir.model.fields,help:afia_dental_core.field_dental_prescription__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_clinic_core_res_config_settings
+msgid "WhatsApp Reminders"
+msgstr "تذكيرات WhatsApp"
+
+#. module: afia_dental_core
+#: model:ir.model,name:afia_dental_core.model_xray_report
+msgid "X-Ray Report"
+msgstr "تقرير الأشعة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_partner__report_ids
+#: model:ir.model.fields,field_description:afia_dental_core.field_res_users__report_ids
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental
+msgid "X-Ray Reports"
+msgstr "تقارير الأشعة"
+
+#. module: afia_dental_core
+#: model:ir.model.fields.selection,name:afia_dental_core.selection__medical_questionnaire__yes_no__yes
+msgid "Yes"
+msgstr "نعم"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_dental_doctor_invite_form
+msgid "doctor@example.com or mobile number"
+msgstr "doctor@example.com أو رقم الجوال"
+
+#. module: afia_dental_core
+#: model_terms:ir.ui.view,arch_db:afia_dental_core.view_partner_form_dental_ux
+msgid "e.g. PENICILLIN allergy, anticoagulant therapy, diabetic"
+msgstr "مثال: حساسية من البنسلين، علاج بمضادات التخثر، مريض سكري"

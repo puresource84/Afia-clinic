@@ -1,12 +1,25 @@
-# Translation for afia_app_launcher - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* afia_app_launcher
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:13+0000\n"
+"PO-Revision-Date: 2027-01-01 13:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: afia_app_launcher
+#: model:ir.model,name:afia_app_launcher.model_afia_launcher_branding
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Afia Launcher Branding"
+msgstr "هوية مشغّل Afia"
 
 #. module: afia_app_launcher
 #: model:ir.actions.client,name:afia_app_launcher.action_afia_app_launcher
@@ -14,7 +27,131 @@ msgid "App Launcher"
 msgstr "قائمة التطبيقات"
 
 #. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__bg_image
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Background Image"
+msgstr "صورة الخلفية"
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Clear Image"
+msgstr "مسح الصورة"
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid ""
+"Customise the app launcher page background.\n"
+"                            Changes take effect for all users on next page load."
+msgstr "خصّص خلفية صفحة مشغّل التطبيقات.\n                            تسري التغييرات على جميع المستخدمين عند تحميل الصفحة التالي."
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Display"
+msgstr "العرض"
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,help:afia_app_launcher.field_afia_launcher_branding__bg_opacity
+msgid ""
+"How strongly the image shows through (0.0 = hidden, 1.0 = solid). "
+"Recommended: 0.50 – 0.80."
+msgstr "مدى ظهور الصورة (0.0 = مخفية، 1.0 = معتمة بالكامل). المُوصى به: 0.50 – 0.80."
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__id
+msgid "ID"
+msgstr ""
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: afia_app_launcher
+#: model:ir.actions.act_window,name:afia_app_launcher.action_afia_launcher_branding
+#: model:ir.ui.menu,name:afia_app_launcher.menu_afia_launcher_branding
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Launcher Branding"
+msgstr "هوية شاشة التشغيل"
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,field_description:afia_app_launcher.field_afia_launcher_branding__bg_opacity
+msgid "Opacity"
+msgstr "الشفافية"
+
+#. module: afia_app_launcher
 #: model:ir.actions.server,name:afia_app_launcher.action_reapply_launcher_home
 #: model:ir.ui.menu,name:afia_app_launcher.menu_reapply_launcher_home
 msgid "Re-apply App Launcher as Home"
 msgstr "إعادة تعيين قائمة التطبيقات كصفحة رئيسية"
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid ""
+"Recommended: 0.50 – 0.80 so app tiles remain readable.\n"
+"                                0.0 = hidden · 1.0 = solid."
+msgstr "المُوصى به: 0.50 – 0.80 لتبقى مربعات التطبيقات مقروءة.\n                                0.0 = مخفي · 1.0 = معتم بالكامل."
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Remove the background image?"
+msgstr "إزالة صورة الخلفية؟"
+
+#. module: afia_app_launcher
+#: model_terms:ir.ui.view,arch_db:afia_app_launcher.view_afia_launcher_branding_form
+msgid "Save"
+msgstr "حفظ"
+
+#. module: afia_app_launcher
+#: model:ir.model.fields,help:afia_app_launcher.field_afia_launcher_branding__bg_image
+msgid ""
+"Upload a logo or pattern for the app launcher page. PNG with a transparent "
+"background works best. Recommended size: 800 x 600 px or larger."
+msgstr "ارفع شعاراً أو نقشاً لصفحة مشغّل التطبيقات. يُفضَّل ملف PNG بخلفية شفافة. الحجم الموصى به: 800 x 600 بكسل أو أكبر."
+
+#. module: afia_app_launcher
+#: model:ir.model,name:afia_app_launcher.model_res_users
+msgid "User"
+msgstr "المستخدم"
+
+#. module: afia_app_launcher
+#. odoo-javascript
+#: code:addons/afia_app_launcher/static/src/app_launcher/app_launcher.xml:0
+msgid "ابحث في التطبيقات والقوائم…"
+msgstr ""
+
+#. module: afia_app_launcher
+#. odoo-javascript
+#: code:addons/afia_app_launcher/static/src/app_launcher/app_launcher.xml:0
+msgid "اسحب لإعادة الترتيب"
+msgstr ""
+
+#. module: afia_app_launcher
+#. odoo-javascript
+#: code:addons/afia_app_launcher/static/src/app_launcher/app_launcher.xml:0
+msgid "لا توجد نتائج لـ \""
+msgstr ""

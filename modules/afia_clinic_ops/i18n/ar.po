@@ -1,0 +1,693 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* afia_clinic_ops
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:13+0000\n"
+"PO-Revision-Date: 2027-01-01 13:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/backup.py:0
+msgid "  (more than 2 days ago)"
+msgstr "  (قبل أكثر من يومين)"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid "%(n)s already in Afia, skipped: %(names)s"
+msgstr "%(n)s موجود مسبقاً في Afia، تم التخطي: %(names)s"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid "%(n)s patients imported."
+msgstr "تم استيراد %(n)s مريض."
+
+#. module: afia_clinic_ops
+#: model:ir.actions.report,print_report_name:afia_clinic_ops.action_report_daily_close
+msgid "'Daily close %s' % object.date"
+msgstr "'الإغلاق اليومي %s' % object.date"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "<strong>Net collected</strong>"
+msgstr "<strong>صافي المحصَّل</strong>"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,help:afia_clinic_ops.field_res_config_settings__afia_backup_copy_directory
+msgid ""
+"A USB disk or a second drive. Each backup is copied here too, so a dead main"
+" disk does not take the backups with it."
+msgstr "قرص USB أو قرص ثانٍ. تُنسخ كل نسخة احتياطية إلى هنا أيضاً، حتى لا يؤدي تلف القرص الرئيسي إلى فقدان النسخ الاحتياطية."
+
+#. module: afia_clinic_ops
+#: model_terms:ir.actions.act_window,help:afia_clinic_ops.action_afia_backup
+msgid ""
+"Afia backs up the clinic every night after closing. Press\n"
+"               \"Back up now\" to make one straight away."
+msgstr "يأخذ Afia نسخة احتياطية من بيانات العيادة كل ليلة بعد الإغلاق. اضغط\n               \"نسخ احتياطي الآن\" لإنشاء نسخة فوراً."
+
+#. module: afia_clinic_ops
+#: model:ir.actions.server,name:afia_clinic_ops.ir_cron_afia_backup_ir_actions_server
+msgid "Afia: nightly backup"
+msgstr "Afia: النسخة الاحتياطية الليلية"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__amount
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_list
+msgid "Back up now"
+msgstr "نسخ احتياطي الآن"
+
+#. module: afia_clinic_ops
+#: model:ir.actions.act_window,name:afia_clinic_ops.action_afia_backup_settings
+#: model:ir.ui.menu,name:afia_clinic_ops.menu_afia_backup_settings
+msgid "Backup Settings"
+msgstr "إعدادات النسخة الاحتياطية"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_res_config_settings__afia_backup_directory
+msgid "Backup folder"
+msgstr "مجلد النسخة الاحتياطية"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/backup.py:0
+msgid "Backup saved"
+msgstr "تم حفظ النسخة الاحتياطية"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "Backup settings"
+msgstr "إعدادات النسخة الاحتياطية"
+
+#. module: afia_clinic_ops
+#: model:ir.actions.act_window,name:afia_clinic_ops.action_afia_backup
+#: model:ir.ui.menu,name:afia_clinic_ops.menu_afia_backup
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_list
+msgid "Backups"
+msgstr "النسخ الاحتياطية"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Billed"
+msgstr "مفوتر"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Billed for today's visits"
+msgstr "المفوتَر لزيارات اليوم"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "By dentist"
+msgstr "حسب طبيب الأسنان"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "By payment method"
+msgstr "حسب طريقة الدفع"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_patient_import_form
+msgid ""
+"Choose an Excel (.xlsx) or CSV file exported from the old clinic system.\n"
+"                       The first row must hold the column titles. Recognised columns, in English or Arabic:\n"
+"                       Name (required), Mobile, Gender, Date of Birth, Patient No., Allergies, Notes, Email, City."
+msgstr "اختر ملف Excel (.xlsx) أو CSV مُصدَّرًا من نظام العيادة القديم.\n                       يجب أن يحتوي الصف الأول على عناوين الأعمدة. الأعمدة المعتمدة، بالإنجليزية أو العربية:\n                       الاسم (إلزامي)، الجوال، الجنس، تاريخ الميلاد، رقم المريض، الحساسية، الملاحظات، البريد الإلكتروني، المدينة."
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_afia_backup
+msgid "Clinic backup"
+msgstr "النسخة الاحتياطية للعيادة"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__close_id
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_patient_import_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Collected"
+msgstr "المحصّل"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__computed
+msgid "Computed"
+msgstr "محسوب"
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات "
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__count
+msgid "Count"
+msgstr "العدد"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Counted by: ______________    Signature: ______________"
+msgstr "عدّه: ______________    التوقيع: ______________"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__created_count
+msgid "Created Count"
+msgstr "عدد المُنشأ"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__create_uid
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__create_uid
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__create_uid
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__create_date
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__create_date
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__create_date
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__currency_id
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/daily_close.py:0
+#: model:ir.actions.act_window,name:afia_clinic_ops.action_afia_daily_close
+#: model:ir.actions.report,name:afia_clinic_ops.action_report_daily_close
+#: model:ir.ui.menu,name:afia_clinic_ops.menu_afia_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Daily Cash Close"
+msgstr "الإغلاق النقدي اليومي"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Daily Cash Close:"
+msgstr "الإغلاق النقدي اليومي:"
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_afia_daily_close
+msgid "Daily cash close"
+msgstr "الإغلاق النقدي اليومي"
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_afia_daily_close_line
+msgid "Daily cash close line"
+msgstr "سطر الإغلاق النقدي اليومي"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__date
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_list
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "Default: the Odoo data folder"
+msgstr "الافتراضي: مجلد بيانات Odoo"
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_daily_close_line__kind__dentist
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__dentist_line_ids
+msgid "Dentist Line"
+msgstr "سطر طبيب الأسنان"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "Discard"
+msgstr "تجاهل"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_dental_appointment__visit_discount
+msgid "Discount (%)"
+msgstr "الخصم (%)"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,help:afia_clinic_ops.field_dental_appointment__visit_discount
+msgid ""
+"Discount on the treatments of this visit, applied when the invoice is made. "
+"Medicines keep their price."
+msgstr "خصم على علاجات هذه الزيارة، يُطبَّق عند إنشاء الفاتورة. تبقى أسعار الأدوية كما هي."
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__display_name
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__display_name
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__display_name
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_backup__state__done
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_patient_import__state__done
+msgid "Done"
+msgstr "تم"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid ""
+"Each backup is a zip of the database and its files. To restore it, open the\n"
+"                        database manager (/web/database/manager) and use Restore Database."
+msgstr "كل نسخة احتياطية هي ملف zip يضم قاعدة البيانات وملفاتها. لاستعادتها، افتح\n                        مدير قواعد البيانات (/web/database/manager) واستخدم Restore Database."
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid "Excel files need the openpyxl library; save the sheet as CSV instead."
+msgstr "ملفات Excel تتطلب مكتبة openpyxl؛ احفظ الجدول بصيغة CSV بدلًا من ذلك."
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_backup__state__failed
+msgid "Failed"
+msgstr "فشل"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__name
+msgid "File"
+msgstr "الملف"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__file
+msgid "File (Excel or CSV)"
+msgstr "الملف (Excel أو CSV)"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__filename
+msgid "Filename"
+msgstr "اسم الملف"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,help:afia_clinic_ops.field_res_config_settings__afia_backup_directory
+msgid ""
+"Folder on the clinic PC where the nightly backup is saved. Empty = the Odoo "
+"data folder (backups/<database>)."
+msgstr "المجلد على حاسوب العيادة الذي تُحفظ فيه النسخة الاحتياطية الليلية. فارغ = مجلد بيانات Odoo (backups/<database>)."
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__id
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__id
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__id
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__id
+msgid "ID"
+msgstr ""
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_patient_import_form
+msgid "Import"
+msgstr "استيراد"
+
+#. module: afia_clinic_ops
+#: model:ir.actions.act_window,name:afia_clinic_ops.action_afia_patient_import
+#: model:ir.ui.menu,name:afia_clinic_ops.menu_afia_patient_import
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_patient_import_form
+msgid "Import Patients"
+msgstr "استيراد المرضى"
+
+#. module: afia_clinic_ops
+#: model:ir.model,name:afia_clinic_ops.model_afia_patient_import
+msgid "Import patients from a spreadsheet"
+msgstr "استيراد المرضى من جدول بيانات"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Journal"
+msgstr "دفتر اليومية"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_res_config_settings__afia_backup_keep_days
+msgid "Keep backups for (days)"
+msgstr "الاحتفاظ بالنسخ الاحتياطية لمدة (أيام)"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__kind
+msgid "Kind"
+msgstr "النوع"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__write_uid
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__write_uid
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__write_uid
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__write_date
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__write_date
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__write_date
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_res_config_settings__afia_backup_last
+msgid "Last good backup"
+msgstr "آخر نسخة احتياطية سليمة"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__line_ids
+msgid "Line"
+msgstr "السطر"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_backup__trigger__manual
+msgid "Manual"
+msgstr "يدوي"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Money in"
+msgstr "المبالغ الواردة"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close_line__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__net_collected
+msgid "Net Collected"
+msgstr "صافي المحصّل"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_patient_import__state__new
+msgid "New"
+msgstr "جديد"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_backup__trigger__auto
+msgid "Nightly"
+msgstr "ليلي"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "Nightly backup"
+msgstr "النسخة الاحتياطية الليلية"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/backup.py:0
+#: model_terms:ir.actions.act_window,help:afia_clinic_ops.action_afia_backup
+msgid "No backup yet"
+msgstr "لا توجد نسخة احتياطية بعد"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid ""
+"No patient name column was found. The first row must be the column titles, "
+"with one called \"Name\" or \"الاسم\"."
+msgstr "لم يتم العثور على عمود لاسم المريض. يجب أن يكون الصف الأول عناوين الأعمدة، وأحدها باسم \"Name\" أو \"الاسم\"."
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid ""
+"Old .xls files are not supported. Open the file in Excel and save it as "
+".xlsx or CSV."
+msgstr "ملفات .xls القديمة غير مدعومة. افتح الملف في Excel واحفظه بصيغة .xlsx أو CSV."
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/backup.py:0
+msgid "Only the clinic administrator can run a backup."
+msgstr "يمكن لمدير العيادة فقط إجراء النسخ الاحتياطي."
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Owed"
+msgstr "المستحق"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_patient_import_form
+msgid ""
+"Patients already in Afia (same patient number, or same name and\n"
+"                       mobile) are skipped, so the file can be imported again after fixing it."
+msgstr "المرضى الموجودون مسبقاً في Afia (بنفس رقم المريض، أو بنفس الاسم\n                       ورقم الجوال) يتم تخطيهم، لذا يمكن استيراد الملف مرة أخرى بعد تصحيحه."
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/patient_duplicate.py:0
+msgid ""
+"Patients with the same mobile number: %s. Open the existing file instead of "
+"creating a new one, unless this is a family member sharing the number."
+msgstr "مرضى لديهم نفس رقم الهاتف المحمول: %s. افتح الملف الموجود بدلاً من إنشاء ملف جديد، إلا إذا كان هذا فرداً من العائلة يشترك في الرقم نفسه."
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__payment_line_ids
+msgid "Payment Line"
+msgstr "سطر الدفع"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_daily_close_line__kind__journal
+msgid "Payment method"
+msgstr "طريقة الدفع"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Payments"
+msgstr "المدفوعات"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Print"
+msgstr "طباعة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Refunded"
+msgstr "مُسترد"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__result
+msgid "Result"
+msgstr "النتيجة"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid ""
+"Row %(row)s: birth date \"%(value)s\" not understood, patient imported "
+"without it"
+msgstr "الصف %(row)s: تاريخ الميلاد \"%(value)s\" غير مفهوم، تم استيراد المريض بدونه"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid "Row %(row)s: no name"
+msgstr "الصف %(row)s: بدون اسم"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "Save"
+msgstr "حفظ"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "Save and back up now"
+msgstr "حفظ وإنشاء نسخة احتياطية الآن"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__path
+msgid "Saved in"
+msgstr "محفوظة في"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/backup.py:0
+msgid "Second copy failed: %s"
+msgstr "فشل حفظ النسخة الثانية: %s"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_res_config_settings__afia_backup_copy_directory
+msgid "Second copy folder"
+msgstr "مجلد النسخة الثانية"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__copy_path
+msgid "Second copy in"
+msgstr "النسخة الثانية في"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Show"
+msgstr "عرض"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__size_mb
+msgid "Size (MB)"
+msgstr "الحجم (MB)"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__skipped_count
+msgid "Skipped Count"
+msgstr "عدد المتخطّى"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__state
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_patient_import__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Still unpaid"
+msgstr "لا يزال غير مدفوع"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/backup.py:0
+msgid "The backup failed: %s"
+msgstr "فشل النسخ الاحتياطي: %s"
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/visit_discount.py:0
+msgid "The discount must be between 0 and 100%."
+msgstr "يجب أن يكون الخصم بين 0 و100%."
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/wizard/patient_import.py:0
+msgid "The file has no patient rows under the column titles."
+msgstr "لا يحتوي الملف على صفوف مرضى تحت عناوين الأعمدة."
+
+#. module: afia_clinic_ops
+#. odoo-python
+#: code:addons/afia_clinic_ops/models/patient_duplicate.py:0
+msgid "This number is already registered"
+msgstr "هذا الرقم مسجل مسبقًا"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__total_collected
+msgid "Total Collected"
+msgstr "إجمالي المحصَّل"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__total_invoiced
+msgid "Total Invoiced"
+msgstr "إجمالي المفوتر"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__total_refunded
+msgid "Total Refunded"
+msgstr "إجمالي المبالغ المستردة"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__total_unpaid
+msgid "Total Unpaid"
+msgstr "إجمالي غير المدفوع"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_backup__trigger
+msgid "Trigger"
+msgstr "المُحفِّز"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__unpaid_line_ids
+msgid "Unpaid Line"
+msgstr "سطر غير مدفوع"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields.selection,name:afia_clinic_ops.selection__afia_daily_close_line__kind__unpaid
+msgid "Unpaid visit"
+msgstr "زيارة غير مدفوعة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Unpaid visits"
+msgstr "زيارات غير مدفوعة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Visit"
+msgstr "الزيارة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Visits"
+msgstr "الزيارات"
+
+#. module: afia_clinic_ops
+#: model:ir.model.fields,field_description:afia_clinic_ops.field_afia_daily_close__visits_done
+msgid "Visits Done"
+msgstr "الزيارات المنجزة"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.report_daily_close
+msgid "Visits finished"
+msgstr "الزيارات المنتهية"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_daily_close_form
+msgid "Work done"
+msgstr "العمل المنجز"
+
+#. module: afia_clinic_ops
+#: model_terms:ir.ui.view,arch_db:afia_clinic_ops.view_afia_backup_settings
+msgid "e.g. E:\\AfiaBackups (USB disk)"
+msgstr "مثال: E:\\AfiaBackups (قرص USB)"

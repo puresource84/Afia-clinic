@@ -1,27 +1,327 @@
-# Translation for dental_insurance - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_insurance
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_insurance
-#: model:ir.ui.menu,name:dental_insurance.menu_insurers
-msgid "Insurers"
-msgstr "شركات التأمين"
+#: model:ir.actions.report,print_report_name:dental_insurance.action_report_claim_form
+msgid "'Claim - %s' % (object.name)"
+msgstr ""
 
 #. module: dental_insurance
-#: model:ir.ui.menu,name:dental_insurance.menu_policies
-msgid "Policies"
-msgstr "بوليصات التأمين"
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid ""
+"<br/>\n"
+"                                <strong>Appointment:</strong>"
+msgstr "<br/>\n                                <strong>الموعد:</strong>"
 
 #. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid ""
+"<br/>\n"
+"                                <strong>Claim Date:</strong>"
+msgstr "<br/>\n                                <strong>تاريخ المطالبة:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid ""
+"<br/>\n"
+"                                <strong>Group No.:</strong>"
+msgstr "<br/>\n                                <strong>رقم المجموعة:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid ""
+"<br/>\n"
+"                                <strong>Member ID:</strong>"
+msgstr "<br/>\n                                <strong>رقم العضوية:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid ""
+"<br/>\n"
+"                                <strong>Policy No.:</strong>"
+msgstr "<br/>\n                                <strong>رقم الوثيقة:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Approved Amount</strong>"
+msgstr "<strong>المبلغ الموافق عليه</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Clinic — authorised signature &amp; stamp</strong>"
+msgstr "<strong>العيادة — التوقيع المعتمد والختم</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Patient Portion</strong>"
+msgstr "<strong>حصة المريض</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Patient:</strong>"
+msgstr "<strong>المريض:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Payer:</strong>"
+msgstr "<strong>جهة الدفع:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Pre-Auth Ref.:</strong>"
+msgstr "<strong>رقم الموافقة المسبقة:</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Total Billed</strong>"
+msgstr "<strong>إجمالي المفوتر</strong>"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "<strong>Treating Dentist — signature &amp; stamp</strong>"
+msgstr "<strong>طبيب الأسنان المعالج — التوقيع والختم</strong>"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_needaction
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__active
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_policy__state__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__annual_max
+msgid "Annual Maximum"
+msgstr "الحد الأقصى السنوي"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__appointment_id
+msgid "Appointment"
+msgstr "موعد"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form
+msgid "Approve"
+msgstr "موافقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__approved
+msgid "Approved"
+msgstr "موافَق عليه"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__approved_amount
+msgid "Approved Amount"
+msgstr "المبلغ المعتمد"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "Attached Supporting Documents"
+msgstr "المستندات الداعمة المرفقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_attachment_count
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_policy__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__claim_count
+msgid "Claim Count"
+msgstr "عدد المطالبات"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__claim_date
+msgid "Claim Date"
+msgstr "تاريخ المطالبة"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_insurer_form_v2
+msgid "Claim Form Template (printed on claims for this payer)"
+msgstr "قالب نموذج المطالبة (يُطبع على مطالبات هذه الجهة الدافعة)"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__claim_template_body
+msgid "Claim Form Template Text"
+msgstr "نص قالب نموذج المطالبة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__name
+msgid "Claim No."
+msgstr "رقم المطالبة"
+
+#. module: dental_insurance
+#: model:ir.actions.act_window,name:dental_insurance.action_claim
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__claim_ids
 #: model:ir.ui.menu,name:dental_insurance.menu_claims
 msgid "Claims"
 msgstr "مطالبات التأمين"
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__requires_pre_auth
+#: model:ir.model.fields,help:dental_insurance.field_dental_insurer__requires_pre_auth
+msgid ""
+"Claims for this payer must be pre-authorised (with supporting documents) "
+"before approval."
+msgstr "يجب الحصول على موافقة مسبقة لمطالبات هذه الجهة الدافعة (مع المستندات الداعمة) قبل الاعتماد."
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__partner_id
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__coverage_pct
+msgid "Coverage %"
+msgstr "نسبة التغطية %"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__create_uid
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__create_uid
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__create_date
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__create_date
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_insurer_form_v2
+msgid "Declarations, submission address, payer-specific instructions..."
+msgstr "الإقرارات، عنوان التقديم، تعليمات خاصة بجهة الدفع..."
+
+#. module: dental_insurance
+#: model:ir.model,name:dental_insurance.model_dental_insurer
+msgid "Dental Insurance Company"
+msgstr "شركة تأمين الأسنان"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__display_name
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__display_name
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__email
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_policy__state__expired
+msgid "Expired"
+msgstr "منتهي"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_follower_ids
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_partner_ids
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__group_number
+msgid "Group Number"
+msgstr "رقم المجموعة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__has_message
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__id
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__id
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__message_needaction
+#: model:ir.model.fields,help:dental_insurance.field_dental_policy__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__message_has_error
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__message_has_sms_error
+#: model:ir.model.fields,help:dental_insurance.field_dental_policy__message_has_error
+#: model:ir.model.fields,help:dental_insurance.field_dental_policy__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
 
 #. module: dental_insurance
 #: model:ir.ui.menu,name:dental_insurance.menu_insurance_root
@@ -29,121 +329,342 @@ msgid "Insurance"
 msgstr "التأمين"
 
 #. module: dental_insurance
-msgid "Annual Maximum"
-msgstr "الحد الأقصى السنوي"
+#: model:ir.model,name:dental_insurance.model_dental_claim
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "Insurance Claim"
+msgstr "مطالبة التأمين"
 
 #. module: dental_insurance
-msgid "Appointment"
-msgstr "الموعد"
+#: model:ir.actions.report,name:dental_insurance.action_report_claim_form
+msgid "Insurance Claim Form"
+msgstr "نموذج مطالبة التأمين"
 
 #. module: dental_insurance
-msgid "Approve"
-msgstr "الموافقة"
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__insurer_id
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__insurer_id
+msgid "Insurer"
+msgstr "شركة التأمين"
 
 #. module: dental_insurance
-msgid "Approved Amount"
-msgstr "المبلغ المعتمد"
+#: model:ir.actions.act_window,name:dental_insurance.action_insurer
+#: model:ir.ui.menu,name:dental_insurance.menu_insurers
+msgid "Insurers"
+msgstr "شركات التأمين"
 
 #. module: dental_insurance
-msgid "Claim No."
-msgstr "رقم المطالبة"
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_is_follower
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_is_follower
+msgid "Is Follower"
+msgstr ""
 
 #. module: dental_insurance
-msgid "Contact"
-msgstr "جهة الاتصال"
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__write_uid
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__write_uid
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__write_uid
+msgid "Last Updated by"
+msgstr ""
 
 #. module: dental_insurance
-msgid "Coverage %"
-msgstr "نسبة التغطية %"
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__write_date
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__write_date
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__write_date
+msgid "Last Updated on"
+msgstr ""
 
 #. module: dental_insurance
-msgid "Group Number"
-msgstr "رقم المجموعة"
-
-#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form
 msgid "Mark Paid"
-msgstr "وضع علامة مدفوع"
+msgstr "تعليم كمدفوع"
 
 #. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__member_id
 msgid "Member ID"
 msgstr "رقم العضوية"
 
 #. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_has_error
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_ids
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__notes
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__notes
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_needaction_counter
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_has_error_counter
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__message_needaction_counter
+#: model:ir.model.fields,help:dental_insurance.field_dental_policy__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__message_has_error_counter
+#: model:ir.model.fields,help:dental_insurance.field_dental_policy__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__partially_approved
+msgid "Partially Approved"
+msgstr "موافق عليها جزئياً"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__patient_id
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__patient_id
+msgid "Patient"
+msgstr "مريض"
+
+#. module: dental_insurance
+#: model:ir.model,name:dental_insurance.model_dental_policy
+msgid "Patient Insurance Policy"
+msgstr "وثيقة تأمين المريض"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__patient_portion
 msgid "Patient Portion"
 msgstr "حصة المريض"
 
 #. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__requires_pre_auth
+msgid "Payer Needs Pre-Auth"
+msgstr "الجهة الدافعة تتطلب موافقة مسبقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_insurer__claim_template_body
+msgid ""
+"Payer-specific header/instructions printed at the top of the claim form "
+"(e.g. required declarations, submission address)."
+msgstr "ترويسة/تعليمات خاصة بالجهة الدافعة تُطبع أعلى نموذج المطالبة (مثل الإقرارات المطلوبة، عنوان التقديم)."
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__phone
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: dental_insurance
+#: model:ir.actions.act_window,name:dental_insurance.action_policy
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__policy_ids
+#: model:ir.ui.menu,name:dental_insurance.menu_policies
+msgid "Policies"
+msgstr "بوليصات التأمين"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__policy_id
+msgid "Policy"
+msgstr "الوثيقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__policy_count
+msgid "Policy Count"
+msgstr "عدد الوثائق"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__name
 msgid "Policy Number"
 msgstr "رقم بوليصة التأمين"
 
 #. module: dental_insurance
-msgid "Pre-Authorise"
-msgstr "تفويض مسبق"
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__pre_auth_date
+msgid "Pre-Auth Date"
+msgstr "تاريخ الموافقة المسبقة"
 
 #. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__pre_auth_attachment_ids
+msgid "Pre-Auth Documents"
+msgstr "مستندات الموافقة المسبقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__pre_auth_no
+msgid "Pre-Auth Reference"
+msgstr "مرجع الموافقة المسبقة"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form_v2
+msgid "Pre-Authorisation"
+msgstr "الموافقة المسبقة"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form
+msgid "Pre-Authorise"
+msgstr "موافقة مسبقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__pre_auth
+msgid "Pre-Authorised"
+msgstr "موافَق عليه مسبقاً"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form
 msgid "Reject"
 msgstr "رفض"
 
 #. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__rejected
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__rejection_reason
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form
 msgid "Rejection reason..."
 msgstr "سبب الرفض..."
 
 #. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__requires_pre_auth
+msgid "Requires Pre-Authorisation"
+msgstr "يتطلب موافقة مسبقة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__message_has_sms_error
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__state
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.view_claim_form
 msgid "Submit"
 msgstr "إرسال"
 
 #. module: dental_insurance
+#: model:ir.model.fields.selection,name:dental_insurance.selection__dental_claim__state__submitted
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__pre_auth_attachment_ids
+msgid ""
+"Supporting documents for pre-authorisation: X-rays, treatment plan, cost "
+"estimate."
+msgstr "مستندات داعمة للموافقة المسبقة: صور الأشعة، خطة العلاج، تقدير التكلفة."
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__total_amount
 msgid "Total Billed"
 msgstr "إجمالي المفوتر"
 
 #. module: dental_insurance
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "Treatment"
+msgstr "العلاج"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__treatment_ids
 msgid "Treatments"
 msgstr "العلاجات"
 
 #. module: dental_insurance
-msgid "Valid From"
-msgstr "ساري من"
+#: model_terms:ir.ui.view,arch_db:dental_insurance.report_claim_form
+msgid "Treatments Claimed"
+msgstr "العلاجات المطالب بها"
 
 #. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__start_date
+msgid "Valid From"
+msgstr "صالح من"
+
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__end_date
 msgid "Valid To"
-msgstr "ساري حتى"
+msgstr "صالح حتى"
 
-#. module: dental_insurance_v2
-#: model:ir.model.fields,field_description:dental_insurance_v2.field_dental_insurer__requires_pre_auth
-msgid "Requires Pre-Authorisation"
-msgstr "يتطلب موافقة مسبقة"
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_insurer__website
+msgid "Website"
+msgstr "الموقع الإلكتروني"
 
-#. module: dental_insurance_v2
-#: model:ir.model.fields,field_description:dental_insurance_v2.field_dental_insurer__claim_template_body
-msgid "Claim Form Template Text"
-msgstr "نص نموذج المطالبة"
+#. module: dental_insurance
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_claim__website_message_ids
+#: model:ir.model.fields,field_description:dental_insurance.field_dental_policy__website_message_ids
+msgid "Website Messages"
+msgstr ""
 
-#. module: dental_insurance_v2
-#: model:ir.model.fields,field_description:dental_insurance_v2.field_dental_claim__pre_auth_attachment_ids
-msgid "Pre-Auth Documents"
-msgstr "مستندات الموافقة المسبقة"
-
-#. module: dental_insurance_v2
-#: model:ir.model.fields,field_description:dental_insurance_v2.field_dental_claim__pre_auth_no
-msgid "Pre-Auth Reference"
-msgstr "رقم الموافقة المسبقة"
-
-#. module: dental_insurance_v2
-#: model:ir.model.fields,field_description:dental_insurance_v2.field_dental_claim__pre_auth_date
-msgid "Pre-Auth Date"
-msgstr "تاريخ الموافقة المسبقة"
-
-#. module: dental_insurance_v2
-#: model:ir.model.fields,field_description:dental_insurance_v2.field_dental_claim__requires_pre_auth
-msgid "Payer Needs Pre-Auth"
-msgstr "الجهة تتطلب موافقة مسبقة"
-
-#. module: dental_insurance_v2
-#: model_terms:ir.ui.view,arch_db:dental_insurance_v2.view_claim_form_v2
-msgid "Pre-Authorisation"
-msgstr "الموافقة المسبقة"
-
-#. module: dental_insurance_v2
-#: model:ir.actions.report,name:dental_insurance_v2.action_report_claim_form
-msgid "Insurance Claim Form"
-msgstr "نموذج مطالبة التأمين"
+#. module: dental_insurance
+#: model:ir.model.fields,help:dental_insurance.field_dental_claim__website_message_ids
+#: model:ir.model.fields,help:dental_insurance.field_dental_policy__website_message_ids
+msgid "Website communication history"
+msgstr ""

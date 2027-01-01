@@ -1,244 +1,440 @@
-# Translation for dental_patient_portal - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_portal
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_home_dental
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_appointments
-msgid "My Appointments"
-msgstr "مواعيدي"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+msgid ""
+"&amp;nbsp;|&amp;nbsp;\n"
+"                    Outstanding:"
+msgstr "&amp;nbsp;|&amp;nbsp;\n                    المستحق:"
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_home_dental
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_prescriptions
-msgid "My Prescriptions"
-msgstr "وصفاتي الطبية"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_home_dental
+msgid "/my/appointments"
+msgstr ""
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_appointments
-msgid "No appointments found."
-msgstr "لا توجد مواعيد."
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_home_dental_v2
+msgid "/my/dental/documents"
+msgstr ""
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_appointments
-msgid "Ref"
-msgstr "المرجع"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_home_dental_v2
+msgid "/my/dental/invoices"
+msgstr ""
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_appointments
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_prescriptions
-msgid "Date"
-msgstr "التاريخ"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_home_dental
+msgid "/my/prescriptions"
+msgstr ""
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_appointments
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_prescriptions
-msgid "Dentist"
-msgstr "طبيب الأسنان"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_home_dental_v2
+msgid "/my/treatment-plans"
+msgstr ""
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_appointments
-msgid "Status"
-msgstr "الحالة"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "<option value=\"\">-- Any Available --</option>"
+msgstr "<option value=\"\">-- أي متاح --</option>"
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_prescriptions
-msgid "No prescriptions found."
-msgstr "لا توجد وصفات طبية."
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "<strong>Accept this Plan</strong>"
+msgstr "<strong>قبول هذه الخطة</strong>"
 
-#. module: dental_patient_portal
-#: model:ir.ui.view,arch_db:dental_patient_portal.portal_my_prescriptions
-msgid "Diagnosis"
-msgstr "التشخيص"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "<strong>Decline this Plan</strong>"
+msgstr "<strong>رفض هذه الخطة</strong>"
 
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_home_dental_v2
-msgid "My Treatment Plans"
-msgstr "خططي العلاجية"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "<strong>Planned Sessions</strong>"
+msgstr "<strong>الجلسات المخططة</strong>"
 
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_home_dental_v2
-msgid "Payment History"
-msgstr "سجل المدفوعات"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Accepted By"
+msgstr "قَبِلها"
 
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_home_dental_v2
-msgid "My Documents"
-msgstr "وثائقي"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Accepted On"
+msgstr "تاريخ القبول"
 
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "My Treatment Plans"
-msgstr "خططي العلاجية"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+msgid "Amount (IQD)"
+msgstr "المبلغ (د.ع)"
 
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "No treatment plans found."
-msgstr "لا توجد خطط علاجية."
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+msgid "Appointment"
+msgstr "موعد"
 
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "Ref"
-msgstr "المرجع"
-
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "Dentist"
-msgstr "طبيب الأسنان"
-
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "Sessions"
-msgstr "الجلسات"
-
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "Total Cost"
-msgstr "التكلفة الإجمالية"
-
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "Status"
-msgstr "الحالة"
-
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "Review"
-msgstr "مراجعة"
-
-#. module: dental_portal_v2
-#: model_terms:ir.ui.view,arch_db:dental_portal_v2.portal_treatment_plans
-msgid "View"
-msgstr "عرض"
-
-#. module: dental_portal_booking
-#: model:ir.model.fields,field_description:dental_portal_booking.field_dental_appointment__booking_source
-msgid "Booking Source"
-msgstr "مصدر الحجز"
-
-#. module: dental_portal_booking
-#: model:ir.model.fields.selection,name:dental_portal_booking.selection__dental_appointment__booking_source__manual
-msgid "Manual"
-msgstr "يدوي"
-
-#. module: dental_portal_booking
-#: model:ir.model.fields.selection,name:dental_portal_booking.selection__dental_appointment__booking_source__online
-msgid "Online Portal"
-msgstr "البوابة الإلكترونية"
-
-#. module: dental_portal_booking
-#: model:ir.model.fields.selection,name:dental_portal_booking.selection__dental_appointment__booking_source__phone
-msgid "Phone"
-msgstr "هاتف"
-
-#. module: dental_portal_booking
-#: model:ir.model.fields,field_description:dental_portal_booking.field_dental_appointment__patient_notes
-msgid "Patient Notes"
-msgstr "ملاحظات المريض"
-
-#. module: dental_portal_booking
-#: model:ir.actions.act_url,name:dental_portal_booking.action_book_appointment_page
-msgid "Book Appointment (Website)"
-msgstr "حجز موعد (الموقع الإلكتروني)"
-
-#. module: dental_portal_booking
-#: model:ir.ui.menu,name:dental_portal_booking.menu_dental_book_link
-msgid "Online Booking Page"
-msgstr "صفحة الحجز الإلكتروني"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Book a Dental Appointment"
-msgstr "احجز موعداً لطب الأسنان"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Full Name *"
-msgstr "الاسم الكامل *"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Mobile"
-msgstr "الهاتف المحمول"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Preferred Date *"
-msgstr "التاريخ المفضل *"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Preferred Dentist"
-msgstr "طبيب الأسنان المفضل"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "-- Any Available --"
-msgstr "-- أي طبيب متاح --"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Notes / Chief Complaint"
-msgstr "ملاحظات / الشكوى الرئيسية"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_page
-msgid "Request Appointment"
-msgstr "طلب موعد"
-
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_success
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_success
 msgid "Appointment Request Received!"
 msgstr "تم استلام طلب الموعد!"
 
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_success
-msgid "Thank you. We will contact you shortly to confirm your appointment."
-msgstr "شكراً لك. سنتواصل معك قريباً لتأكيد موعدك."
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page_slots
+msgid "Available Times *"
+msgstr "الأوقات المتاحة *"
 
-#. module: dental_portal_booking
-#: model:ir.ui.view,arch_db:dental_portal_booking.booking_success
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_success
 msgid "Book Another"
-msgstr "احجز موعداً آخر"
+msgstr "حجز موعد آخر"
 
-#. module: dental_portal_booking
-#: code:addons/dental_portal_booking/controllers/main.py:0
-#, python-format
-msgid "Please fill all required fields."
-msgstr "يرجى ملء جميع الحقول المطلوبة."
+#. module: dental_portal
+#: model:ir.actions.act_url,name:dental_portal.action_book_appointment_page
+msgid "Book Appointment (Website)"
+msgstr "حجز موعد (الموقع الإلكتروني)"
 
-#. module: dental_portal_booking
-#: code:addons/dental_portal_booking/controllers/main.py:0
-#, python-format
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Book a Dental Appointment"
+msgstr "احجز موعداً لدى طبيب الأسنان"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_appointment__booking_source
+msgid "Booking Source"
+msgstr "مصدر الحجز"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
 msgid ""
-"No dentists are currently available for online booking. Please call the "
-"clinic."
+"By entering your full name and clicking Accept, you\n"
+"                                        confirm that you agree to proceed with the treatment\n"
+"                                        plan as outlined above."
+msgstr "بإدخال اسمك الكامل والنقر على قبول، فإنك\n                                        تؤكد موافقتك على المضي في خطة العلاج\n                                        كما هي موضحة أعلاه."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Cost (IQD)"
+msgstr "التكلفة (IQD)"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__create_uid
+msgid "Created by"
 msgstr ""
-"لا يوجد أطباء أسنان متاحون حالياً للحجز الإلكتروني. يرجى الاتصال بالعيادة."
 
-#. module: dental_portal_booking
-#: code:addons/dental_portal_booking/controllers/main.py:0
-#, python-format
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_appointments
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_prescriptions
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Decline Reason"
+msgstr "سبب الرفض"
+
+#. module: dental_portal
+#: model:ir.model,name:dental_portal.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_appointments
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_prescriptions
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_prescriptions
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Diagnosis"
+msgstr "التشخيص"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+msgid "Document"
+msgstr "المستند"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+msgid "Due (IQD)"
+msgstr "المستحق (IQD)"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Enter your full name"
+msgstr "أدخل اسمك الكامل"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Estimated Total"
+msgstr "الإجمالي التقديري"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Full Name *"
+msgstr "الاسم الكامل *"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "IQD"
+msgstr "د.ع"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
 msgid ""
-"We could not register your booking. Please call the clinic or try again "
-"later."
-msgstr "تعذر تسجيل حجزك. يرجى الاتصال بالعيادة أو المحاولة مرة أخرى لاحقاً."
+"If you would like to decline, you can optionally\n"
+"                                        provide a reason. The clinic will reach out to\n"
+"                                        discuss alternatives."
+msgstr "إذا رغبت في الرفض، يمكنك اختياريًا\n                                        ذكر السبب. ستتواصل معك العيادة\n                                        لمناقشة البدائل."
 
-#. module: dental_portal_booking
+#. module: dental_portal
 #. odoo-python
-#: code:addons/dental_portal_booking/controllers/main.py:0
+#: code:addons/dental_portal/controllers/dental_booking_slots_main.py:0
+#: code:addons/dental_portal/controllers/dental_portal_booking_main.py:0
 msgid "Invalid appointment date."
 msgstr "تاريخ الموعد غير صالح."
 
-#. module: dental_portal_booking
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+msgid "Invoice #"
+msgstr "رقم الفاتورة"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__ip_address
+msgid "Ip Address"
+msgstr "عنوان IP"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Leave this field empty"
+msgstr "اترك هذا الحقل فارغاً"
+
+#. module: dental_portal
+#: model:ir.model.fields.selection,name:dental_portal.selection__dental_appointment__booking_source__manual
+msgid "Manual"
+msgstr "يدوي"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Mobile"
+msgstr "الجوال"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "My Account"
+msgstr "حسابي"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_appointments
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_home_dental
+msgid "My Appointments"
+msgstr "مواعيدي"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_home_dental_v2
+msgid "My Documents"
+msgstr "مستنداتي"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_home_dental
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_prescriptions
+msgid "My Prescriptions"
+msgstr "وصفاتي الطبية"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_home_dental_v2
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "My Treatment Plans"
+msgstr "خطط علاجي"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_appointments
+msgid "No appointments found."
+msgstr "لم يتم العثور على مواعيد."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+msgid "No dental invoices found."
+msgstr "لم يتم العثور على فواتير أسنان."
+
+#. module: dental_portal
 #. odoo-python
-#: code:addons/dental_portal_booking/controllers/main.py:0
+#: code:addons/dental_portal/controllers/dental_portal_booking_main.py:0
+msgid ""
+"No dentists are currently available for online booking. Please call the "
+"clinic."
+msgstr "لا يوجد أطباء أسنان متاحون حالياً للحجز الإلكتروني. يرجى الاتصال بالعيادة."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+msgid "No documents found."
+msgstr "لم يتم العثور على مستندات."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page_slots
+msgid "No free times on this date — please pick another day."
+msgstr "لا توجد أوقات متاحة في هذا التاريخ — يرجى اختيار يوم آخر."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_prescriptions
+msgid "No prescriptions found."
+msgstr "لم يتم العثور على وصفات طبية."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "No treatment plans found."
+msgstr "لم يتم العثور على خطط علاج."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Notes / Chief Complaint"
+msgstr "ملاحظات / الشكوى الرئيسية"
+
+#. module: dental_portal
+#: model:ir.ui.menu,name:dental_portal.menu_dental_book_link
+msgid "Online Booking Page"
+msgstr "صفحة الحجز الإلكتروني"
+
+#. module: dental_portal
+#: model:ir.model.fields.selection,name:dental_portal.selection__dental_appointment__booking_source__online
+msgid "Online Portal"
+msgstr "البوابة الإلكترونية"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_appointment__patient_notes
+msgid "Patient Notes"
+msgstr "ملاحظات المريض"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_home_dental_v2
+msgid "Payment History"
+msgstr "سجل المدفوعات"
+
+#. module: dental_portal
+#: model:ir.model.fields.selection,name:dental_portal.selection__dental_appointment__booking_source__phone
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Please enter your full name to confirm acceptance."
+msgstr "يرجى إدخال اسمك الكامل لتأكيد القبول."
+
+#. module: dental_portal
+#. odoo-python
+#: code:addons/dental_portal/controllers/dental_booking_slots_main.py:0
+#: code:addons/dental_portal/controllers/dental_portal_booking_main.py:0
+msgid "Please fill all required fields."
+msgstr "يرجى تعبئة جميع الحقول المطلوبة."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Preferred Date *"
+msgstr "التاريخ المفضل *"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Preferred Dentist"
+msgstr "طبيب الأسنان المفضل"
+
+#. module: dental_portal
+#: model:ir.model,name:dental_portal.model_dental_booking_attempt
+msgid "Public Booking Attempt (rate-limit log)"
+msgstr "محاولة حجز عامة (سجل تحديد المعدل)"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Reason (optional)"
+msgstr "السبب (اختياري)"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_appointments
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "Ref"
+msgstr "المرجع"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_page
+msgid "Request Appointment"
+msgstr "طلب موعد"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "Review"
+msgstr "تقييم"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "Sessions"
+msgstr "الجلسات"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+msgid "Signed By"
+msgstr "الموقِّع"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_appointment__booking_slot_display
+msgid "Slot"
+msgstr "الفترة"
+
+#. module: dental_portal
+#. odoo-python
+#: code:addons/dental_portal/controllers/dental_booking_slots_main.py:0
+msgid "Sorry, that time was just taken. Please pick another slot."
+msgstr "عذرًا، تم حجز هذا الوقت للتو. يُرجى اختيار موعد آخر."
+
+#. module: dental_portal
+#. odoo-python
+#: code:addons/dental_portal/controllers/dental_portal_booking_main.py:0
 msgid ""
 "Sorry, there is no free time on that day. Please pick another date or call "
 "the clinic."
@@ -246,22 +442,129 @@ msgstr ""
 "عذراً، لا توجد أوقات متاحة في هذا اليوم. يرجى اختيار تاريخ آخر أو الاتصال "
 "بالعيادة."
 
-#. module: dental_booking_slots
-#: model:ir.model.fields,field_description:dental_booking_slots.field_dental_appointment__booking_slot
+#. module: dental_portal
+#: model:ir.model.fields,help:dental_portal.field_dental_appointment__booking_slot
+msgid ""
+"Start time of the booked 30-min slot (in hours). 0 = whole-shift booking "
+"(manual/legacy)."
+msgstr "وقت بدء فترة الحجز ذات 30 دقيقة (بالساعات). 0 = حجز الوردية كاملة (يدوي/قديم)."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_documents
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_my_appointments
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "Status"
+msgstr "الحالة"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.booking_success
+msgid "Thank you. We will contact you shortly to confirm your appointment."
+msgstr "شكرًا لك. سنتواصل معك قريبًا لتأكيد موعدك."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "This plan is no longer awaiting your decision."
+msgstr "هذه الخطة لم تعد بانتظار قرارك."
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_appointment__booking_slot
 msgid "Time Slot"
-msgstr "الوقت المحجوز"
+msgstr "الفترة الزمنية"
 
-#. module: dental_booking_slots
-#: model:ir.model.fields,field_description:dental_booking_slots.field_dental_appointment__booking_slot_display
-msgid "Slot"
-msgstr "الوقت"
+#. module: dental_portal
+#. odoo-python
+#: code:addons/dental_portal/controllers/dental_portal_booking_main.py:0
+msgid ""
+"Too many booking requests from this connection. Please try again later or "
+"call the clinic directly."
+msgstr "طلبات حجز كثيرة جداً من هذا الاتصال. يرجى المحاولة لاحقاً أو الاتصال بالعيادة مباشرة."
 
-#. module: dental_booking_slots
-#: model_terms:ir.ui.view,arch_db:dental_booking_slots.booking_page_slots
-msgid "Available Times *"
-msgstr "الأوقات المتاحة *"
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "Total Cost"
+msgstr "التكلفة الإجمالية"
 
-#. module: dental_booking_slots
-#: model_terms:ir.ui.view,arch_db:dental_booking_slots.booking_page_slots
-msgid "No free times on this date — please pick another day."
-msgstr "لا توجد أوقات متاحة في هذا التاريخ — يرجى اختيار يوم آخر."
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_dental_invoices
+msgid "Total paid:"
+msgstr "إجمالي المدفوع:"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Treatment"
+msgstr "العلاج"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Treatment Plan —"
+msgstr "خطة العلاج —"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Treatment Plans"
+msgstr "خطط العلاج"
+
+#. module: dental_portal
+#: model:ir.model.fields,help:dental_portal.field_dental_booking_attempt__was_spam
+msgid "True if the honeypot field was filled in."
+msgstr "صحيح إذا تمت تعبئة حقل مصيدة الروبوتات."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_treatment_plans
+msgid "View"
+msgstr "عرض"
+
+#. module: dental_portal
+#: model:ir.model.fields,field_description:dental_portal.field_dental_booking_attempt__was_spam
+msgid "Was Spam"
+msgstr "كانت رسالة مزعجة"
+
+#. module: dental_portal
+#. odoo-python
+#: code:addons/dental_portal/controllers/dental_booking_slots_main.py:0
+#: code:addons/dental_portal/controllers/dental_portal_booking_main.py:0
+msgid ""
+"We could not register your booking. Please call the clinic or try again "
+"later."
+msgstr "تعذّر تسجيل حجزك. يرجى الاتصال بالعيادة أو المحاولة لاحقاً."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid ""
+"You have declined this treatment plan. Please contact the clinic\n"
+"                        if you have questions."
+msgstr "لقد رفضت خطة العلاج هذه. يُرجى التواصل مع العيادة\n                        إذا كانت لديك أي أسئلة."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "Your Full Name (printed)"
+msgstr "اسمك الكامل (بخط واضح)"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "breadcrumb"
+msgstr ""
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "e.g. Too expensive, need a second opinion…"
+msgstr "مثال: مكلف جداً، أحتاج إلى رأي ثانٍ…"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "✓ Accept Treatment Plan"
+msgstr "✓ قبول خطة العلاج"
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid ""
+"✓ You have accepted this treatment plan. The clinic will contact you\n"
+"                        to schedule your sessions."
+msgstr "✓ لقد قبلت خطة العلاج هذه. ستتواصل معك العيادة\n                        لتحديد مواعيد جلساتك."
+
+#. module: dental_portal
+#: model_terms:ir.ui.view,arch_db:dental_portal.portal_plan_detail
+msgid "✗ Decline Treatment Plan"
+msgstr "✗ رفض خطة العلاج"

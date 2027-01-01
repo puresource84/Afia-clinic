@@ -1,17 +1,703 @@
-# Translation for dental_soap_notes - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_soap_notes
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_soap_notes
+#: model:ir.actions.report,print_report_name:dental_soap_notes.action_report_soap_note
+msgid ""
+"\n"
+"            ('SOAP-%s-%s' % (object.appointment_id.appointment_no or '', object.note_date)).replace('/','-')\n"
+"        "
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "&amp;nbsp;"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "&amp;nbsp;·&amp;nbsp;"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<span style=\"color:#1E8449; font-weight:600;\">✓ Signed / موقّعة</span>"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<span style=\"color:#999;\">—</span>"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<span style=\"color:#E67E22;\">Draft / مسودة</span>"
+msgstr "<span style=\"color:#E67E22;\">مسودة</span>"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Appointment / الموعد:</strong>&amp;nbsp;"
+msgstr "<strong>الموعد:</strong>&amp;nbsp;"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>CDT Codes:</strong>&amp;nbsp;"
+msgstr "<strong>رموز CDT:</strong>&amp;nbsp;"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Dentist / الطبيب:</strong>&amp;nbsp;"
+msgstr "<strong>الطبيب:</strong>&amp;nbsp;"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Patient / المريض:</strong><br/>"
+msgstr "<strong>المريض:</strong><br/>"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Signed by:</strong>"
+msgstr "<strong>وقّع بواسطة:</strong>"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Status / الحالة:</strong>&amp;nbsp;"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Teeth / الأسنان:</strong>&amp;nbsp;"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Visit Date / تاريخ الزيارة:</strong>&amp;nbsp;"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "<strong>Vital Signs:</strong>"
+msgstr "<strong>العلامات الحيوية:</strong>"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid ""
+"<strong>✍ Signed</strong> — This note will lock automatically 24 hours after"
+" signing."
+msgstr "<strong>✍ موقّعة</strong> — ستُقفل هذه الملاحظة تلقائيًا بعد 24 ساعة من التوقيع."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid ""
+"<strong>🔒 Locked</strong> — This note was signed more than 24 hours ago and "
+"is read-only. Contact your system administrator to make corrections."
+msgstr "<strong>🔒 مقفلة</strong> — تم توقيع هذه الملاحظة منذ أكثر من 24 ساعة وهي للقراءة فقط. تواصل مع مسؤول النظام لإجراء أي تصحيحات."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_sentence__text
+msgid "A single clinical phrase or sentence for this SOAP section."
+msgstr "عبارة أو جملة سريرية واحدة لهذا القسم من SOAP."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "A — Assessment"
+msgstr "A — التقييم"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "A — Assessment (Diagnosis)"
+msgstr "ت — التقييم (التشخيص)"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "A — Assessment / التشخيص"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__active
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__active
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Add a new assessment / diagnosis…"
+msgstr "أضف تقييمًا / تشخيصًا جديدًا…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Add a new objective finding…"
+msgstr "إضافة نتيجة فحص موضوعية جديدة…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Add a new plan / treatment entry…"
+msgstr "إضافة خطة / إدخال علاج جديد…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Add a new subjective phrase…"
+msgstr "أضف عبارة ذاتية جديدة…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.actions.act_window,help:dental_soap_notes.action_soap_sentences
+msgid ""
+"Add clinical phrases here or type directly in the\n"
+"                <b>Clinical Note</b> form — new phrases are saved automatically."
+msgstr "أضف العبارات السريرية هنا أو اكتب مباشرة في نموذج\n                <b>الملاحظة السريرية</b> — تُحفظ العبارات الجديدة تلقائيًا."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__template_id
+msgid "Apply Template"
+msgstr "تطبيق قالب"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__appointment_id
+msgid "Appointment"
+msgstr "الموعد"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__a_ids
+#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__a
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Assessment"
+msgstr "التقييم (التشخيص)"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__a_sentence_ids
+msgid "Assessment Entries"
+msgstr "إدخالات التقييم"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "BP 120/80, Pulse 72 (if relevant)"
+msgstr "ضغط الدم 120/80، النبض 72 (إن وُجد)"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__vital_signs
+msgid "BP, pulse, SpO₂ — only if relevant (e.g. sedation cases)."
+msgstr "ضغط الدم، النبض، SpO₂ — فقط عند الحاجة (مثل حالات التخدير)."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__cdt_codes
+msgid "CDT / Procedure Codes"
+msgstr "رموز الإجراءات / CDT"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_sentence__template_id
+msgid "Categorize this entry under a procedure template (optional)."
+msgstr "صنّف هذا الإدخال ضمن قالب إجراء (اختياري)."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__name
+msgid "Category Name"
+msgstr "اسم الفئة"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__chief_complaint
+msgid "Chief Complaint"
+msgstr "الشكوى الرئيسية"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__chief_complaint
+msgid "Chief Complaint (default)"
+msgstr "الشكوى الرئيسية (افتراضية)"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Clinical Note"
+msgstr "ملاحظة سريرية"
+
+#. module: dental_soap_notes
+#: model:ir.actions.act_window,name:dental_soap_notes.action_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_appointment__soap_note_ids
+#: model:ir.ui.menu,name:dental_soap_notes.menu_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_appointment_soap_button
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_list
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+msgid "Clinical Notes"
+msgstr "الملاحظات السريرية"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__color
+msgid "Color Index"
+msgstr "مؤشر اللون"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__cdt_codes
+msgid "Comma-separated CDT codes for this visit (e.g. D7140, D0220)."
+msgstr "رموز CDT لهذه الزيارة مفصولة بفواصل (مثل D7140، D0220)."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_template__cdt_codes
+msgid "Comma-separated CDT codes pre-loaded when template is applied."
+msgstr "رموز CDT مفصولة بفواصل تُحمَّل مسبقًا عند تطبيق القالب."
+
+#. module: dental_soap_notes
+#: model:dental.soap.template,name:dental_soap_notes.soap_tmpl_composite
+msgid "Composite Filling"
+msgstr "حشوة كومبوزيت"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__text
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_form
+msgid "Content"
+msgstr "المحتوى"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_list
+msgid "Content Phrase"
+msgstr "العبارة"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__create_uid
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__create_uid
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__create_uid
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__create_date
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__create_date
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__create_date
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:dental.soap.template,name:dental_soap_notes.soap_tmpl_crown
+msgid "Crown Preparation"
+msgstr "تحضير التاج"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "D7140, D0220"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__cdt_codes
+msgid "Default CDT / Procedure Codes"
+msgstr "رموز الإجراءات الافتراضية"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Default chief complaint for this procedure"
+msgstr "الشكوى الرئيسية الافتراضية لهذا الإجراء"
+
+#. module: dental_soap_notes
+#: model:ir.model,name:dental_soap_notes.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__dentist_id
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__display_name
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__display_name
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_note__state__draft
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_form
+msgid "Enter the clinical phrase or sentence…"
+msgstr "أدخل العبارة أو الجملة السريرية…"
+
+#. module: dental_soap_notes
+#: model:dental.soap.template,name:dental_soap_notes.soap_tmpl_extraction
+msgid "Extraction (Simple)"
+msgstr "قلع (بسيط)"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__id
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__id
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__id
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__message_has_error
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__write_uid
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__write_uid
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__write_uid
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__write_date
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__write_date
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__write_date
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__is_locked
+msgid "Locked"
+msgstr "مقفل"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+msgid "My Notes"
+msgstr "ملاحظاتي"
+
+#. module: dental_soap_notes
+#: model:dental.soap.template,name:dental_soap_notes.soap_tmpl_consult
+msgid "New Patient Consultation"
+msgstr "استشارة مريض جديد"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.actions.act_window,help:dental_soap_notes.action_soap_sentences
+msgid "No SOAP content entries yet."
+msgstr "لا توجد إدخالات محتوى SOAP بعد."
+
+#. module: dental_soap_notes
+#: model_terms:ir.actions.act_window,help:dental_soap_notes.action_soap_notes
+msgid "No clinical notes yet."
+msgstr "لا توجد ملاحظات سريرية بعد."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_appointment__soap_note_count
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__note
+msgid "Notes"
+msgstr "الملاحظات"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "O — Objective"
+msgstr "O — الفحص الموضوعي"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "O — Objective (Clinical findings)"
+msgstr "م — موضوعي (النتائج السريرية)"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "O — Objective / الفحص السريري"
+msgstr "O — الفحص السريري"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__o_ids
+#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__o
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Objective"
+msgstr "موضوعي (نتائج سريرية)"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__o_sentence_ids
+msgid "Objective Entries"
+msgstr "إدخالات موضوعية"
+
+#. module: dental_soap_notes
+#: model_terms:ir.actions.act_window,help:dental_soap_notes.action_soap_notes
+msgid ""
+"Open an appointment and click the <b>Clinical Notes</b> smart button to "
+"write a SOAP note."
+msgstr "افتح موعداً وانقر على الزر الذكي <b>الملاحظات السريرية</b> لكتابة ملاحظة SOAP."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_template__category_id
+msgid "Optional: links this template to a treatment type."
+msgstr "اختياري: يربط هذا القالب بنوع علاج."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "P — Plan"
+msgstr "P — الخطة"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "P — Plan (Treatment & Next Steps)"
+msgstr "P — الخطة (العلاج والخطوات التالية)"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "P — Plan / خطة العلاج"
+msgstr "P — خطة العلاج"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__patient_id
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+msgid "Patient"
+msgstr "المريض"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Phrase"
+msgstr "العبارة"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Phrase / Sentence"
+msgstr "عبارة / جملة"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__p_ids
+#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__p
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Plan"
+msgstr "خطة العلاج"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__p_sentence_ids
+msgid "Plan Entries"
+msgstr "إدخالات الخطة"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_template__chief_complaint
+msgid "Pre-filled into the note Chief Complaint when template is applied."
+msgstr "يُعبَّأ مسبقاً في حقل الشكوى الرئيسية في الملاحظة عند تطبيق القالب."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Procedure"
+msgstr "الإجراء"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__name
+msgid "Procedure / Template Name"
+msgstr "اسم الإجراء / القالب"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "Procedure name (e.g. Extraction, RCT)"
+msgstr "اسم الإجراء (مثل: القلع، علاج العصب)"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__display_name
+msgid "Reference"
+msgstr "مرجع"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid ""
+"Reset this signed note to Draft? This action is logged in the audit trail."
+msgstr "إعادة هذه الملاحظة الموقّعة إلى مسودة؟ يُسجَّل هذا الإجراء في سجل التدقيق."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى المسودة"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:dental.soap.template,name:dental_soap_notes.soap_tmpl_rct
+msgid "Root Canal Treatment (RCT)"
+msgstr "علاج قناة الجذر (RCT)"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
+msgid "S — Subjective"
+msgstr "S — الأعراض الذاتية"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "S — Subjective (Patient's own words)"
+msgstr "ذ — ذاتي (بكلمات المريض)"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "S — Subjective / الشكوى الرئيسية"
+msgstr "S — ذاتي / الشكوى الرئيسية"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.actions.report,name:dental_soap_notes.action_report_soap_note
 #: model:ir.model,name:dental_soap_notes.model_dental_soap_note
 msgid "SOAP Clinical Note"
 msgstr "ملاحظة سريرية SOAP"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_form
+msgid "SOAP Content Entry"
+msgstr "إدخال محتوى SOAP"
+
+#. module: dental_soap_notes
+#: model:ir.actions.act_window,name:dental_soap_notes.action_soap_sentences
+#: model:ir.ui.menu,name:dental_soap_notes.menu_soap_sentences
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_list
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "SOAP Content Library"
+msgstr "مكتبة محتوى SOAP"
 
 #. module: dental_soap_notes
 #: model:ir.model,name:dental_soap_notes.model_dental_soap_sentence
@@ -20,91 +706,88 @@ msgstr "إدخال مكتبة محتوى SOAP"
 
 #. module: dental_soap_notes
 #: model:ir.model,name:dental_soap_notes.model_dental_soap_template
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_form
 msgid "SOAP Note Template"
 msgstr "قالب ملاحظة SOAP"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__display_name
-msgid "Reference"
-msgstr "مرجع"
+#: model:ir.ui.menu,name:dental_soap_notes.menu_soap_templates
+msgid "SOAP Note Templates"
+msgstr "قوالب ملاحظات SOAP"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__appointment_id
-msgid "Appointment"
-msgstr "الموعد"
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__section
+msgid "SOAP Section"
+msgstr "قسم SOAP"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__patient_id
-msgid "Patient"
-msgstr "المريض"
+#: model:ir.actions.act_window,name:dental_soap_notes.action_soap_templates
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__template_ids
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_template_list
+msgid "SOAP Templates"
+msgstr "قوالب SOAP"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__dentist_id
-msgid "Dentist"
-msgstr "طبيب الأسنان"
+#: model:dental.soap.template,name:dental_soap_notes.soap_tmpl_cleaning
+msgid "Scaling & Polishing"
+msgstr "التنظيف والتلميع"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__note_date
-msgid "Visit Date"
-msgstr "تاريخ الزيارة"
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Section"
+msgstr "القسم"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__template_id
-msgid "Apply Template"
-msgstr "تطبيق قالب"
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__template_id
+msgid ""
+"Select a procedure template to pre-fill this note. Replaces any currently "
+"selected content library entries."
+msgstr "اختر قالب إجراء لتعبئة هذه الملاحظة مسبقًا. يستبدل أي إدخالات محددة حاليًا من مكتبة المحتوى."
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__chief_complaint
-msgid "Chief Complaint"
-msgstr "الشكوى الرئيسية"
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Select a template to pre-fill all SOAP sections below."
+msgstr "اختر قالباً لتعبئة جميع أقسام SOAP أدناه تلقائياً."
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__s_ids
-msgid "Subjective"
-msgstr "ذاتي (شكوى المريض)"
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__a_ids
+msgid "Select diagnosis/assessment statements or type new ones."
+msgstr "اختر عبارات التشخيص/التقييم أو اكتب عبارات جديدة."
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__tooth_ids
-msgid "Teeth Involved"
-msgstr "الأسنان المتضررة"
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__o_ids
+msgid "Select examination findings or type new ones to add."
+msgstr "اختر نتائج الفحص أو اكتب نتائج جديدة لإضافتها."
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__vital_signs
-msgid "Vital Signs"
-msgstr "العلامات الحيوية"
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__s_ids
+msgid "Select phrases from the content library or type new ones to add."
+msgstr "اختر عبارات من مكتبة المحتوى أو اكتب عبارات جديدة لإضافتها."
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__o_ids
-msgid "Objective"
-msgstr "موضوعي (نتائج سريرية)"
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__p_ids
+msgid "Select treatment plan / next-step entries or type new ones."
+msgstr "اختر إدخالات خطة العلاج / الخطوة التالية أو اكتب إدخالات جديدة."
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__cdt_codes
-msgid "CDT / Procedure Codes"
-msgstr "رموز الإجراءات / CDT"
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__sequence
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__sequence
+msgid "Sequence"
+msgstr "التسلسل"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__a_ids
-msgid "Assessment"
-msgstr "التقييم (التشخيص)"
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Sign Note"
+msgstr "توقيع الملاحظة"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__p_ids
-msgid "Plan"
-msgstr "خطة العلاج"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__state
-msgid "Status"
-msgstr "الحالة"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_note__state__draft
-msgid "Draft"
-msgstr "مسودة"
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Signature"
+msgstr "التوقيع"
 
 #. module: dental_soap_notes
 #: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_note__state__signed
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
 msgid "Signed"
 msgstr "موقّع"
 
@@ -119,74 +802,26 @@ msgid "Signed On"
 msgstr "تاريخ التوقيع"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__is_locked
-msgid "Locked"
-msgstr "مقفل"
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__state
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
+msgid "Status"
+msgstr "الحالة"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_appointment__soap_note_ids
-msgid "Clinical Notes"
-msgstr "الملاحظات السريرية"
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_appointment__soap_note_count
-msgid "Notes"
-msgstr "الملاحظات"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__section
-msgid "SOAP Section"
-msgstr "قسم SOAP"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__S
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__s_ids
+#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__s
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
 msgid "Subjective"
-msgstr "ذاتي"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__O
-msgid "Objective"
-msgstr "موضوعي"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__A
-msgid "Assessment"
-msgstr "التقييم"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields.selection,name:dental_soap_notes.selection__dental_soap_sentence__section__P
-msgid "Plan"
-msgstr "الخطة"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__template_id
-msgid "Template Category"
-msgstr "فئة القالب"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__text
-msgid "Content"
-msgstr "المحتوى"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__name
-msgid "Procedure / Template Name"
-msgstr "اسم الإجراء / القالب"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__category_id
-msgid "Treatment Category"
-msgstr "فئة العلاج"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__chief_complaint
-msgid "Chief Complaint (default)"
-msgstr "الشكوى الرئيسية (افتراضية)"
-
-#. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__cdt_codes
-msgid "Default CDT / Procedure Codes"
-msgstr "رموز الإجراءات الافتراضية"
+msgstr "ذاتي (شكوى المريض)"
 
 #. module: dental_soap_notes
 #: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__s_sentence_ids
@@ -194,42 +829,77 @@ msgid "Subjective Entries"
 msgstr "إدخالات ذاتية"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__o_sentence_ids
-msgid "Objective Entries"
-msgstr "إدخالات موضوعية"
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__tooth_ids
+msgid "Teeth Involved"
+msgstr "الأسنان المتضررة"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__a_sentence_ids
-msgid "Assessment Entries"
-msgstr "إدخالات التقييم"
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_list
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_search
+msgid "Template"
+msgstr "القالب"
 
 #. module: dental_soap_notes
-#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__p_sentence_ids
-msgid "Plan Entries"
-msgstr "إدخالات الخطة"
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_sentence__template_id
+msgid "Template Category"
+msgstr "فئة القالب"
 
 #. module: dental_soap_notes
-#: model:ir.actions.act_window,name:dental_soap_notes.action_soap_notes
-#: model:ir.ui.menu,name:dental_soap_notes.menu_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_list
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_treatment_category__template_count
+msgid "Templates"
+msgstr "القوالب"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__chief_complaint
+msgid "The patient's main reason for the visit in their own words."
+msgstr "السبب الرئيسي لزيارة المريض بكلماته الخاصة."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_sentence_form
+msgid "The procedure template this phrase belongs to (optional)."
+msgstr "قالب الإجراء الذي تنتمي إليه هذه العبارة (اختياري)."
+
+#. module: dental_soap_notes
+#: model:ir.model,name:dental_soap_notes.model_dental_treatment_category
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_template__category_id
+msgid "Treatment Category"
+msgstr "فئة العلاج"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__is_locked
+msgid "True once signed AND 24 hours have elapsed."
+msgstr "صحيح عند التوقيع ومرور 24 ساعة."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Type to search or add new Assessment / diagnosis…"
+msgstr "اكتب للبحث أو أضف تقييماً / تشخيصاً جديداً…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Type to search or add new Objective findings…"
+msgstr "اكتب للبحث أو لإضافة نتائج موضوعية جديدة…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Type to search or add new Plan / next-step entries…"
+msgstr "اكتب للبحث أو لإضافة إدخالات جديدة للخطة / الخطوة التالية…"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
+msgid "Type to search or add new Subjective phrases…"
+msgstr "اكتب للبحث أو أضف عبارات ذاتية جديدة…"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__note_date
 #: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Clinical Notes"
-msgstr "الملاحظات السريرية"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "Clinical Note"
-msgstr "ملاحظة سريرية"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "Sign Note"
-msgstr "توقيع الملاحظة"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "Reset to Draft"
-msgstr "إعادة إلى المسودة"
+msgid "Visit Date"
+msgstr "تاريخ الزيارة"
 
 #. module: dental_soap_notes
 #: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
@@ -237,116 +907,31 @@ msgid "Visit Details"
 msgstr "تفاصيل الزيارة"
 
 #. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "Procedure"
-msgstr "الإجراء"
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__vital_signs
+msgid "Vital Signs"
+msgstr "العلامات الحيوية"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_dental_soap_note__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_dental_soap_note__website_message_ids
+msgid "Website communication history"
+msgstr ""
 
 #. module: dental_soap_notes
 #: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "S — Subjective (Patient's own words)"
-msgstr "ذ — ذاتي (بكلمات المريض)"
+msgid "e.g. 'Upper right back tooth pain for 3 days, worse with cold'"
+msgstr "مثال: 'ألم في سن خلفي علوي أيمن منذ 3 أيام، يزداد مع البارد'"
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.report_soap_note_document
+msgid "📋 SOAP Clinical Note — ملاحظة سريرية"
+msgstr "📋 ملاحظة سريرية SOAP"
 
 #. module: dental_soap_notes
 #: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "O — Objective (Clinical findings)"
-msgstr "م — موضوعي (النتائج السريرية)"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "A — Assessment (Diagnosis)"
-msgstr "ت — التقييم (التشخيص)"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "P — Plan (Treatment &amp; Next Steps)"
-msgstr "خ — الخطة (العلاج والخطوات التالية)"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "Signature"
-msgstr "التوقيع"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "🔒 Locked"
-msgstr "🔒 مقفل"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "✍ Signed"
-msgstr "✍ موقّع"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "This note was signed more than 24 hours ago and is read-only. Contact your system administrator to make corrections."
-msgstr "تم توقيع هذه الملاحظة منذ أكثر من 24 ساعة وأصبحت للقراءة فقط. تواصل مع مسؤول النظام لإجراء تصحيحات."
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "This note will lock automatically 24 hours after signing."
-msgstr "سيتم قفل هذه الملاحظة تلقائياً بعد 24 ساعة من التوقيع."
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Draft"
-msgstr "مسودة"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Signed"
-msgstr "موقّع"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "My Notes"
-msgstr "ملاحظاتي"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Patient"
-msgstr "المريض"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Dentist"
-msgstr "طبيب الأسنان"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Status"
-msgstr "الحالة"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Visit Date"
-msgstr "تاريخ الزيارة"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_search
-msgid "Group By"
-msgstr "تجميع حسب"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.action_soap_notes
-msgid "No clinical notes yet."
-msgstr "لا توجد ملاحظات سريرية بعد."
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.action_soap_notes
-msgid "Open an appointment and click the"
-msgstr "افتح موعداً وانقر على"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.action_soap_notes
-msgid "Clinical Notes"
-msgstr "الملاحظات السريرية"
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.action_soap_notes
-msgid "smart button to write a SOAP note."
-msgstr "الزر الذكي لكتابة ملاحظة SOAP."
-
-#. module: dental_soap_notes
-#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
-msgid "Template Applied"
-msgstr "تم تطبيق القالب"
+msgid "🖨 Print PDF"
+msgstr "🖨 طباعة PDF"

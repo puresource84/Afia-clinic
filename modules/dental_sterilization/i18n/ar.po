@@ -1,42 +1,29 @@
-# Translation for dental_sterilization - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_sterilization
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: dental_sterilization
-#: model:ir.ui.menu,name:dental_sterilization.menu_dental_sterilization
-msgid "Sterilization"
-msgstr "التعقيم"
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_needaction
+msgid "Action Needed"
+msgstr ""
 
 #. module: dental_sterilization
-#: model:ir.model,name:dental_sterilization.model_dental_sterilization_log
-msgid "Instrument Sterilization Cycle Log"
-msgstr "سجل دورة تعقيم الأدوات"
-
-#. module: dental_sterilization
-#: model_terms:ir.ui.view,arch_db:dental_sterilization.view_steril_log_form
-msgid "Mark PASS"
-msgstr "تحديد كـ ناجحة"
-
-#. module: dental_sterilization
-#: model_terms:ir.ui.view,arch_db:dental_sterilization.view_steril_log_form
-msgid "Mark FAIL"
-msgstr "تحديد كـ فاشلة"
-
-#. module: dental_sterilization
-#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__name
-msgid "Cycle Ref"
-msgstr "مرجع الدورة"
-
-#. module: dental_sterilization
-#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__instrument_set
-msgid "Instrument Set / Cassette"
-msgstr "طقم الأدوات / الكاسيت"
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
 
 #. module: dental_sterilization
 #: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__autoclave_id
@@ -44,35 +31,59 @@ msgid "Autoclave Unit ID"
 msgstr "معرّف جهاز التعقيم بالبخار"
 
 #. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__biological_indicator
+msgid "Biological Indicator"
+msgstr "المؤشر البيولوجي"
+
+#. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__cycle_type__chemical
+msgid "Chemical Disinfection"
+msgstr "التطهير الكيميائي"
+
+#. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__cycle_type__class_b
+msgid "Class B (Vacuum)"
+msgstr "الفئة B (تفريغ الهواء)"
+
+#. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__cycle_type__class_n
+msgid "Class N (Gravity)"
+msgstr "الفئة N (الجاذبية)"
+
+#. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__cycle_type__class_s
+msgid "Class S (Simple)"
+msgstr "الفئة S (بسيط)"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__cycle_date
+msgid "Cycle Date"
+msgstr "تاريخ الدورة"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__name
+msgid "Cycle Ref"
+msgstr "مرجع الدورة"
+
+#. module: dental_sterilization
 #: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__cycle_type
 msgid "Cycle Type"
 msgstr "نوع الدورة"
 
 #. module: dental_sterilization
-msgid "Class B (Vacuum)"
-msgstr "الفئة B (تفريغ الهواء)"
-
-#. module: dental_sterilization
-msgid "Class S (Simple)"
-msgstr "الفئة S (بسيطة)"
-
-#. module: dental_sterilization
-msgid "Class N (Gravity)"
-msgstr "الفئة N (جاذبية)"
-
-#. module: dental_sterilization
-msgid "Chemical Disinfection"
-msgstr "تطهير كيميائي"
-
-#. module: dental_sterilization
-#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__temperature
-msgid "Temperature (°C)"
-msgstr "درجة الحرارة (°م)"
-
-#. module: dental_sterilization
-#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__pressure
-msgid "Pressure (bar)"
-msgstr "الضغط (بار)"
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__display_name
+msgid "Display Name"
+msgstr ""
 
 #. module: dental_sterilization
 #: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__duration_min
@@ -80,21 +91,126 @@ msgid "Duration (min)"
 msgstr "المدة (دقيقة)"
 
 #. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__biological_indicator__fail
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__state__fail
+msgid "Fail"
+msgstr "فشل"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,help:dental_sterilization.field_dental_sterilization_log__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,help:dental_sterilization.field_dental_sterilization_log__message_has_error
+#: model:ir.model.fields,help:dental_sterilization.field_dental_sterilization_log__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__instrument_set
+msgid "Instrument Set / Cassette"
+msgstr "طقم الأدوات / الكاسيت"
+
+#. module: dental_sterilization
+#: model:ir.model,name:dental_sterilization.model_dental_sterilization_log
+msgid "Instrument Sterilization Cycle Log"
+msgstr "سجل دورة تعقيم الأدوات"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: dental_sterilization
 #: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__load_number
 msgid "Load / Batch Number"
 msgstr "رقم الحمولة / الدفعة"
 
 #. module: dental_sterilization
+#: model_terms:ir.ui.view,arch_db:dental_sterilization.view_steril_form
+msgid "Mark FAIL"
+msgstr "تسجيل فشل"
+
+#. module: dental_sterilization
+#: model_terms:ir.ui.view,arch_db:dental_sterilization.view_steril_form
+msgid "Mark PASS"
+msgstr "تحديد كناجح"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__biological_indicator__not_used
 msgid "Not Used"
 msgstr "غير مستخدم"
 
 #. module: dental_sterilization
-msgid "Pass"
-msgstr "ناجح"
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__notes
+msgid "Notes"
+msgstr "ملاحظات"
 
 #. module: dental_sterilization
-msgid "Fail"
-msgstr "فاشل"
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,help:dental_sterilization.field_dental_sterilization_log__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,help:dental_sterilization.field_dental_sterilization_log__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__operator_id
+msgid "Operator"
+msgstr "المشغّل"
 
 #. module: dental_sterilization
 #: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__expiry_date
@@ -102,5 +218,52 @@ msgid "Pack Expiry Date"
 msgstr "تاريخ انتهاء صلاحية الحزمة"
 
 #. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__biological_indicator__pass
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__state__pass
+msgid "Pass"
+msgstr "ناجح"
+
+#. module: dental_sterilization
+#: model:ir.model.fields.selection,name:dental_sterilization.selection__dental_sterilization_log__state__pending
 msgid "Pending Validation"
 msgstr "بانتظار التحقق"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__pressure
+msgid "Pressure (bar)"
+msgstr "الضغط (بار)"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: dental_sterilization
+#: model:ir.ui.menu,name:dental_sterilization.menu_dental_sterilization
+msgid "Sterilization"
+msgstr "التعقيم"
+
+#. module: dental_sterilization
+#: model:ir.actions.act_window,name:dental_sterilization.action_steril_log
+msgid "Sterilization Logs"
+msgstr "سجلات التعقيم"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__temperature
+msgid "Temperature (°C)"
+msgstr "درجة الحرارة (°م)"
+
+#. module: dental_sterilization
+#: model:ir.model.fields,field_description:dental_sterilization.field_dental_sterilization_log__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: dental_sterilization
+#: model:ir.model.fields,help:dental_sterilization.field_dental_sterilization_log__website_message_ids
+msgid "Website communication history"
+msgstr ""

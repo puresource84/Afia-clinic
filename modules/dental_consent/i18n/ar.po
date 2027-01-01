@@ -1,12 +1,39 @@
-# Translation for dental_consent - Arabic
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dental_consent
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0\n"
-"Language: ar\n"
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 13:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__appointment_id
+msgid "Appointment"
+msgstr "الموعد"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
 
 #. module: dental_consent
 #: model:ir.ui.menu,name:dental_consent.menu_consent_root
@@ -14,24 +41,104 @@ msgid "Consent"
 msgstr "الموافقة"
 
 #. module: dental_consent
+#: model:ir.model,name:dental_consent.model_dental_consent_template
+msgid "Consent Form Template"
+msgstr "قالب نموذج الموافقة"
+
+#. module: dental_consent
+#: model:ir.actions.act_window,name:dental_consent.action_consent_form
 #: model:ir.ui.menu,name:dental_consent.menu_consent_forms
 msgid "Consent Forms"
 msgstr "نماذج الموافقة"
 
 #. module: dental_consent
-#: model:ir.ui.menu,name:dental_consent.menu_consent_templates
-msgid "Templates"
-msgstr "القوالب"
+#: model:ir.actions.act_window,name:dental_consent.action_consent_template
+msgid "Consent Templates"
+msgstr "قوالب الموافقة"
 
 #. module: dental_consent
-#: model:ir.model,name:dental_consent.model_dental_consent_form
-msgid "Patient Consent Form"
-msgstr "نموذج موافقة المريض"
-
-#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__consent_body
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__body
 #: model_terms:ir.ui.view,arch_db:dental_consent.view_consent_form_form
-msgid "Mark Signed"
-msgstr "تحديد كموقَّع"
+msgid "Consent Text"
+msgstr "نص الموافقة"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__create_uid
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__create_date
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields.selection,name:dental_consent.selection__dental_consent_form__state__declined
+msgid "Declined"
+msgstr "مرفوض"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__dentist_id
+msgid "Dentist"
+msgstr "طبيب الأسنان"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__display_name
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__id
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__id
+msgid "ID"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,help:dental_consent.field_dental_consent_form__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,help:dental_consent.field_dental_consent_form__message_has_error
+#: model:ir.model.fields,help:dental_consent.field_dental_consent_form__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__write_uid
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__write_date
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__write_date
+msgid "Last Updated on"
+msgstr ""
 
 #. module: dental_consent
 #: model_terms:ir.ui.view,arch_db:dental_consent.view_consent_form_form
@@ -40,57 +147,69 @@ msgstr "تحديد كمرفوض"
 
 #. module: dental_consent
 #: model_terms:ir.ui.view,arch_db:dental_consent.view_consent_form_form
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__body
-msgid "Consent Text"
-msgstr "نص الموافقة"
+msgid "Mark Signed"
+msgstr "تحديد كموقَّع"
 
 #. module: dental_consent
-#: model_terms:ir.ui.view,arch_db:dental_consent.view_consent_form_form
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,help:dental_consent.field_dental_consent_form__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,help:dental_consent.field_dental_consent_form__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__patient_id
+msgid "Patient"
+msgstr "مريض"
+
+#. module: dental_consent
+#: model:ir.model,name:dental_consent.model_dental_consent_form
+msgid "Patient Consent Form"
+msgstr "نموذج موافقة المريض"
+
+#. module: dental_consent
 #: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__patient_signature
+#: model_terms:ir.ui.view,arch_db:dental_consent.view_consent_form_form
 msgid "Patient Signature"
 msgstr "توقيع المريض"
 
 #. module: dental_consent
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__name
-msgid "Reference"
-msgstr "المرجع"
-
-#. module: dental_consent
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__appointment_id
-msgid "Appointment"
-msgstr "الموعد"
-
-#. module: dental_consent
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__dentist_id
-msgid "Dentist"
-msgstr "طبيب الأسنان"
-
-#. module: dental_consent
+#: model:ir.model.fields.selection,name:dental_consent.selection__dental_consent_form__state__pending
 msgid "Pending Signature"
 msgstr "بانتظار التوقيع"
-
-#. module: dental_consent
-msgid "Signed"
-msgstr "موقَّع"
-
-#. module: dental_consent
-msgid "Declined"
-msgstr "مرفوض"
-
-#. module: dental_consent
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__signed_date
-msgid "Signed On"
-msgstr "تاريخ التوقيع"
-
-#. module: dental_consent
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__signed_by
-msgid "Signed By (Printed Name)"
-msgstr "موقَّع من قبل (الاسم بخط واضح)"
-
-#. module: dental_consent
-#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__witness_name
-msgid "Witness"
-msgstr "الشاهد"
 
 #. module: dental_consent
 #: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__procedure_type
@@ -98,11 +217,61 @@ msgid "Procedure Type"
 msgstr "نوع الإجراء"
 
 #. module: dental_consent
-#: model:dental.consent.template,name:dental_consent.consent_tmpl_general
-msgid "General Dental Treatment Consent"
-msgstr "موافقة على العلاج السني العام"
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__name
+msgid "Reference"
+msgstr "المرجع"
 
 #. module: dental_consent
-#: model:dental.consent.template,name:dental_consent.consent_tmpl_extraction
-msgid "Tooth Extraction Consent"
-msgstr "موافقة على خلع السن"
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_template__requires_signature
+msgid "Requires Signature"
+msgstr "يتطلب توقيعًا"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields.selection,name:dental_consent.selection__dental_consent_form__state__signed
+msgid "Signed"
+msgstr "موقّع"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__signed_by
+msgid "Signed By (Printed Name)"
+msgstr "موقَّع من قبل (الاسم بخط واضح)"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__signed_date
+msgid "Signed On"
+msgstr "تاريخ التوقيع"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__template_id
+msgid "Template"
+msgstr "القالب"
+
+#. module: dental_consent
+#: model:ir.ui.menu,name:dental_consent.menu_consent_templates
+msgid "Templates"
+msgstr "القوالب"
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,help:dental_consent.field_dental_consent_form__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: dental_consent
+#: model:ir.model.fields,field_description:dental_consent.field_dental_consent_form__witness_name
+msgid "Witness"
+msgstr "الشاهد"
