@@ -45,7 +45,8 @@ ODOO_MASTER_PASSWORD=%s
     echo "  http://localhost:8069"
     echo ""
     echo "  Create a new database (master password: see docker/.env)."
-    echo "  Choose Country: Iraq, so the clinic works in Iraqi dinars."
+    echo "  Choose Country: Iraq, so the clinic works in Iraqi dinars,"
+    echo "  and Language: Arabic, so the screens open in Arabic."
     echo "  Then go to Apps and install 'Afia Clinic'."
     echo "  (The ITCS licence manager is installed with it.)"
 

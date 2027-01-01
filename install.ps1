@@ -38,7 +38,7 @@ $LAYERS = @(
       "dental_reminders","dental_consumables"),
     @("dental_clinical_permissions","dental_soap_notes","afia_app_launcher","dental_demo_data"),
     @("dental_allergy_guard","dental_audit"),
-    @("afia_menu","itcs_license_manager","afia_clinic")
+    @("afia_menu","itcs_license_manager","afia_clinic_ops","afia_clinic")
 )
 # v1.1 (single clinic, cash only, Telegram + email reminders) deliberately
 # does NOT auto-install: dental_branch, dental_reminders_whatsapp,
@@ -608,7 +608,9 @@ try:
         print('CREATING:Creating database (this installs Odoo base modules first, can take 1-2 minutes)', flush=True)
         db_service = xmlrpc.client.ServerProxy(url + '/xmlrpc/2/db')
         # 'iq': the company is created in Iraq, so it works in Iraqi dinars.
-        db_service.create_database(master_pwd, db, False, 'en_US', admin_pwd, admin_login, 'iq')
+        # 'ar_001': the screens open in Arabic for the front desk; each user
+        # can switch to English in their own preferences.
+        db_service.create_database(master_pwd, db, False, 'ar_001', admin_pwd, admin_login, 'iq')
         print('CREATED', flush=True)
 
     common = xmlrpc.client.ServerProxy(url + '/xmlrpc/2/common')
