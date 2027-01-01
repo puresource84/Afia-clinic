@@ -64,3 +64,15 @@ class TestChairs(TransactionCase):
                     'chair_id': self.chair_a.id, 'start_datetime': start})
         after = Apt.get_available_slots(self.dr_one.id, day)
         self.assertNotIn(9.0, after)
+
+    def test_receptionist_books_with_usual_chair(self):
+        receptionist = self.env['res.users'].with_context(no_reset_password=True).create({
+            'name': 'Chair Desk', 'login': 'chair_desk',
+            'groups_id': [(6, 0, [self.env.ref('base.group_user').id,
+                                  self.env.ref('afia_dental_core.group_clinic_receptionist').id])]})
+        apt = self.env['dental.appointment'].with_user(receptionist).create({
+            'patient_id': self.patient.id, 'dentist_id': self.dr_one.id,
+            'start_datetime': '2030-03-05 06:00:00'})
+        self.assertEqual(apt.chair_id, self.chair_a)
+        apt.with_user(receptionist).action_confirm()
+        self.assertEqual(apt.state, 'confirmed')

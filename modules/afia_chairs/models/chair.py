@@ -38,6 +38,14 @@ class HrEmployeeChair(models.Model):
         help='Filled in on each new booking for this dentist; the front desk can change it.')
 
 
+class HrEmployeePublicChair(models.Model):
+    # Front-desk users read dentists through the public employee profile;
+    # a field missing there makes every booking fail for them.
+    _inherit = 'hr.employee.public'
+
+    default_chair_id = fields.Many2one('dental.chair', string='Usual chair', readonly=True)
+
+
 class DentalAppointmentChair(models.Model):
     _inherit = 'dental.appointment'
 
@@ -48,9 +56,10 @@ class DentalAppointmentChair(models.Model):
     @api.depends('dentist_id')
     def _compute_chair_id(self):
         for apt in self:
-            if apt.dentist_id.default_chair_id and (
-                    not apt.chair_id or apt.chair_id == apt._origin.dentist_id.default_chair_id):
-                apt.chair_id = apt.dentist_id.default_chair_id
+            usual = apt.dentist_id.sudo().default_chair_id
+            previous = apt._origin.dentist_id.sudo().default_chair_id
+            if usual and (not apt.chair_id or apt.chair_id == previous):
+                apt.chair_id = usual
             elif not apt.chair_id:
                 apt.chair_id = False
 

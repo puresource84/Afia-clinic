@@ -34,6 +34,15 @@ spread over the first week. Tick each line in the clinic's file.
 - [ ] Dentists (Configuration > Dentists) with their working hours (Time
       Shifts), then staff users with the right role: Receptionist,
       Hygienist, Dentist, or Dentist who also manages the clinic.
+- [ ] Chairs (Configuration > Chairs): one line per dental chair, then
+      each dentist's usual chair on the dentist form.
+- [ ] Imaging devices (Configuration > Imaging Devices): for each X-ray
+      sensor, panoramic unit or intraoral camera, set its software to save
+      or export new images to one folder, enter that folder and the chair
+      it serves, take a test image and press "Read the folder now". On
+      Docker, the folder is docker/imaging on the clinic PC and
+      /mnt/imaging/... inside Afia. Ask the clinic to name exported files
+      with the Afia patient number (PAT-00012) where the software allows it.
 - [ ] Treatments: enter the clinic's own prices in dinars.
 - [ ] Patients > Import Patients: import the patient list. Read the
       result and fix any skipped rows in the sheet, then import again
@@ -46,7 +55,8 @@ spread over the first week. Tick each line in the clinic's file.
 - [ ] Front desk (1 hour): register a patient and fill the medical
       history, book, confirm, mark Arrived, Take Payment in cash and by
       card, a partial payment, the Unpaid Visits list, the daily cash close.
-- [ ] Dentists (1 hour): the tooth chart, allergy alert, treatment plan
+- [ ] Dentists (1 hour): an X-ray taken in the chair appearing on the
+      patient, the Unfiled Images list, the tooth chart, allergy alert, treatment plan
       and quote, consent, clinical note, prescription, X-ray attachment,
       visit discount, marking the visit Done.
 - [ ] Owner: the reports and the daily cash close print.
@@ -72,3 +82,15 @@ spread over the first week. Tick each line in the clinic's file.
 3. Restore Database, choose the zip, keep the same database name, and
    answer "This database was moved".
 4. Copy `secret_config.py` back into `itcs_license_manager/` and restart.
+
+## Upgrading a clinic to a new Afia release
+
+1. Back up first: Configuration > System > Backups > Back up now, and
+   copy the zip to the USB disk.
+2. Replace the `modules` folder with the new release (keep
+   `itcs_license_manager/secret_config.py`).
+3. Upgrade every module, not only Afia Clinic, so changes in the
+   underlying Afia modules (Arabic, new questions, fixes) load too:
+   - Docker: `docker compose run --rm odoo odoo -d <database> -u all --stop-after-init`
+   - Windows service: stop Odoo, run `odoo-bin -c <config> -d <database> -u all --stop-after-init`, start Odoo.
+4. Open Afia, book and pay one test visit, then delete it.
