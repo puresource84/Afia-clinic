@@ -38,7 +38,7 @@ $LAYERS = @(
       "dental_reminders","dental_consumables"),
     @("dental_clinical_permissions","dental_soap_notes","afia_app_launcher","dental_demo_data"),
     @("dental_allergy_guard","dental_audit"),
-    @("afia_menu","itcs_license_manager","afia_clinic_ops","afia_clinic")
+    @("afia_menu","itcs_license_manager","afia_clinic_ops","afia_chairs","afia_xray_bridge","afia_clinic")
 )
 # v1.1 (single clinic, cash only, Telegram + email reminders) deliberately
 # does NOT auto-install: dental_branch, dental_reminders_whatsapp,

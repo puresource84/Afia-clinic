@@ -1,0 +1,339 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* afia_xray_bridge
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 14:39+0000\n"
+"PO-Revision-Date: 2027-01-01 14:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: afia_xray_bridge
+#. odoo-python
+#: code:addons/afia_xray_bridge/models/imaging.py:0
+msgid ""
+"%(filed)s filed to patients, %(unfiled)s waiting in Unfiled Images, "
+"%(skipped)s skipped"
+msgstr "تم حفظ %(filed)s في ملفات المرضى، و%(unfiled)s بانتظار الفرز في الصور غير المحفوظة، وتم تخطي %(skipped)s"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: afia_xray_bridge
+#: model:ir.actions.server,name:afia_xray_bridge.ir_cron_imaging_scan_ir_actions_server
+msgid "Afia: read new X-ray and camera images"
+msgstr "عافية: قراءة صور الأشعة والكاميرا الجديدة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__attachment_id
+msgid "Attachment"
+msgstr "المرفق"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_inbox__filed_how__manual
+msgid "By hand"
+msgstr "يدوياً"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__chair_id
+msgid "Chair"
+msgstr "الكرسي"
+
+#. module: afia_xray_bridge
+#. odoo-python
+#: code:addons/afia_xray_bridge/models/imaging.py:0
+msgid "Choose the patient first."
+msgstr "اختر المريض أولاً."
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__create_uid
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__create_date
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_form
+msgid "DICOM file: open it in the imaging software to view."
+msgstr "ملف DICOM: افتحه في برنامج التصوير لعرضه."
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__device_id
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_search
+msgid "Device"
+msgstr "الجهاز"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__display_name
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_form
+msgid ""
+"Each image goes to the patient whose number is in the file name or the DICOM\n"
+"                           header (for example PAT-00012.jpg), otherwise to the patient in this device's chair,\n"
+"                           otherwise to Unfiled Images."
+msgstr "تُحفظ كل صورة في ملف المريض الذي يظهر رقمه في اسم الملف أو في ترويسة DICOM\n                           (مثلاً PAT-00012.jpg)، وإلا فللمريض الجالس على كرسي هذا الجهاز،\n                           وإلا فتذهب إلى الصور غير المحفوظة."
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__name
+msgid "File"
+msgstr "الملف"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_form
+msgid "File to patient"
+msgstr "حفظ في ملف المريض"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_inbox__state__filed
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_search
+msgid "Filed"
+msgstr "محفوظة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__filed_how
+msgid "Filed How"
+msgstr "طريقة الحفظ"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__id
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__id
+msgid "ID"
+msgstr ""
+
+#. module: afia_xray_bridge
+#. odoo-python
+#: code:addons/afia_xray_bridge/models/imaging.py:0
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__preview
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_form
+msgid "Image"
+msgstr "الصورة"
+
+#. module: afia_xray_bridge
+#: model:ir.model,name:afia_xray_bridge.model_dental_imaging_inbox
+msgid "Image waiting to be filed"
+msgstr "صورة بانتظار الحفظ"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_list
+msgid "Images"
+msgstr "الصور"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.actions.act_window,help:afia_xray_bridge.action_imaging_inbox
+msgid ""
+"Images from the X-ray sensor or camera that Afia could not match to a "
+"patient wait here."
+msgstr "هنا تنتظر صور حساس الأشعة أو الكاميرا التي لم تستطع عافية ربطها بمريض."
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,help:afia_xray_bridge.field_dental_imaging_device__chair_id
+msgid "Images with no patient number go to the patient who is in this chair."
+msgstr "الصور التي لا تحمل رقم مريض تذهب إلى المريض الجالس على هذا الكرسي."
+
+#. module: afia_xray_bridge
+#: model:ir.actions.act_window,name:afia_xray_bridge.action_imaging_device
+#: model:ir.ui.menu,name:afia_xray_bridge.menu_imaging_device
+msgid "Imaging Devices"
+msgstr "أجهزة التصوير"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_form
+msgid "Imaging device"
+msgstr "جهاز التصوير"
+
+#. module: afia_xray_bridge
+#: model:ir.model,name:afia_xray_bridge.model_dental_imaging_device
+msgid "Imaging device (X-ray sensor, camera)"
+msgstr "جهاز تصوير (حساس أشعة، كاميرا)"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_list
+msgid "Imaging devices"
+msgstr "أجهزة التصوير"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__imported_count
+msgid "Imported Count"
+msgstr "عدد الصور المستوردة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_device__kind__xray
+msgid "Intraoral X-ray sensor"
+msgstr "حساس أشعة داخل الفم"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_device__kind__camera
+msgid "Intraoral camera"
+msgstr "كاميرا داخل الفم"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__is_dicom
+msgid "Is Dicom"
+msgstr "ملف DICOM"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__kind
+msgid "Kind"
+msgstr "النوع"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__last_result
+msgid "Last Result"
+msgstr "آخر نتيجة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__last_scan
+msgid "Last Scan"
+msgstr "آخر قراءة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__write_uid
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__write_date
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: afia_xray_bridge
+#: model_terms:ir.actions.act_window,help:afia_xray_bridge.action_imaging_device
+msgid "Link an X-ray sensor or intraoral camera"
+msgstr "اربط حساس أشعة أو كاميرا داخل الفم"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.actions.act_window,help:afia_xray_bridge.action_imaging_inbox
+msgid "No image is waiting"
+msgstr "لا توجد صور بالانتظار"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_device__kind__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_device__kind__pano
+msgid "Panoramic / CBCT"
+msgstr "بانوراما / CBCT"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__patient_id
+msgid "Patient"
+msgstr "المريض"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_inbox__filed_how__chair
+msgid "Patient in the chair"
+msgstr "المريض على الكرسي"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_inbox__filed_how__patient_no
+msgid "Patient number"
+msgstr "رقم المريض"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.actions.act_window,help:afia_xray_bridge.action_imaging_device
+msgid "Point Afia at the folder where the device's software saves new images."
+msgstr "حدد لعافية المجلد الذي يحفظ فيه برنامج الجهاز الصور الجديدة."
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_form
+msgid "Read the folder now"
+msgstr "قراءة المجلد الآن"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_list
+msgid "Received"
+msgstr "تاريخ الاستلام"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_form
+msgid ""
+"Set the imaging software to save or export each new image to this folder.\n"
+"                           Afia reads it every minute and moves what it read to the \"imported\" subfolder."
+msgstr "اضبط برنامج التصوير ليحفظ أو يصدّر كل صورة جديدة إلى هذا المجلد.\n                           تقرأه عافية كل دقيقة وتنقل ما قرأته إلى المجلد الفرعي \"imported\"."
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: afia_xray_bridge
+#. odoo-python
+#: code:addons/afia_xray_bridge/models/imaging.py:0
+msgid "The folder %s cannot be read from the Afia server."
+msgstr "لا يمكن قراءة المجلد %s من خادم عافية."
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,help:afia_xray_bridge.field_dental_imaging_device__folder
+msgid ""
+"The folder the imaging software saves or exports new images to, as seen by "
+"the Afia server (e.g. C:\\EasyDent\\Export)."
+msgstr "المجلد الذي يحفظ أو يصدّر إليه برنامج التصوير الصور الجديدة، كما يراه خادم عافية (مثلاً C:\\EasyDent\\Export)."
+
+#. module: afia_xray_bridge
+#: model:ir.actions.act_window,name:afia_xray_bridge.action_imaging_inbox
+#: model:ir.ui.menu,name:afia_xray_bridge.menu_imaging_inbox
+msgid "Unfiled Images"
+msgstr "الصور غير المحفوظة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_inbox__appointment_id
+msgid "Visit"
+msgstr "الزيارة"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields.selection,name:afia_xray_bridge.selection__dental_imaging_inbox__state__new
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_inbox_search
+msgid "Waiting"
+msgstr "بالانتظار"
+
+#. module: afia_xray_bridge
+#: model:ir.model.fields,field_description:afia_xray_bridge.field_dental_imaging_device__folder
+msgid "Watched folder"
+msgstr "المجلد المراقَب"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_form
+msgid "e.g. C:\\EasyDent\\Export"
+msgstr "مثلاً C:\\EasyDent\\Export"
+
+#. module: afia_xray_bridge
+#: model_terms:ir.ui.view,arch_db:afia_xray_bridge.view_imaging_device_form
+msgid "e.g. Chair 1 X-ray sensor"
+msgstr "مثلاً حساس أشعة الكرسي 1"

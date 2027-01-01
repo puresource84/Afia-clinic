@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Afia Clinic',
- 'version': '18.0.1.3.0',
+ 'version': '18.0.1.4.0',
  'category': 'Healthcare',
  'summary': 'Complete dental clinic suite: patients, appointments, charting, billing, insurance, '
             'lab and portal. Installs everything in one click.',
@@ -21,6 +21,9 @@
                 '- Consumables and sterilisation tracking\n'
                 '- Patient portal and online booking\n'
                 '- WhatsApp and Telegram reminders\n'
+                '- Booking by dental chair\n'
+                '- X-ray sensor and intraoral camera link (watched folder, DICOM)\n'
+                '- Nightly backups, patient import and the daily cash close\n'
                 '- Role-based access for Administrator, Dentist, Hygienist and Receptionist\n'
                 '- Arabic interface throughout\n',
  'author': 'ITCS (IT Corner Solutions)',
@@ -51,7 +54,10 @@
              # build so each clinic's subscription can be controlled.
              'itcs_license_manager',
              # Nightly backups, patient import and the daily cash close.
-             'afia_clinic_ops'],
+             'afia_clinic_ops',
+             # Booking by chair, and images from X-ray sensors and cameras.
+             'afia_chairs',
+             'afia_xray_bridge'],
  'data': [],
  # First entry is the artwork the Odoo App Store shows on the listing page.
  # icon.png stays listed so the tile and the listing stay in step.

@@ -40,3 +40,6 @@ modules/itcs_license_manager/secret_config.py
 # (it mirrors each module folder as-is) but should never actually be
 # committed/pushed.
 modules/**/.spec/
+
+# Imaging drop folder used by the Docker stack
+docker/imaging/

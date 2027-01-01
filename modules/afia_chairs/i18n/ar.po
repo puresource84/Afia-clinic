@@ -1,0 +1,156 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* afia_chairs
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 14:39+0000\n"
+"PO-Revision-Date: 2027-01-01 14:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: afia_chairs
+#. odoo-python
+#: code:addons/afia_chairs/models/chair.py:0
+msgid ""
+"%(chair)s is already booked at %(when)s (%(ref)s, Dr. %(dentist)s). Pick "
+"another chair or time, or mark the appointment Urgent."
+msgstr "%(chair)s محجوز بالفعل في %(when)s (%(ref)s، د. %(dentist)s). اختر كرسياً أو وقتاً آخر، أو اجعل الموعد عاجلاً."
+
+#. module: afia_chairs
+#: model_terms:ir.ui.view,arch_db:afia_chairs.view_patient_flow_kanban_chair
+msgid "<i class=\"fa fa-wheelchair-alt me-1\" title=\"Chair\"/>"
+msgstr "<i class=\"fa fa-wheelchair-alt me-1\" title=\"الكرسي\"/>"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: afia_chairs
+#: model_terms:ir.actions.act_window,help:afia_chairs.action_dental_chair
+msgid "Add the clinic's dental chairs"
+msgstr "أضف كراسي الأسنان في العيادة"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_appointment__chair_id
+#: model_terms:ir.ui.view,arch_db:afia_chairs.view_dental_appointment_search_chair
+msgid "Chair"
+msgstr "الكرسي"
+
+#. module: afia_chairs
+#: model:dental.chair,name:afia_chairs.chair_1
+msgid "Chair 1"
+msgstr "الكرسي 1"
+
+#. module: afia_chairs
+#: model:ir.actions.act_window,name:afia_chairs.action_dental_chair
+#: model:ir.ui.menu,name:afia_chairs.menu_dental_chair
+#: model_terms:ir.ui.view,arch_db:afia_chairs.view_dental_chair_list
+msgid "Chairs"
+msgstr "الكراسي"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: afia_chairs
+#: model:ir.model,name:afia_chairs.model_dental_appointment
+msgid "Dental Appointment"
+msgstr "موعد الأسنان"
+
+#. module: afia_chairs
+#: model:ir.model,name:afia_chairs.model_dental_chair
+msgid "Dental chair"
+msgstr "كرسي الأسنان"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: afia_chairs
+#: model_terms:ir.actions.act_window,help:afia_chairs.action_dental_chair
+msgid ""
+"Each appointment is booked on a chair, so two patients are never given the "
+"same chair at the same time."
+msgstr "يُحجز كل موعد على كرسي، فلا يُعطى مريضان الكرسي نفسه في الوقت نفسه."
+
+#. module: afia_chairs
+#: model:ir.model.constraint,message:afia_chairs.constraint_dental_chair_name_company_uniq
+msgid "Each chair needs its own name."
+msgstr "يجب أن يكون لكل كرسي اسم خاص به."
+
+#. module: afia_chairs
+#: model:ir.model,name:afia_chairs.model_hr_employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: afia_chairs
+#: model:ir.model.fields,help:afia_chairs.field_hr_employee__default_chair_id
+msgid ""
+"Filled in on each new booking for this dentist; the front desk can change "
+"it."
+msgstr "يُملأ تلقائياً في كل حجز جديد لهذا الطبيب، ويمكن للاستقبال تغييره."
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__id
+msgid "ID"
+msgstr ""
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__note
+msgid "Room / notes"
+msgstr "الغرفة / ملاحظات"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_hr_employee__default_chair_id
+msgid "Usual chair"
+msgstr "الكرسي المعتاد"
+
+#. module: afia_chairs
+#: model:ir.model.fields,field_description:afia_chairs.field_dental_chair__dentist_ids
+msgid "Usual dentists"
+msgstr "الأطباء المعتادون"

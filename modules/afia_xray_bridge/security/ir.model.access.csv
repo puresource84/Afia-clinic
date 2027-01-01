@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_imaging_device_user,dental.imaging.device user,model_dental_imaging_device,base.group_user,1,0,0,0
+access_imaging_device_admin,dental.imaging.device admin,model_dental_imaging_device,afia_dental_core.group_clinic_admin,1,1,1,1
+access_imaging_inbox_user,dental.imaging.inbox user,model_dental_imaging_inbox,base.group_user,1,1,0,0
+access_imaging_inbox_admin,dental.imaging.inbox admin,model_dental_imaging_inbox,afia_dental_core.group_clinic_admin,1,1,1,1

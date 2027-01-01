@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_dental_chair_list" model="ir.ui.view">
+        <field name="name">dental.chair.list</field>
+        <field name="model">dental.chair</field>
+        <field name="arch" type="xml">
+            <list string="Chairs" editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="note"/>
+                <field name="dentist_ids" widget="many2many_tags" readonly="1"/>
+                <field name="active" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_dental_chair" model="ir.actions.act_window">
+        <field name="name">Chairs</field>
+        <field name="res_model">dental.chair</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add the clinic's dental chairs</p>
+            <p>Each appointment is booked on a chair, so two patients are never given the same chair at the same time.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_dental_chair" name="Chairs" parent="afia_dental_core.dental_configure"
+              action="action_dental_chair" sequence="15"
+              groups="afia_dental_core.group_clinic_admin"/>
+
+    <!-- Dentist: usual chair -->
+    <record id="view_employee_form_chair" model="ir.ui.view">
+        <field name="name">hr.employee.form.chair</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="afia_dental_core.view_employee_form_dental"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='time_shift_ids']" position="after">
+                <field name="default_chair_id" invisible="not is_dentist"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Appointment: form, list, calendar, search -->
+    <record id="view_dental_appointment_form_chair" model="ir.ui.view">
+        <field name="name">dental.appointment.form.chair</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="afia_dental_core.view_dental_appointment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='dentist_id']" position="after">
+                <field name="chair_id" options="{'no_create': True}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_dental_appointment_list_chair" model="ir.ui.view">
+        <field name="name">dental.appointment.list.chair</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="afia_dental_core.view_dental_appointment_list"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='dentist_id']" position="after">
+                <field name="chair_id" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_dental_appointment_calendar_chair" model="ir.ui.view">
+        <field name="name">dental.appointment.calendar.chair</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="afia_dental_core.view_dental_appointment_calendar"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='dentist_id']" position="after">
+                <field name="chair_id" filters="1"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_dental_appointment_search_chair" model="ir.ui.view">
+        <field name="name">dental.appointment.search.chair</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="afia_dental_core.view_dental_appointment_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='dentist_id']" position="after">
+                <field name="chair_id"/>
+            </xpath>
+            <xpath expr="//filter[@name='group_dentist']" position="after">
+                <filter string="Chair" name="group_chair" context="{'group_by': 'chair_id'}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Patient flow board card -->
+    <record id="view_patient_flow_kanban_chair" model="ir.ui.view">
+        <field name="name">dental.appointment.flow.kanban.chair</field>
+        <field name="model">dental.appointment</field>
+        <field name="inherit_id" ref="dental_patient_flow.view_patient_flow_kanban"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='dentist_id']" position="after">
+                <field name="chair_id"/>
+            </xpath>
+            <xpath expr="//t[@t-esc='record.dentist_id.value']" position="after">
+                <t t-if="record.chair_id.raw_value">
+                    <span class="ms-2"><i class="fa fa-wheelchair-alt me-1" title="Chair"/><t t-esc="record.chair_id.value"/></span>
+                </t>
+            </xpath>
+        </field>
+    </record>
+</odoo>

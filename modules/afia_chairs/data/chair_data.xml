@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- One chair to start with; the clinic adds the rest under
+         Configuration > Chairs. noupdate: renaming it survives upgrades. -->
+    <data noupdate="1">
+        <record id="chair_1" model="dental.chair">
+            <field name="name">Chair 1</field>
+            <field name="sequence">1</field>
+        </record>
+    </data>
+</odoo>
