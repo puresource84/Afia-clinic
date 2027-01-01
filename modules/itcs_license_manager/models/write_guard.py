@@ -28,6 +28,7 @@ _logger = logging.getLogger(__name__)
 _EXEMPT_MODELS = {
     "itcs.license",
     "itcs.license.renewal",
+    "itcs.license.activate.wizard",
     "ir.config_parameter",
     "ir.cron",
     "ir.logging",

@@ -414,3 +414,73 @@ msgid ""
 "Your (ITCS) personal or group Telegram chat ID that should receive expiry "
 "alerts for this clinic."
 msgstr "معرّف محادثة Telegram الشخصية أو الجماعية (لـ ITCS) التي ستستلم تنبيهات انتهاء الترخيص لهذه العيادة."
+#. module: itcs_license_manager
+#: model:ir.actions.act_window,name:itcs_license_manager.action_itcs_license_activate_wizard
+#: model:ir.ui.menu,name:itcs_license_manager.menu_itcs_license_activate
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_activate_wizard_form
+msgid "Activate Subscription Key"
+msgstr "تفعيل مفتاح الاشتراك"
+
+#. module: itcs_license_manager
+#: model:ir.model,name:itcs_license_manager.model_itcs_license_activate_wizard
+msgid "Activate Afia Subscription Key"
+msgstr "تفعيل مفتاح اشتراك عافية"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_activate_wizard_form
+msgid "Activate"
+msgstr "تفعيل"
+
+#. module: itcs_license_manager
+#: model_terms:ir.ui.view,arch_db:itcs_license_manager.view_itcs_license_activate_wizard_form
+msgid ""
+"Enter the key you received from ITCS. Your paid period starts today,\n"
+"                    or the day after your current paid period ends. Each key works once."
+msgstr "أدخل المفتاح الذي استلمته من ITCS. تبدأ فترتك المدفوعة اليوم، أو في اليوم التالي لانتهاء فترتك المدفوعة الحالية. كل مفتاح يعمل مرة واحدة فقط."
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,field_description:itcs_license_manager.field_itcs_license_activate_wizard__code
+msgid "Subscription key"
+msgstr "مفتاح الاشتراك"
+
+#. module: itcs_license_manager
+#: model:ir.model.fields,help:itcs_license_manager.field_itcs_license_activate_wizard__code
+msgid "The AFIA-... key you received from ITCS."
+msgstr "مفتاح AFIA-... الذي استلمته من ITCS."
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/apply_code_wizard.py:0
+msgid "No Afia licence is set up on this system yet. Please contact ITCS."
+msgstr "لم يتم إعداد ترخيص عافية على هذا النظام بعد. يرجى التواصل مع ITCS."
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/apply_code_wizard.py:0
+msgid "Subscription key accepted"
+msgstr "تم قبول مفتاح الاشتراك"
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/apply_code_wizard.py:0
+#, python-format
+msgid "Your Afia subscription now runs until %(date)s."
+msgstr "اشتراكك في عافية ساري الآن حتى %(date)s."
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/itcs_license.py:0
+msgid "This key is not valid. Check that it was copied in full, or contact ITCS."
+msgstr "هذا المفتاح غير صالح. تأكد من نسخه كاملاً، أو تواصل مع ITCS."
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/itcs_license.py:0
+msgid "This key was issued for a different clinic, not this one. Please contact ITCS."
+msgstr "صدر هذا المفتاح لعيادة أخرى وليس لهذه العيادة. يرجى التواصل مع ITCS."
+
+#. module: itcs_license_manager
+#. odoo-python
+#: code:addons/itcs_license_manager/models/itcs_license.py:0
+msgid "This key has already been used."
+msgstr "تم استخدام هذا المفتاح من قبل."

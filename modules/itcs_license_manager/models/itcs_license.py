@@ -1,13 +1,14 @@
-import base64
-import hashlib
-import hmac
 import logging
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
+
+from dateutil.relativedelta import relativedelta
 
 import requests
 
 from odoo import api, fields, models
 from odoo.exceptions import UserError
+
+from .. import license_codes
 
 _logger = logging.getLogger(__name__)
 
@@ -53,42 +54,28 @@ def _require_secret():
 
 
 def _sign(clinic_code, expiry_str):
-    msg = f"{clinic_code}|{expiry_str}".encode()
-    return hmac.new(_require_secret(), msg, hashlib.sha256).digest()[:6]
+    return license_codes.sign(_require_secret(), f"{clinic_code}|{expiry_str}")
+
+
+def decode_license_key(code):
+    """Verify either kind of key (see license_codes.py). Returns a dict or
+    raises ValueError with a human-readable reason."""
+    return license_codes.decode(_require_secret(), code)
 
 
 def decode_renewal_code(code):
-    """Decode + verify a renewal code. Returns (clinic_code, expiry_date) or
-    raises ValueError with a human-readable reason."""
-    raw = code.strip().upper()
-    if raw.startswith("AFIA-"):
-        raw = raw[5:]
-    raw = raw.replace("-", "")
-    padded = raw + ("=" * ((8 - len(raw) % 8) % 8))
-    try:
-        decoded = base64.b32decode(padded)
-    except Exception:
-        raise ValueError("Malformed code (not valid AFIA license format).")
+    """Fixed-date keys only, kept for older callers. Returns
+    (clinic_code, expiry_date) or raises ValueError."""
+    info = decode_license_key(code)
+    if info["type"] != "date":
+        raise ValueError("This is an activation key, not a fixed-date key.")
+    return info["clinic_code"], info["expiry"]
 
-    if len(decoded) < 7:
-        raise ValueError("Malformed code (too short).")
 
-    payload, sig = decoded[:-6], decoded[-6:]
-    try:
-        clinic_code, expiry_str = payload.decode().split("|")
-    except Exception:
-        raise ValueError("Malformed code (bad payload).")
-
-    expected_sig = _sign(clinic_code, expiry_str)
-    if not hmac.compare_digest(sig, expected_sig):
-        raise ValueError("Invalid code — signature does not match. This code was not issued by ITCS, or has been altered.")
-
-    try:
-        expiry = datetime.strptime(expiry_str, "%Y%m%d").date()
-    except Exception:
-        raise ValueError("Malformed code (bad date).")
-
-    return clinic_code, expiry
+# Clock-rollback guard (2 Jan 2027): the latest date this database has
+# seen. Licence days are counted from max(today, last seen), so turning the
+# PC clock back does not bring an expired licence back to life.
+LAST_SEEN_PARAM = "itcs_license.last_seen"
 
 
 class ItcsLicense(models.Model):
@@ -255,9 +242,30 @@ class ItcsLicense(models.Model):
             "context": {"default_license_id": self.id},
         }
 
+    @api.model
+    def _licence_today(self):
+        """Today for licence purposes: never earlier than the latest date
+        this database has already seen (clock-rollback guard)."""
+        today = fields.Date.context_today(self)
+        seen = self.env["ir.config_parameter"].sudo().get_param(LAST_SEEN_PARAM)
+        if seen:
+            try:
+                seen = fields.Date.from_string(seen)
+            except Exception:
+                seen = None
+        return max(today, seen) if seen else today
+
+    @api.model
+    def _remember_today(self):
+        """Store the licence day as the latest date seen. Called by the
+        daily cron, when a key is applied and when the flag is refreshed."""
+        day = self._licence_today()
+        self.env["ir.config_parameter"].sudo().set_param(LAST_SEEN_PARAM, fields.Date.to_string(day))
+        return day
+
     @api.depends("expiry_date", "grace_days")
     def _compute_state(self):
-        today = fields.Date.context_today(self)
+        today = self._licence_today()
         for rec in self:
             if not rec.expiry_date:
                 rec.state = "read_only"
@@ -273,44 +281,78 @@ class ItcsLicense(models.Model):
                 rec.state = "read_only"
 
     def action_apply_renewal_code(self, code):
-        """Validate a renewal code and, if valid, extend this license."""
+        """Validate a key and, if valid, extend this license. Takes both
+        fixed-date keys and activation keys. Returns the new expiry date."""
         self.ensure_one()
         try:
-            clinic_code, new_expiry = decode_renewal_code(code)
+            info = decode_license_key(code)
         except ValueError as e:
-            raise UserError(str(e))
+            raise UserError(self.env._(
+                "This key is not valid. Check that it was copied in full, or contact ITCS."
+            ) + "\n(%s)" % e)
 
-        if clinic_code != self.clinic_code:
-            raise UserError(
-                "This code was issued for a different clinic instance "
-                "(%s), not this one (%s). Double check with ITCS."
-                % (clinic_code, self.clinic_code)
-            )
+        if info["clinic_code"] != self.clinic_code:
+            raise UserError(self.env._(
+                "This key was issued for a different clinic, not this one. Please contact ITCS."
+            ))
 
-        if new_expiry <= (self.expiry_date or date.min):
-            raise UserError(
-                "This code's expiry date (%s) is not later than the "
-                "current one (%s) — it may have already been applied, or "
-                "an older code was pasted by mistake."
-                % (new_expiry, self.expiry_date)
-            )
-
-        self.env["itcs.license.renewal"].create({
+        today = self._remember_today()
+        clean = code.strip().upper()
+        Renewal = self.env["itcs.license.renewal"].sudo()
+        vals = {
             "license_id": self.id,
-            "code": code.strip().upper(),
-            "applied_on": fields.Date.context_today(self),
+            "code": clean,
+            "applied_on": today,
             "previous_expiry": self.expiry_date,
-            "new_expiry": new_expiry,
-        })
+            "key_type": info["type"],
+        }
+
+        if info["type"] == "date":
+            new_expiry = info["expiry"]
+            if new_expiry <= (self.expiry_date or date.min):
+                raise UserError(
+                    "This code's expiry date (%s) is not later than the "
+                    "current one (%s) — it may have already been applied, or "
+                    "an older code was pasted by mistake."
+                    % (new_expiry, self.expiry_date)
+                )
+        else:
+            if Renewal.search_count([("nonce", "=", info["nonce"]),
+                                     ("license_id.clinic_code", "=", self.clinic_code)]):
+                raise UserError(self.env._("This key has already been used."))
+            start = self._activation_start(today)
+            if info["unit"] == "M":
+                new_expiry = start + relativedelta(months=info["count"]) - timedelta(days=1)
+            else:
+                new_expiry = start + timedelta(days=info["count"] - 1)
+            vals.update({
+                "nonce": info["nonce"],
+                "period_start": start,
+                "period_length": "%s%s" % (info["count"], info["unit"]),
+            })
+
+        vals["new_expiry"] = new_expiry
+        Renewal.create(vals)
         self.expiry_date = new_expiry
         self._refresh_read_only_flag()
-        return True
+        return new_expiry
+
+    def _activation_start(self, today):
+        """An activation key's period starts today. If a paid period is
+        still running, it starts the day after that period ends, so the
+        clinic never loses paid days. Trial days are not carried over: the
+        paid period starts when the clinic chooses to start it."""
+        self.ensure_one()
+        if self.renewal_ids and self.expiry_date and self.expiry_date >= today:
+            return self.expiry_date + timedelta(days=1)
+        return today
 
     def _refresh_read_only_flag(self):
         """Cheap flag read by write_guard.py on every write, so we don't
         need a full license lookup on every ORM write. Recomputed here and
         by the daily cron."""
         self.ensure_one()
+        self._remember_today()
         param = self.env["ir.config_parameter"].sudo()
         param.set_param("itcs_license.read_only", "1" if self.state == "read_only" else "0")
 
@@ -331,7 +373,7 @@ class ItcsLicense(models.Model):
     def cron_check_licenses(self):
         """Daily scheduled action: refresh read-only flag, alert ITCS at
         the configured thresholds."""
-        today = fields.Date.context_today(self)
+        today = self._remember_today()
         thresholds = (14, 7, 3, 0)
         for rec in self.search([]):
             rec._refresh_read_only_flag()
@@ -373,3 +415,9 @@ class ItcsLicenseRenewal(models.Model):
     applied_on = fields.Date(required=True)
     previous_expiry = fields.Date()
     new_expiry = fields.Date()
+    key_type = fields.Selection(
+        [("date", "Fixed end date"), ("activation", "Activation key")],
+    )
+    nonce = fields.Char(help="Activation keys only: the key's number, so each key works once.", index=True)
+    period_start = fields.Date(help="Activation keys only: the first paid day.")
+    period_length = fields.Char(help="Activation keys only: e.g. 12M or 30D.")

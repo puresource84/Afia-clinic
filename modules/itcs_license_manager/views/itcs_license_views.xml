@@ -36,7 +36,7 @@
                     </group>
                     <div class="mt-2 mb-2">
                         <button name="action_open_apply_code_wizard" type="object"
-                                string="Apply Renewal Code" class="btn-primary"/>
+                                string="Apply Renewal or Activation Key" class="btn-primary"/>
                     </div>
                     <notebook>
                         <page string="Renewal History">
@@ -45,6 +45,9 @@
                                     <field name="applied_on"/>
                                     <field name="previous_expiry"/>
                                     <field name="new_expiry"/>
+                                    <field name="key_type"/>
+                                    <field name="period_start"/>
+                                    <field name="period_length"/>
                                     <field name="code"/>
                                 </list>
                             </field>

@@ -19,3 +19,10 @@ python3 tools/importcheck.py modules
 Neither replaces running the suite. Both passed clean on builds that the
 Odoo run then rejected — they are a fast pre-filter, not the gate.
 The gate is `docs/TEST_REPORT_*.md`.
+
+# Licence keys (ITCS only)
+
+`afia_license_keys.py` makes and checks Afia licence keys, fixed-date or
+activation (length only). It reads `LICENSE_SECRET` from a private
+`secret_config.py` given by `--secret-file` or `AFIA_LICENSE_SECRET_FILE`;
+the secret is never committed. Run it with no arguments for help.

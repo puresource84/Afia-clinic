@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Clinic-facing (2 Jan 2027): the clinic administrator enters the
+         activation key from ITCS on the day they choose to start. -->
+    <record id="view_itcs_license_activate_wizard_form" model="ir.ui.view">
+        <field name="name">itcs.license.activate.wizard.form</field>
+        <field name="model">itcs.license.activate.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Activate Subscription Key">
+                <p class="text-muted">
+                    Enter the key you received from ITCS. Your paid period starts today,
+                    or the day after your current paid period ends. Each key works once.
+                </p>
+                <group>
+                    <field name="code" placeholder="AFIA-XXXX-XXXX-XXXX"/>
+                </group>
+                <footer>
+                    <button name="action_activate" type="object" string="Activate" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_itcs_license_activate_wizard" model="ir.actions.act_window">
+        <field name="name">Activate Subscription Key</field>
+        <field name="res_model">itcs.license.activate.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_itcs_license_activate" name="Activate Subscription Key"
+              parent="afia_dental_core.dental_configure"
+              action="action_itcs_license_activate_wizard"
+              groups="afia_dental_core.group_clinic_admin"
+              sequence="95"/>
+</odoo>

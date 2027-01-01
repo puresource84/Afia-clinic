@@ -22,7 +22,7 @@
     #   see this module's menu, model, or data. Only the group defined in
     #   security/security.xml can.
     'name': 'ITCS License Manager',
-    'version': '18.0.1.2.0',
+    'version': '18.0.1.3.0',
     'category': 'Hidden/Tools',
     'summary': 'ITCS-internal: self-hosted license/AMC expiry tracking, renewal codes, Telegram alerts.',
     'author': 'ITCS (IT Corner Solutions)',
@@ -34,6 +34,7 @@
         'security/ir.model.access.csv',
         'views/itcs_license_views.xml',
         'views/apply_code_wizard_views.xml',
+        'views/activate_key_views.xml',
         'views/hr_employee_license_banner_views.xml',
         'views/patient_license_banner_views.xml',
         'data/ir_cron.xml',
