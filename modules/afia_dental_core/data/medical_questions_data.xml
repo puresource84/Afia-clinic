@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Standard dental medical-history questions, asked of every patient.
+         Bilingual in one text because the question field is not translated
+         per language and a Basra front desk works in Arabic. noupdate: a
+         clinic may edit or archive them. -->
+    <data noupdate="1">
+        <record id="medical_question_std_01" model="medical.questions">
+            <field name="sequence">10</field>
+            <field name="question">السكري / Diabetes</field>
+        </record>
+        <record id="medical_question_std_02" model="medical.questions">
+            <field name="sequence">20</field>
+            <field name="question">أمراض القلب أو مشاكل الصمامات أو جهاز تنظيم ضربات القلب / Heart disease, heart valve problem or pacemaker</field>
+        </record>
+        <record id="medical_question_std_03" model="medical.questions">
+            <field name="sequence">30</field>
+            <field name="question">ضغط الدم المرتفع / High blood pressure</field>
+        </record>
+        <record id="medical_question_std_04" model="medical.questions">
+            <field name="sequence">40</field>
+            <field name="question">يأخذ أدوية مميعة للدم (أسبرين، وارفارين، كلوبيدوغريل) / Takes blood thinners (aspirin, warfarin, clopidogrel)</field>
+        </record>
+        <record id="medical_question_std_05" model="medical.questions">
+            <field name="sequence">50</field>
+            <field name="question">اضطراب نزف أو نزف طويل بعد الجرح / Bleeding disorder or bleeds a long time after a cut</field>
+        </record>
+        <record id="medical_question_std_06" model="medical.questions">
+            <field name="sequence">60</field>
+            <field name="question">حامل أو مرضعة / Pregnant or breastfeeding</field>
+        </record>
+        <record id="medical_question_std_07" model="medical.questions">
+            <field name="sequence">70</field>
+            <field name="question">التهاب الكبد ب أو ج أو نقص المناعة أو مرض معدي آخر / Hepatitis B or C, HIV or another infectious disease</field>
+        </record>
+        <record id="medical_question_std_08" model="medical.questions">
+            <field name="sequence">80</field>
+            <field name="question">الربو أو مشاكل التنفس / Asthma or breathing problems</field>
+        </record>
+        <record id="medical_question_std_09" model="medical.questions">
+            <field name="sequence">90</field>
+            <field name="question">الصرع أو نوبات الإغماء / Epilepsy or fainting</field>
+        </record>
+        <record id="medical_question_std_10" model="medical.questions">
+            <field name="sequence">100</field>
+            <field name="question">أمراض الكلى أو الكبد / Kidney or liver disease</field>
+        </record>
+        <record id="medical_question_std_11" model="medical.questions">
+            <field name="sequence">110</field>
+            <field name="question">يأخذ أدوية العظام (بايفوسفونات) أو تعرض لعلاج إشعاعي للفك / Takes bone medicine (bisphosphonates) or has had jaw radiation</field>
+        </record>
+        <record id="medical_question_std_12" model="medical.questions">
+            <field name="sequence">120</field>
+            <field name="question">علاج السرطان حالياً أو خلال السنة الماضية / Cancer treatment now or in the past year</field>
+        </record>
+        <record id="medical_question_std_13" model="medical.questions">
+            <field name="sequence">130</field>
+            <field name="question">أمراض الغدة الدرقية / Thyroid disease</field>
+        </record>
+        <record id="medical_question_std_14" model="medical.questions">
+            <field name="sequence">140</field>
+            <field name="question">عملية جراحية أو رقود في المستشفى مؤخراً / Recent surgery or hospital stay</field>
+        </record>
+        <record id="medical_question_std_15" model="medical.questions">
+            <field name="sequence">150</field>
+            <field name="question">يدخن (سجائر أو أركيلة أو فيب) / Smokes (cigarettes, shisha or vape)</field>
+        </record>
+        <record id="medical_question_std_16" model="medical.questions">
+            <field name="sequence">160</field>
+            <field name="question">رد فعل سيئ على التخدير الموضعي (إبرة الأسنان) / Bad reaction to local anaesthetic (dental injection)</field>
+        </record>
+    </data>
+</odoo>

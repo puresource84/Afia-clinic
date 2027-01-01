@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Afia Dental Clinic',
- 'version': '18.0.2.5.1',
+ 'version': '18.0.2.6.0',
  'category': 'Healthcare',
  'summary': 'Dental clinic core: patients, appointments, dentists, treatments, prescriptions and '
             'billing.',
@@ -51,6 +51,7 @@
           'data/dental_treatment_data.xml',
           'data/dental_time_shift_data.xml',
           'data/medicine_frequency_data.xml',
+          'data/medical_questions_data.xml',
           'views/res_partner_views.xml',
           'views/hr_employee_views.xml',
           'views/dental_specialist_views.xml',

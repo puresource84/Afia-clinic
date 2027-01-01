@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_afia_daily_close" name="Daily Cash Close"
+              parent="afia_menu.menu_billing_group" action="action_afia_daily_close" sequence="90"
+              groups="afia_dental_core.group_clinic_admin,afia_dental_core.group_clinic_receptionist"/>
+    <menuitem id="menu_afia_patient_import" name="Import Patients"
+              parent="afia_menu.menu_patient_group" action="action_afia_patient_import" sequence="90"
+              groups="afia_dental_core.group_clinic_admin,afia_dental_core.group_clinic_receptionist"/>
+    <menuitem id="menu_afia_backup" name="Backups"
+              parent="afia_menu.menu_configure_system" action="action_afia_backup" sequence="80"
+              groups="afia_dental_core.group_clinic_admin"/>
+    <menuitem id="menu_afia_backup_settings" name="Backup Settings"
+              parent="afia_menu.menu_configure_system" action="action_afia_backup_settings" sequence="81"
+              groups="base.group_system"/>
+</odoo>

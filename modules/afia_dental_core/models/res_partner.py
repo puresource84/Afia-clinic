@@ -40,7 +40,7 @@ class ResPartner(models.Model):
             flagged = partner.medical_questionnaire_ids.filtered(
                 lambda q: q.yes_no == 'yes')
             partner.medical_alert_summary = ', '.join(
-                flagged.mapped('question_id.name')) if flagged else False
+                flagged.mapped('question_id.question')) if flagged else False
 
     @api.depends('dob')
     def _compute_patient_age(self):

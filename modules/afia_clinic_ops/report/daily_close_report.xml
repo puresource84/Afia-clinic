@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_daily_close" model="ir.actions.report">
+        <field name="name">Daily Cash Close</field>
+        <field name="model">afia.daily.close</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">afia_clinic_ops.report_daily_close</field>
+        <field name="report_file">afia_clinic_ops.report_daily_close</field>
+        <field name="print_report_name">'Daily close %s' % object.date</field>
+    </record>
+
+    <template id="report_daily_close">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h3>Daily Cash Close: <span t-field="o.date"/></h3>
+                        <table class="table table-sm">
+                            <tr><td>Visits finished</td><td class="text-end"><span t-field="o.visits_done"/></td></tr>
+                            <tr><td>Collected</td><td class="text-end"><span t-field="o.total_collected"/></td></tr>
+                            <tr><td>Refunded</td><td class="text-end"><span t-field="o.total_refunded"/></td></tr>
+                            <tr><td><strong>Net collected</strong></td><td class="text-end"><strong><span t-field="o.net_collected"/></strong></td></tr>
+                            <tr><td>Billed for today's visits</td><td class="text-end"><span t-field="o.total_invoiced"/></td></tr>
+                            <tr><td>Still unpaid</td><td class="text-end"><span t-field="o.total_unpaid"/></td></tr>
+                        </table>
+                        <h5>By payment method</h5>
+                        <table class="table table-sm">
+                            <thead><tr><th>Journal</th><th class="text-end">Payments</th><th class="text-end">Amount</th></tr></thead>
+                            <tr t-foreach="o.payment_line_ids" t-as="l">
+                                <td t-esc="l.name"/><td class="text-end" t-esc="l.count"/><td class="text-end"><span t-field="l.amount"/></td>
+                            </tr>
+                        </table>
+                        <h5>By dentist</h5>
+                        <table class="table table-sm">
+                            <thead><tr><th>Dentist</th><th class="text-end">Visits</th><th class="text-end">Billed</th></tr></thead>
+                            <tr t-foreach="o.dentist_line_ids" t-as="l">
+                                <td t-esc="l.name"/><td class="text-end" t-esc="l.count"/><td class="text-end"><span t-field="l.amount"/></td>
+                            </tr>
+                        </table>
+                        <t t-if="o.unpaid_line_ids">
+                            <h5>Unpaid visits</h5>
+                            <table class="table table-sm">
+                                <thead><tr><th>Visit</th><th class="text-end">Owed</th></tr></thead>
+                                <tr t-foreach="o.unpaid_line_ids" t-as="l">
+                                    <td t-esc="l.name"/><td class="text-end"><span t-field="l.amount"/></td>
+                                </tr>
+                            </table>
+                        </t>
+                        <p class="mt-4">Counted by: ______________ &#160;&#160; Signature: ______________</p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

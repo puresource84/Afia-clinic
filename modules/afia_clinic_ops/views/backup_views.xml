@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_afia_backup_list" model="ir.ui.view">
+        <field name="name">afia.backup.list</field>
+        <field name="model">afia.backup</field>
+        <field name="arch" type="xml">
+            <list string="Backups" create="0" edit="0" delete="0"
+                  decoration-danger="state == 'failed'" decoration-success="state == 'done'">
+                <header>
+                    <button name="action_backup_now" type="object" string="Back up now"
+                            class="btn-primary" display="always"/>
+                </header>
+                <field name="create_date" string="Date"/>
+                <field name="name"/>
+                <field name="trigger"/>
+                <field name="state"/>
+                <field name="size_mb"/>
+                <field name="path"/>
+                <field name="copy_path"/>
+                <field name="message"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_afia_backup" model="ir.actions.act_window">
+        <field name="name">Backups</field>
+        <field name="res_model">afia.backup</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No backup yet</p>
+            <p>Afia backs up the clinic every night after closing. Press
+               "Back up now" to make one straight away.</p>
+        </field>
+    </record>
+
+    <record id="view_afia_backup_settings" model="ir.ui.view">
+        <field name="name">afia.backup.settings</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <form string="Backup settings" class="oe_form_configuration">
+                <header>
+                    <button string="Save" type="object" name="execute" class="oe_highlight"/>
+                    <button string="Save and back up now" type="object" name="action_afia_backup_now"/>
+                    <button string="Discard" type="object" name="cancel" special="cancel"/>
+                </header>
+                <sheet>
+                    <group string="Nightly backup">
+                        <field name="afia_backup_last"/>
+                        <field name="afia_backup_directory" placeholder="Default: the Odoo data folder"/>
+                        <field name="afia_backup_copy_directory" placeholder="e.g. E:\AfiaBackups (USB disk)"/>
+                        <field name="afia_backup_keep_days"/>
+                    </group>
+                    <p class="text-muted">
+                        Each backup is a zip of the database and its files. To restore it, open the
+                        database manager (/web/database/manager) and use Restore Database.
+                    </p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_afia_backup_settings" model="ir.actions.act_window">
+        <field name="name">Backup Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_afia_backup_settings"/>
+        <field name="target">inline</field>
+    </record>
+</odoo>

@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_afia_backup_admin,afia.backup admin,model_afia_backup,afia_dental_core.group_clinic_admin,1,0,0,0
+access_afia_backup_system,afia.backup system,model_afia_backup,base.group_system,1,1,1,1
+access_afia_patient_import_admin,afia.patient.import admin,model_afia_patient_import,afia_dental_core.group_clinic_admin,1,1,1,1
+access_afia_patient_import_reception,afia.patient.import reception,model_afia_patient_import,afia_dental_core.group_clinic_receptionist,1,1,1,1
+access_afia_daily_close_admin,afia.daily.close admin,model_afia_daily_close,afia_dental_core.group_clinic_admin,1,1,1,1
+access_afia_daily_close_reception,afia.daily.close reception,model_afia_daily_close,afia_dental_core.group_clinic_receptionist,1,1,1,1
+access_afia_daily_close_line_admin,afia.daily.close.line admin,model_afia_daily_close_line,afia_dental_core.group_clinic_admin,1,1,1,1
+access_afia_daily_close_line_reception,afia.daily.close.line reception,model_afia_daily_close_line,afia_dental_core.group_clinic_receptionist,1,1,1,1

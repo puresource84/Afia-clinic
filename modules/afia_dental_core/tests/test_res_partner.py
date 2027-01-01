@@ -61,3 +61,22 @@ class TestResPartner(TransactionCase):
         module's copy — see afia_dental_core-duplicate-appointment-button."""
         action_method = type(self.env['res.partner']).action_view_appointments
         self.assertIn('afia_dental_core', action_method.__module__)
+
+
+@tagged('post_install', '-at_install')
+class TestMedicalHistory(TransactionCase):
+
+    def test_standard_questions_seeded(self):
+        questions = self.env['medical.questions'].search([])
+        self.assertGreaterEqual(len(questions), 16)
+        self.assertTrue(self.env.ref('afia_dental_core.medical_question_std_04').question)
+
+    def test_yes_answer_shows_medical_alert(self):
+        """Answering Yes used to crash the patient form: the summary read a
+        'name' field that medical.questions does not have."""
+        patient = self.env['res.partner'].create({'name': 'History Patient', 'is_patient': True})
+        row = patient.medical_questionnaire_ids.filtered(
+            lambda q: q.question_id == self.env.ref('afia_dental_core.medical_question_std_01'))
+        self.assertTrue(row)
+        row.yes_no = 'yes'
+        self.assertIn('Diabetes', patient.medical_alert_summary)
