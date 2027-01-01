@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental Charting Pro',
- 'version': '18.0.1.10.0',
+ 'version': '18.0.2.0.0',
  'category': 'Healthcare/Dental',
  'summary': 'Interactive FDI odontogram with per-tooth conditions, surface mapping and full '
             'clinical history.',
@@ -9,6 +9,8 @@
  'license': 'OPL-1',
  'depends': ['afia_dental_core', 'mail'],
  'data': ['security/ir.model.access.csv',
+          'data/chart_quick_buttons.xml',
+          'views/chart_quick_button_views.xml',
           'report/dental_chart_report.xml',
           'views/dental_tooth_record_views.xml',
           'views/perio_exam_views.xml',

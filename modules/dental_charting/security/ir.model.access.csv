@@ -10,3 +10,5 @@ access_perio_reading_admin,dental.perio.reading admin,model_dental_perio_reading
 access_perio_reading_dentist,dental.perio.reading dentist,model_dental_perio_reading,afia_dental_core.group_clinic_dentist,1,1,1,0
 access_perio_reading_receptionist,dental.perio.reading receptionist,model_dental_perio_reading,afia_dental_core.group_clinic_receptionist,1,0,0,0
 access_perio_reading_hygienist,dental.perio.reading hygienist,model_dental_perio_reading,afia_dental_core.group_clinic_hygienist,1,1,1,0
+access_chart_quick_button_user,dental.chart.quick.button user,model_dental_chart_quick_button,base.group_user,1,0,0,0
+access_chart_quick_button_admin,dental.chart.quick.button admin,model_dental_chart_quick_button,afia_dental_core.group_clinic_admin,1,1,1,1

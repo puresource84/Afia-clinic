@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Starter quick buttons (change 6). The clinic administrator can edit,
+         reorder or archive them under Configuration > Chart Quick Buttons. -->
+    <record id="quick_button_caries" model="dental.chart.quick.button">
+        <field name="name">Caries found</field>
+        <field name="sequence">10</field>
+        <field name="condition">caries</field>
+        <field name="status">existing</field>
+    </record>
+    <record id="quick_button_mo_filling" model="dental.chart.quick.button">
+        <field name="name">MO filling</field>
+        <field name="sequence">20</field>
+        <field name="condition">filled</field>
+        <field name="status">planned</field>
+        <field name="surface_mesial" eval="True"/>
+        <field name="surface_occlusal" eval="True"/>
+    </record>
+    <record id="quick_button_root_canal" model="dental.chart.quick.button">
+        <field name="name">Root canal</field>
+        <field name="sequence">30</field>
+        <field name="condition">root_canal</field>
+        <field name="status">planned</field>
+    </record>
+    <record id="quick_button_crown" model="dental.chart.quick.button">
+        <field name="name">Crown</field>
+        <field name="sequence">40</field>
+        <field name="condition">crown</field>
+        <field name="status">planned</field>
+    </record>
+    <record id="quick_button_extraction" model="dental.chart.quick.button">
+        <field name="name">Extraction</field>
+        <field name="sequence">50</field>
+        <field name="condition">extracted</field>
+        <field name="status">planned</field>
+    </record>
+    <record id="quick_button_missing" model="dental.chart.quick.button">
+        <field name="name">Missing</field>
+        <field name="sequence">60</field>
+        <field name="condition">missing</field>
+        <field name="status">existing</field>
+    </record>
+</odoo>

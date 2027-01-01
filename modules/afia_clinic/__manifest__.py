@@ -57,7 +57,7 @@
              'afia_clinic_ops',
              # Booking by chair, and images from X-ray sensors and cameras.
              'afia_chairs',
-             'afia_xray_bridge'],
+             'afia_xray_bridge', 'afia_interactive_chart'],
  'data': [],
  # First entry is the artwork the Odoo App Store shows on the listing page.
  # icon.png stays listed so the tile and the listing stay in step.

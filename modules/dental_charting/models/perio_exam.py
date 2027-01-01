@@ -188,13 +188,25 @@ class DentalPerioExam(models.Model):
                 rec._create_default_readings()
         return records
 
+    def _chart_absent_teeth(self):
+        """Teeth the chart shows as missing or extracted (existing or done):
+        nothing to probe there (Manhel, 2 Jan 2027, change 11)."""
+        self.ensure_one()
+        recs = self.env['dental.tooth.record'].sudo().search([
+            ('patient_id', '=', self.patient_id.id), ('is_current', '=', True),
+            ('status', '!=', 'planned'), ('condition', 'in', ('missing', 'extracted'))])
+        return set(recs.mapped('tooth_fdi'))
+
     def _create_default_readings(self):
         Reading = self.env['dental.perio.reading']
+        absent = self._chart_absent_teeth()
         vals = []
         for tooth in _UPPER_TEETH:
-            vals.append({'exam_id': self.id, 'tooth_number': tooth, 'arch': 'upper'})
+            if tooth not in absent:
+                vals.append({'exam_id': self.id, 'tooth_number': tooth, 'arch': 'upper'})
         for tooth in _LOWER_TEETH:
-            vals.append({'exam_id': self.id, 'tooth_number': tooth, 'arch': 'lower'})
+            if tooth not in absent:
+                vals.append({'exam_id': self.id, 'tooth_number': tooth, 'arch': 'lower'})
         Reading.create(vals)
 
     # ── Actions ───────────────────────────────────────────────────────────────

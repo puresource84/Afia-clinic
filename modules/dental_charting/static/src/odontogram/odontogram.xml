@@ -1,63 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
 
+    <!-- Afia interactive chart (2 Jan 2027). The chart itself is drawn
+         left-to-right in every language (dir="ltr"): it is the dentist's
+         view of the mouth, so Arabic pages must not mirror the teeth. -->
+    <t t-name="dental_charting.ToothGlyph">
+        <g t-att-clip-path="'url(#clip-' + rt.type + ')'">
+            <path d="M0,0 L36,0 L18,18 Z" t-att-fill="regions.top" stroke="#bdbdbd" stroke-width="0.5"/>
+            <path d="M36,0 L36,36 L18,18 Z" t-att-fill="regions.right" stroke="#bdbdbd" stroke-width="0.5"/>
+            <path d="M36,36 L0,36 L18,18 Z" t-att-fill="regions.bottom" stroke="#bdbdbd" stroke-width="0.5"/>
+            <path d="M0,36 L0,0 L18,18 Z" t-att-fill="regions.left" stroke="#bdbdbd" stroke-width="0.5"/>
+        </g>
+        <circle cx="18" cy="18" r="6" t-att-fill="regions.center" stroke="#bdbdbd" stroke-width="0.5"/>
+        <t t-foreach="symbols" t-as="sym" t-key="sym.key">
+            <g t-att-stroke="sym.color" t-att-stroke-dasharray="sym.dash" fill="none" stroke-linecap="round">
+                <t t-if="sym.kind === 'missing' or sym.kind === 'extracted'">
+                    <path d="M5,5 L31,31 M31,5 L5,31" t-att-stroke-width="sym.kind === 'extracted' ? 3 : 2"/>
+                </t>
+                <t t-elif="sym.kind === 'crown'">
+                    <circle cx="18" cy="18" r="15" stroke-width="3"/>
+                </t>
+                <t t-elif="sym.kind === 'root_canal'">
+                    <path d="M18,1 L18,35" stroke-width="3"/>
+                </t>
+                <t t-elif="sym.kind === 'implant'">
+                    <path d="M18,6 L18,32 M12,12 L24,12 M12,18 L24,18 M12,24 L24,24" stroke-width="2"/>
+                </t>
+                <t t-elif="sym.kind === 'bridge'">
+                    <path d="M0,3 L36,3" stroke-width="3"/>
+                </t>
+            </g>
+        </t>
+    </t>
+
     <t t-name="dental_charting.Odontogram">
         <div class="o_odontogram p-2">
-            <div class="mb-2 d-flex align-items-center" style="gap: 10px;">
-                <button class="btn btn-sm"
-                        t-att-class="ui.pediatric ? 'btn-primary' : 'btn-outline-secondary'"
-                        t-on-click="togglePediatric">
-                    <t t-if="ui.pediatric">Pediatric (51–85) — switch to Adult</t>
-                    <t t-else="">Adult (11–48) — switch to Pediatric</t>
-                </button>
-                <span class="badge text-bg-warning" t-if="pendingCount">
-                    <t t-esc="pendingCount"/> tooth<t t-if="pendingCount > 1">s</t> staged, unsaved
+            <!-- Toolbar: dentition, colour by, filter, past date -->
+            <div class="d-flex flex-wrap align-items-center mb-2" style="gap: 8px;">
+                <div class="btn-group btn-group-sm" role="group">
+                    <button type="button" class="btn" t-att-class="ui.mode === 'adult' ? 'btn-primary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setMode('adult')">Adult</button>
+                    <button type="button" class="btn" t-att-class="ui.mode === 'child' ? 'btn-primary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setMode('child')">Child</button>
+                    <button type="button" class="btn" t-att-class="ui.mode === 'mixed' ? 'btn-primary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setMode('mixed')">Mixed</button>
+                </div>
+                <div class="btn-group btn-group-sm" role="group">
+                    <button type="button" class="btn" t-att-class="ui.filter === 'all' ? 'btn-secondary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setFilter('all')">All</button>
+                    <button type="button" class="btn" t-att-class="ui.filter === 'existing' ? 'btn-secondary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setFilter('existing')">Existing</button>
+                    <button type="button" class="btn" t-att-class="ui.filter === 'planned' ? 'btn-secondary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setFilter('planned')">Planned</button>
+                    <button type="button" class="btn" t-att-class="ui.filter === 'done' ? 'btn-secondary' : 'btn-outline-secondary'"
+                            t-on-click="() => this.setFilter('done')">Done</button>
+                </div>
+                <select class="form-select form-select-sm w-auto" t-model="ui.colorBy" aria-label="Colour by">
+                    <option value="status">Colour by status</option>
+                    <option value="condition">Colour by condition</option>
+                </select>
+                <span class="d-flex align-items-center small text-muted" style="gap: 4px;">
+                    Chart on
+                    <input type="date" class="form-control form-control-sm w-auto" t-att-value="ui.asOf"
+                           t-on-change="onAsOfChange"/>
+                    <button type="button" class="btn btn-sm btn-link p-0" t-if="ui.asOf" t-on-click="showToday">Today</button>
                 </span>
             </div>
-            <div class="d-flex flex-wrap align-items-start" style="gap: 16px;">
+            <div class="alert alert-info py-1 px-2 small mb-2" t-if="ui.asOf">
+                Showing the chart as it was on <t t-esc="ui.asOf"/>. Read only.
+            </div>
 
-                <div class="o_odontogram_ring">
+            <!-- Quick buttons and group selection: clinicians only -->
+            <div class="d-flex flex-wrap align-items-center mb-2" style="gap: 6px;" t-if="canEdit">
+                <t t-foreach="quickButtons" t-as="qb" t-key="qb.id">
+                    <button type="button" class="btn btn-sm btn-outline-primary" t-on-click="() => this.applyQuick(qb)"
+                            t-att-title="statusLabel(qb.status)" t-esc="qb.name"/>
+                </t>
+                <span class="text-muted small ms-2">Select:</span>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.selectGroup('q1')">Q1</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.selectGroup('q2')">Q2</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.selectGroup('q3')">Q3</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.selectGroup('q4')">Q4</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.selectGroup('upper')">Upper</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.selectGroup('lower')">Lower</button>
+                <span class="badge text-bg-warning" t-if="ui.selected.length > 1">
+                    <t t-esc="ui.selected.length"/> teeth selected
+                </span>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-start" style="gap: 16px;">
+                <div class="o_odontogram_ring" dir="ltr">
                     <svg width="300" height="330" viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg">
                         <defs>
-                            <clipPath id="clip-molar" clipPathUnits="userSpaceOnUse">
-                                <path t-att-d="outlinePath('molar')"/>
-                            </clipPath>
-                            <clipPath id="clip-premolar" clipPathUnits="userSpaceOnUse">
-                                <path t-att-d="outlinePath('premolar')"/>
-                            </clipPath>
-                            <clipPath id="clip-canine" clipPathUnits="userSpaceOnUse">
-                                <path t-att-d="outlinePath('canine')"/>
-                            </clipPath>
-                            <clipPath id="clip-incisor" clipPathUnits="userSpaceOnUse">
-                                <path t-att-d="outlinePath('incisor')"/>
-                            </clipPath>
+                            <clipPath id="clip-molar" clipPathUnits="userSpaceOnUse"><path t-att-d="outlinePath('molar')"/></clipPath>
+                            <clipPath id="clip-premolar" clipPathUnits="userSpaceOnUse"><path t-att-d="outlinePath('premolar')"/></clipPath>
+                            <clipPath id="clip-canine" clipPathUnits="userSpaceOnUse"><path t-att-d="outlinePath('canine')"/></clipPath>
+                            <clipPath id="clip-incisor" clipPathUnits="userSpaceOnUse"><path t-att-d="outlinePath('incisor')"/></clipPath>
                         </defs>
                         <line x1="150" y1="10" x2="150" y2="330" stroke="#e0e0e0" stroke-width="0.75"/>
                         <line x1="15" y1="170" x2="285" y2="170" stroke="#e0e0e0" stroke-width="0.75"/>
+                        <text x="18" y="176" font-size="9" fill="#9e9e9e" font-family="sans-serif">R</text>
+                        <text x="276" y="176" font-size="9" fill="#9e9e9e" font-family="sans-serif">L</text>
                         <t t-foreach="ringTeeth" t-as="rt" t-key="rt.fdi">
-                            <g t-att-transform="'translate(' + (rt.x - 18) + ',' + (rt.y - 18) + ')'"
-                               style="cursor: pointer;"
-                               t-on-click="() => this.selectActive(rt.fdi)">
+                            <g t-att-transform="toothTransform(rt)" style="cursor: pointer;"
+                               t-on-click="(ev) => this.onToothClick(ev, rt.fdi)">
                                 <title t-esc="toothTitle(rt.fdi)"/>
                                 <t t-set="regions" t-value="toothRegions(rt.fdi, rt.arch)"/>
-                                <g t-att-clip-path="'url(#clip-' + rt.type + ')'">
-                                    <path d="M0,0 L36,0 L18,18 Z" t-att-fill="regions.top" stroke="#bdbdbd" stroke-width="0.5"/>
-                                    <path d="M36,0 L36,36 L18,18 Z" t-att-fill="regions.right" stroke="#bdbdbd" stroke-width="0.5"/>
-                                    <path d="M36,36 L0,36 L18,18 Z" t-att-fill="regions.bottom" stroke="#bdbdbd" stroke-width="0.5"/>
-                                    <path d="M0,36 L0,0 L18,18 Z" t-att-fill="regions.left" stroke="#bdbdbd" stroke-width="0.5"/>
-                                </g>
-                                <circle cx="18" cy="18" r="6" t-att-fill="regions.center" stroke="#bdbdbd" stroke-width="0.5"/>
+                                <t t-set="symbols" t-value="toothSymbols(rt.fdi)"/>
+                                <t t-call="dental_charting.ToothGlyph"/>
                                 <path t-att-d="outlinePath(rt.type)" fill="none"
-                                      t-att-stroke="ui.active === rt.fdi ? '#1976d2' : (isStaged(rt.fdi) ? '#f9a825' : '#757575')"
-                                      t-att-stroke-width="ui.active === rt.fdi ? 2 : (isStaged(rt.fdi) ? 2 : 1)"
-                                      t-att-stroke-dasharray="isStaged(rt.fdi) and ui.active !== rt.fdi ? '3,2' : '0'"/>
-                                <text x="18" y="52" text-anchor="middle" font-size="9" font-family="sans-serif"
-                                      t-att-fill="ui.active === rt.fdi ? '#1976d2' : (isStaged(rt.fdi) ? '#f9a825' : '#616161')"
+                                      t-att-stroke="ui.active === rt.fdi ? '#1976d2' : (isSelected(rt.fdi) ? '#f9a825' : '#757575')"
+                                      t-att-stroke-width="ui.active === rt.fdi or isSelected(rt.fdi) ? 2.5 : 1"/>
+                                <text x="18" y="50" text-anchor="middle" font-size="9" font-family="sans-serif"
+                                      t-att-fill="ui.active === rt.fdi ? '#1976d2' : '#616161'"
                                       style="pointer-events: none;" t-esc="rt.fdi"/>
                             </g>
                         </t>
                     </svg>
-                    <div class="d-flex flex-wrap" style="gap: 10px; font-size: 11px; padding-top: 6px;">
+                    <div class="d-flex flex-wrap" style="gap: 10px; font-size: 11px; padding-top: 6px; max-width: 300px;">
                         <t t-foreach="legendEntries" t-as="entry" t-key="entry.code">
                             <span class="d-flex align-items-center text-muted" style="gap: 4px;">
                                 <span t-attf-style="width:10px;height:10px;border-radius:3px;display:inline-block;border:0.5px solid #bdbdbd;background:{{entry.color}};"/>
@@ -65,84 +125,140 @@
                             </span>
                         </t>
                     </div>
+                    <div class="text-muted" style="font-size: 11px; max-width: 300px;">
+                        Symbols: X missing (thick X extracted), ring crown, line root canal, screw implant, bar bridge. Dashed = planned.
+                    </div>
                 </div>
 
-                <div class="o_odontogram_focus" style="min-width: 260px;">
-                    <t t-if="ui.active">
+                <!-- Tooth panel (change 3) -->
+                <div class="o_odontogram_panel flex-grow-1" style="min-width: 280px; max-width: 460px;">
+                    <t t-if="ui.active and ui.panel">
                         <div class="border rounded p-3">
-                            <div class="fw-bold mb-1">Tooth <t t-esc="ui.active"/></div>
-                            <div class="text-muted small mb-3" t-esc="activeType"/>
-                            <div class="d-grid" style="grid-template-columns: 48px 120px 48px; grid-template-rows: 24px 120px 24px; justify-items: center; align-items: center; column-gap: 4px; margin: 0 auto;">
-                                <div/>
-                                <div class="text-center small text-muted">Facial/Buccal</div>
-                                <div/>
-                                <div class="text-center small text-muted">Mesial</div>
-                                <svg width="120" height="120" viewBox="0 0 36 36">
-                                    <g t-att-clip-path="'url(#clip-' + activeType + ')'">
-                                        <path d="M0,0 L36,0 L18,18 Z" t-att-fill="activeRegions.top" stroke="#bdbdbd" stroke-width="0.5"
-                                              style="cursor: pointer;" t-on-click="() => this.toggleSurface('top')"/>
-                                        <path d="M36,0 L36,36 L18,18 Z" t-att-fill="activeRegions.right" stroke="#bdbdbd" stroke-width="0.5"
-                                              style="cursor: pointer;" t-on-click="() => this.toggleSurface('right')"/>
-                                        <path d="M36,36 L0,36 L18,18 Z" t-att-fill="activeRegions.bottom" stroke="#bdbdbd" stroke-width="0.5"
-                                              style="cursor: pointer;" t-on-click="() => this.toggleSurface('bottom')"/>
-                                        <path d="M0,36 L0,0 L18,18 Z" t-att-fill="activeRegions.left" stroke="#bdbdbd" stroke-width="0.5"
-                                              style="cursor: pointer;" t-on-click="() => this.toggleSurface('left')"/>
-                                    </g>
-                                    <circle cx="18" cy="18" r="6" t-att-fill="activeRegions.center" stroke="#bdbdbd" stroke-width="0.5"
-                                            style="cursor: pointer;" t-on-click="() => this.toggleSurface('center')"/>
-                                    <path t-att-d="outlinePath(activeType)" fill="none" stroke="#757575" stroke-width="1" style="pointer-events: none;"/>
-                                </svg>
-                                <div class="text-center small text-muted">Distal</div>
-                                <div/>
-                                <div class="text-center small text-muted">Lingual/Palatal</div>
-                                <div/>
-                            </div>
-                            <div class="text-center small mt-2 text-muted">
-                                Click surfaces above to stage them for this tooth.
-                            </div>
-                            <div class="text-center small mt-1" t-if="activeInfo.condition">
-                                Saved: <span t-esc="conditionLabel(activeInfo.condition)"/>
-                                <t t-if="activeInfo.surfaces.length"> [<t t-esc="activeInfo.surfaces.join(', ')"/>]</t>
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <div class="fw-bold">Tooth <t t-esc="ui.active"/></div>
+                                    <div class="text-muted small" t-esc="toothName(ui.active)"/>
+                                </div>
+                                <button type="button" class="btn-close" aria-label="Close" t-on-click="closePanel"/>
                             </div>
 
-                            <div class="mt-3 border-top pt-2">
-                                <div class="mb-2">
-                                    <label class="form-label small mb-1">Condition (applies to all staged teeth)</label>
-                                    <select class="form-select form-select-sm" t-model="ui.condition">
-                                        <t t-foreach="conditions" t-as="c" t-key="c.code">
-                                            <option t-att-value="c.code" t-esc="c.label"/>
-                                        </t>
-                                    </select>
+                            <div class="mt-2">
+                                <div class="small fw-bold text-muted">Now</div>
+                                <div t-if="!currentFindings.length" class="small text-muted">Nothing charted.</div>
+                                <t t-foreach="currentFindings" t-as="f" t-key="f.id">
+                                    <div class="d-flex align-items-center small py-1" style="gap: 6px;">
+                                        <span class="badge" t-attf-style="background: {{statusColor(f.status)}};" t-esc="statusLabel(f.status)"/>
+                                        <span><t t-esc="conditionLabel(f.condition)"/><t t-if="f.surfaces.length and !f.whole"> (<t t-esc="f.surfaces.join('')"/>)</t></span>
+                                        <span class="text-muted" t-if="f.treatment">· <t t-esc="f.treatment"/></span>
+                                        <button type="button" class="btn btn-sm btn-outline-primary ms-auto py-0"
+                                                t-if="canEdit and f.status === 'planned'" t-on-click="() => this.markDone(f.id)">Mark done</button>
+                                    </div>
+                                </t>
+                            </div>
+
+                            <div class="mt-2" t-if="ui.panel.plan_lines.length">
+                                <div class="small fw-bold text-muted">Treatment plan</div>
+                                <t t-foreach="ui.panel.plan_lines" t-as="pl" t-key="pl.id">
+                                    <div class="d-flex small py-1" style="gap: 6px;">
+                                        <span t-esc="pl.name"/>
+                                        <span class="text-muted" t-esc="pl.state_label"/>
+                                        <span class="ms-auto" t-if="pl.cost" t-esc="pl.cost_label"/>
+                                    </div>
+                                </t>
+                            </div>
+
+                            <div class="mt-2" t-if="pastFindings.length">
+                                <div class="small fw-bold text-muted">History</div>
+                                <t t-foreach="pastFindings" t-as="h" t-key="h.id">
+                                    <div class="small py-1 border-bottom">
+                                        <span t-esc="h.date"/> ·
+                                        <t t-esc="conditionLabel(h.condition)"/><t t-if="h.surfaces.length and !h.whole"> (<t t-esc="h.surfaces.join('')"/>)</t>
+                                        · <t t-esc="statusLabel(h.status)"/>
+                                        <t t-if="h.dentist"> · <t t-esc="h.dentist"/></t>
+                                        <div class="text-muted fst-italic" t-if="ui.panel.can_notes and h.notes" t-esc="h.notes"/>
+                                    </div>
+                                </t>
+                            </div>
+                            <div class="mt-1 small" t-if="ui.panel.can_notes">
+                                <t t-foreach="currentFindings" t-as="f" t-key="f.id">
+                                    <div class="text-muted fst-italic" t-if="f.notes"><t t-esc="f.date"/>: <t t-esc="f.notes"/></div>
+                                </t>
+                            </div>
+
+                            <div class="mt-2" t-if="ui.panel.images.length">
+                                <div class="small fw-bold text-muted">X-rays and photos</div>
+                                <div class="d-flex flex-wrap" style="gap: 6px;">
+                                    <t t-foreach="ui.panel.images" t-as="img" t-key="img.id">
+                                        <a t-att-href="contentUrl(img.id)" target="_blank" t-att-title="img.name">
+                                            <img t-att-src="imageUrl(img.id)" t-att-alt="img.name"
+                                                 style="width: 80px; height: 60px; object-fit: cover; border-radius: 6px; border: 1px solid #ddd;"/>
+                                        </a>
+                                    </t>
                                 </div>
-                                <div class="mb-2">
-                                    <label class="form-label small mb-1">Clinical note (shared across staged teeth)</label>
-                                    <textarea class="form-control form-control-sm" rows="2" t-model="ui.note"/>
+                            </div>
+
+                            <div class="d-flex flex-wrap mt-3" style="gap: 6px;">
+                                <button type="button" class="btn btn-sm btn-primary" t-if="canEdit" t-on-click="startEntry">Add finding</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="bookVisit">Book visit</button>
+                            </div>
+
+                            <!-- Entry: clinicians only -->
+                            <div class="mt-3 border-top pt-2" t-if="canEdit and ui.showEntry">
+                                <div class="small text-muted mb-1">For teeth: <t t-esc="selectedLabel"/> (shift-click to add more)</div>
+                                <div class="d-flex align-items-center" style="gap: 12px;">
+                                    <div dir="ltr" class="d-grid" style="grid-template-columns: 30px 90px 30px; grid-template-rows: 16px 90px 16px; justify-items: center; align-items: center;">
+                                        <div/><div class="small text-muted" style="font-size: 10px;">B</div><div/>
+                                        <div class="small text-muted" style="font-size: 10px;" t-esc="regionKeys(ui.active, activeArch).left"/>
+                                        <svg width="90" height="90" viewBox="0 0 36 36">
+                                            <t t-set="pr" t-value="pickerRegions"/>
+                                            <g t-att-clip-path="'url(#clip-' + activeType + ')'">
+                                                <path d="M0,0 L36,0 L18,18 Z" t-att-fill="pr.top" stroke="#bdbdbd" stroke-width="0.5" style="cursor: pointer;" t-on-click="() => this.toggleSurface('top')"/>
+                                                <path d="M36,0 L36,36 L18,18 Z" t-att-fill="pr.right" stroke="#bdbdbd" stroke-width="0.5" style="cursor: pointer;" t-on-click="() => this.toggleSurface('right')"/>
+                                                <path d="M36,36 L0,36 L18,18 Z" t-att-fill="pr.bottom" stroke="#bdbdbd" stroke-width="0.5" style="cursor: pointer;" t-on-click="() => this.toggleSurface('bottom')"/>
+                                                <path d="M0,36 L0,0 L18,18 Z" t-att-fill="pr.left" stroke="#bdbdbd" stroke-width="0.5" style="cursor: pointer;" t-on-click="() => this.toggleSurface('left')"/>
+                                            </g>
+                                            <circle cx="18" cy="18" r="6" t-att-fill="pr.center" stroke="#bdbdbd" stroke-width="0.5" style="cursor: pointer;" t-on-click="() => this.toggleSurface('center')"/>
+                                            <path t-att-d="outlinePath(activeType)" fill="none" stroke="#757575" stroke-width="1" style="pointer-events: none;"/>
+                                        </svg>
+                                        <div class="small text-muted" style="font-size: 10px;" t-esc="regionKeys(ui.active, activeArch).right"/>
+                                        <div/><div class="small text-muted" style="font-size: 10px;">L</div><div/>
+                                    </div>
+                                    <div class="small">Surfaces: <b t-esc="surfaceLabel"/></div>
+                                </div>
+                                <div class="btn-group btn-group-sm mt-2" role="group">
+                                    <t t-foreach="statuses" t-as="st" t-key="st.code">
+                                        <button type="button" class="btn" t-att-class="ui.status === st.code ? 'btn-secondary' : 'btn-outline-secondary'"
+                                                t-on-click="() => this.setStatus(st.code)" t-esc="st.label"/>
+                                    </t>
+                                </div>
+                                <select class="form-select form-select-sm mt-2" t-model="ui.condition" aria-label="Condition">
+                                    <t t-foreach="conditions" t-as="c" t-key="c.code">
+                                        <option t-att-value="c.code" t-esc="c.label"/>
+                                    </t>
+                                </select>
+                                <select class="form-select form-select-sm mt-2" t-model="ui.treatmentId" aria-label="Treatment">
+                                    <option value="">Treatment (optional)</option>
+                                    <t t-foreach="treatments" t-as="tr" t-key="tr.id">
+                                        <option t-att-value="tr.id" t-esc="tr.name"/>
+                                    </t>
+                                </select>
+                                <textarea class="form-control form-control-sm mt-2" rows="2" t-model="ui.note" placeholder="Clinical note (optional)"/>
+                                <div class="d-flex mt-2" style="gap: 6px;">
+                                    <button type="button" class="btn btn-sm btn-primary" t-on-click="saveFinding" t-att-disabled="ui.saving">Save</button>
+                                    <button type="button" class="btn btn-sm btn-outline-primary" t-if="rights.can_plan"
+                                            t-on-click="addToPlan" t-att-disabled="ui.saving">Add to treatment plan</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click="() => this.hideEntry()">Cancel</button>
                                 </div>
                             </div>
                         </div>
                     </t>
                     <t t-else="">
                         <div class="border rounded p-4 text-center text-muted">
-                            Click a tooth to focus it, then click its surfaces to stage a finding.
+                            Click a tooth to see what is on it now, its history, X-rays and planned work.
+                            <t t-if="canEdit"> Shift-click to chart several teeth at once.</t>
                         </div>
                     </t>
-
-                    <div class="mt-2 d-flex" style="gap: 8px;" t-if="pendingCount">
-                        <button class="btn btn-sm btn-primary" t-on-click="saveBatch" t-att-disabled="ui.saving">
-                            <t t-if="ui.saving">Saving…</t>
-                            <t t-else="">Save (<t t-esc="pendingCount"/>)</t>
-                        </button>
-                        <button class="btn btn-sm btn-outline-secondary" t-on-click="clearSelection" t-att-disabled="ui.saving">
-                            Clear
-                        </button>
-                    </div>
                 </div>
-
-            </div>
-            <div class="text-muted small mt-2">
-                Click a tooth to focus it, click its surfaces to stage a finding, set the condition/note, then Save
-                to log records for every staged tooth (FDI notation). M/D face toward/away from the midline, B/L are
-                outer/inner, O is the center.
             </div>
         </div>
     </t>

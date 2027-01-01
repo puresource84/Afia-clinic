@@ -8,3 +8,4 @@ from . import dental_appointment
 
 # merged from dental_imaging
 from . import dental_imaging
+from . import chart_quick_button

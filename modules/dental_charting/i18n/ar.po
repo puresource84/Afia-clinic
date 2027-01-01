@@ -20,7 +20,9 @@ msgstr ""
 msgid ""
 "'Dental Chart - %s%s' % (object.name, ' (%s)' % object.patient_no if "
 "object.patient_no else '')"
-msgstr "'مخطط الأسنان - %s%s' % (object.name, ' (%s)' % object.patient_no if object.patient_no else '')"
+msgstr ""
+"'مخطط الأسنان - %s%s' % (object.name, ' (%s)' % object.patient_no if "
+"object.patient_no else '')"
 
 #. module: dental_charting
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__tooth_fdi__11
@@ -389,7 +391,9 @@ msgid "BOP#"
 msgstr ""
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__bridge
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Bridge"
 msgstr "جسر"
 
@@ -399,7 +403,9 @@ msgid "Buccal/Labial (B)"
 msgstr "خدّي/شفوي (B)"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__caries
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Caries"
 msgstr "تسوس"
 
@@ -421,7 +427,10 @@ msgid ""
 "Click a tooth to focus it, click its surfaces to stage a finding, set the condition/note, then Save\n"
 "                to log records for every staged tooth (FDI notation). M/D face toward/away from the midline, B/L are\n"
 "                outer/inner, O is the center."
-msgstr "انقر على السن لتحديده، وانقر على أسطحه لتجهيز نتيجة، وحدد الحالة/الملاحظة، ثم احفظ\n                لتسجيل السجلات لكل سن مُجهَّز (ترقيم FDI). M/D الوجه المتجه نحو/بعيدًا عن خط الوسط، B/L هما\n                الخارجي/الداخلي، O هو المركز."
+msgstr ""
+"انقر على السن لتحديده، وانقر على أسطحه لتجهيز نتيجة، وحدد الحالة/الملاحظة، ثم احفظ\n"
+"                لتسجيل السجلات لكل سن مُجهَّز (ترقيم FDI). M/D الوجه المتجه نحو/بعيدًا عن خط الوسط، B/L هما\n"
+"                الخارجي/الداخلي، O هو المركز."
 
 #. module: dental_charting
 #. odoo-javascript
@@ -451,8 +460,10 @@ msgid "Clinical note (shared across staged teeth)"
 msgstr "ملاحظة سريرية (مشتركة بين الأسنان المحددة)"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__condition
 #: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
 msgid "Condition"
 msgstr "الحالة"
 
@@ -482,7 +493,10 @@ msgid "Created on"
 msgstr ""
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__crown
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+#: model:dental.chart.quick.button,name:dental_charting.quick_button_crown
 msgid "Crown"
 msgstr "تاج"
 
@@ -664,7 +678,9 @@ msgid "Exam Summary"
 msgstr "ملخص الفحص"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__extracted
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Extracted"
 msgstr "مقلوع"
 
@@ -680,7 +696,9 @@ msgid "Facial/Buccal"
 msgstr "الوجهي/الشدقي"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__filled
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Filled"
 msgstr "محشو"
 
@@ -702,7 +720,9 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__fractured
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Fractured"
 msgstr "مكسور"
 
@@ -729,7 +749,9 @@ msgid "Has Message"
 msgstr ""
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__healthy
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Healthy"
 msgstr "سليم"
 
@@ -801,7 +823,9 @@ msgid "Images / X-rays"
 msgstr "الصور / الأشعة"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__implant
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Implant"
 msgstr "زرعة"
 
@@ -862,7 +886,9 @@ msgid "Lingual/Palatal (L)"
 msgstr "لساني/حنكي (L)"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__arch__lower
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
 msgid "Lower"
 msgstr "سفلي"
 
@@ -985,8 +1011,11 @@ msgid "Miss."
 msgstr "مفقود"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields,field_description:dental_charting.field_dental_perio_reading__is_missing
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__missing
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+#: model:dental.chart.quick.button,name:dental_charting.quick_button_missing
 msgid "Missing"
 msgstr "مفقود"
 
@@ -997,7 +1026,9 @@ msgid "Mob"
 msgstr "الحركة"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__mobile
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Mobility"
 msgstr "الحركة"
 
@@ -1082,7 +1113,9 @@ msgstr "مخطط الأسنان"
 msgid ""
 "Open an appointment and click <b>Perio</b> to start a new exam,\n"
 "               or create one here and link it to a patient."
-msgstr "افتح موعداً وانقر على <b>Perio</b> لبدء فحص جديد،\n               أو أنشئ فحصاً هنا واربطه بمريض."
+msgstr ""
+"افتح موعداً وانقر على <b>Perio</b> لبدء فحص جديد،\n"
+"               أو أنشئ فحصاً هنا واربطه بمريض."
 
 #. module: dental_charting
 #: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__patient_id
@@ -1272,6 +1305,8 @@ msgstr "مواقع ≥ 6 ملم"
 
 #. module: dental_charting
 #: model:ir.model.fields,field_description:dental_charting.field_dental_perio_exam__state
+#: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__status
+#: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
 msgid "Status"
 msgstr "الحالة"
 
@@ -1338,8 +1373,10 @@ msgid "Tooth mobility: 0 = none, I–III = increasing mobility."
 msgstr "حركة السن: 0 = لا توجد، I–III = حركة متزايدة."
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields,field_description:dental_charting.field_dental_tooth_record__treatment_id
 #: model_terms:ir.ui.view,arch_db:dental_charting.report_dental_chart_document
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
 msgid "Treatment"
 msgstr "العلاج"
 
@@ -1349,7 +1386,9 @@ msgid "Type of the exception activity on record."
 msgstr ""
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_perio_reading__arch__upper
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
 msgid "Upper"
 msgstr "العلوي"
 
@@ -1364,7 +1403,9 @@ msgid "Upper Arch (17 → 27)"
 msgstr "الفك العلوي (17 → 27)"
 
 #. module: dental_charting
+#. odoo-javascript
 #: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__condition__veneer
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
 msgid "Veneer"
 msgstr "قشرة تجميلية"
 
@@ -1412,3 +1453,404 @@ msgstr "≥4 ملم"
 #: model_terms:ir.ui.view,arch_db:dental_charting.view_perio_exam_list
 msgid "≥6 mm"
 msgstr "≥6 ملم"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Adult"
+msgstr "بالغ"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Child"
+msgstr "طفل"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Mixed"
+msgstr "مختلط"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "All"
+msgstr "الكل"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__status__existing
+msgid "Existing"
+msgstr "موجود"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__status__planned
+msgid "Planned"
+msgstr "مخطط"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+#: model:ir.model.fields.selection,name:dental_charting.selection__dental_tooth_record__status__done
+msgid "Done"
+msgstr "منجز"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Colour by"
+msgstr "التلوين حسب"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Colour by status"
+msgstr "التلوين حسب الحالة"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Colour by condition"
+msgstr "التلوين حسب التشخيص"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Chart on"
+msgstr "المخطط بتاريخ"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Today"
+msgstr "اليوم"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Showing the chart as it was on"
+msgstr "يُعرض المخطط كما كان في"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid ". Read only."
+msgstr ". للقراءة فقط."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Select:"
+msgstr "تحديد:"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "teeth selected"
+msgstr "أسنان محددة"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid ""
+"Symbols: X missing (thick X extracted), ring crown, line root canal, screw "
+"implant, bar bridge. Dashed = planned."
+msgstr ""
+"الرموز: X مفقود (X عريض مقلوع)، حلقة تاج، خط علاج عصب، برغي زرعة، شريط جسر. "
+"المتقطع = مخطط."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Now"
+msgstr "الآن"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Nothing charted."
+msgstr "لا يوجد تسجيل."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Mark done"
+msgstr "تعليم كمنجز"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Treatment plan"
+msgstr "خطة العلاج"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "History"
+msgstr "السجل"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "X-rays and photos"
+msgstr "الأشعة والصور"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Add finding"
+msgstr "إضافة تشخيص"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Book visit"
+msgstr "حجز زيارة"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "For teeth:"
+msgstr "للأسنان:"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "(shift-click to add more)"
+msgstr "(اضغط Shift مع النقر لإضافة المزيد)"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Surfaces:"
+msgstr "الأسطح:"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Treatment (optional)"
+msgstr "العلاج (اختياري)"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Clinical note (optional)"
+msgstr "ملاحظة سريرية (اختياري)"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Save"
+msgstr "حفظ"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Add to treatment plan"
+msgstr "إضافة إلى خطة العلاج"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid ""
+"Click a tooth to see what is on it now, its history, X-rays and planned "
+"work."
+msgstr "انقر على سن لترى حالته الآن وسجله وصور الأشعة والعلاج المخطط له."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Shift-click to chart several teeth at once."
+msgstr "اضغط Shift مع النقر لتسجيل عدة أسنان معاً."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Q1"
+msgstr "ر1"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Q2"
+msgstr "ر2"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Q3"
+msgstr "ر3"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.xml:0
+msgid "Q4"
+msgstr "ر4"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+#: model:dental.chart.quick.button,name:dental_charting.quick_button_root_canal
+msgid "Root canal"
+msgstr "علاج عصب"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "upper right"
+msgstr "العلوي الأيمن"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "upper left"
+msgstr "العلوي الأيسر"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "lower left"
+msgstr "السفلي الأيسر"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "lower right"
+msgstr "السفلي الأيمن"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "central incisor"
+msgstr "القاطع المركزي"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "lateral incisor"
+msgstr "القاطع الجانبي"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "canine"
+msgstr "الناب"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "first premolar"
+msgstr "الضاحك الأول"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "second premolar"
+msgstr "الضاحك الثاني"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "first molar"
+msgstr "الرحى الأولى"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "second molar"
+msgstr "الرحى الثانية"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "third molar"
+msgstr "الرحى الثالثة (ضرس العقل)"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "baby tooth"
+msgstr "سن لبني"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "Whole tooth"
+msgstr "السن كاملاً"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "%(side)s %(tooth)s"
+msgstr "%(tooth)s %(side)s"
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "Click a tooth first, then the quick button."
+msgstr "انقر على سن أولاً، ثم على الزر السريع."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "%(name)s saved for the selected teeth."
+msgstr "تم حفظ %(name)s للأسنان المحددة."
+
+#. module: dental_charting
+#. odoo-javascript
+#: code:addons/dental_charting/static/src/odontogram/odontogram.js:0
+msgid "Added to the treatment plan."
+msgstr "أُضيف إلى خطة العلاج."
+
+#. module: dental_charting
+#: model:ir.model.fields,help:dental_charting.field_dental_tooth_record__status
+msgid ""
+"Existing: found in the mouth. Planned: work to do. Done: work done at this "
+"clinic."
+msgstr ""
+"موجود: موجود في الفم. مخطط: عمل سيُنجز. منجز: عمل أُنجز في هذه العيادة."
+
+#. module: dental_charting
+#: model:ir.model,name:dental_charting.model_dental_chart_quick_button
+msgid "Dental Chart Quick Button"
+msgstr "زر سريع لمخطط الأسنان"
+
+#. module: dental_charting
+#: model:ir.actions.act_window,name:dental_charting.action_chart_quick_button
+#: model:ir.ui.menu,name:dental_charting.menu_chart_quick_button
+msgid "Chart Quick Buttons"
+msgstr "أزرار المخطط السريعة"
+
+#. module: dental_charting
+#: model:dental.chart.quick.button,name:dental_charting.quick_button_caries
+msgid "Caries found"
+msgstr "تسوس مكتشف"
+
+#. module: dental_charting
+#: model:dental.chart.quick.button,name:dental_charting.quick_button_mo_filling
+msgid "MO filling"
+msgstr "حشوة MO"
+
+#. module: dental_charting
+#: model:dental.chart.quick.button,name:dental_charting.quick_button_extraction
+msgid "Extraction"
+msgstr "قلع"

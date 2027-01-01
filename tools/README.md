@@ -26,3 +26,12 @@ The gate is `docs/TEST_REPORT_*.md`.
 activation (length only). It reads `LICENSE_SECRET` from a private
 `secret_config.py` given by `--secret-file` or `AFIA_LICENSE_SECRET_FILE`;
 the secret is never committed. Run it with no arguments for help.
+
+# Dental chart screen check
+
+`chart_widget_check.js` mounts the real chart widget in jsdom, once as a
+dentist and once as reception, clicks a tooth, opens the panel, adds a
+finding, uses a quick button, plans Q3, switches to mixed teeth and the past
+date view, and prints what each role sees. The header of the file says how
+to get jsdom and Odoo's owl.js. It complements the Odoo tests, which cover
+the server side.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Show which teeth each plan session covers (planned from the chart). -->
+    <record id="view_treatment_plan_form_teeth" model="ir.ui.view">
+        <field name="name">dental.treatment.plan.form.teeth</field>
+        <field name="model">dental.treatment.plan</field>
+        <field name="inherit_id" ref="dental_treatment_plan.view_treatment_plan_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='line_ids']/list/field[@name='name']" position="after">
+                <field name="tooth_label" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

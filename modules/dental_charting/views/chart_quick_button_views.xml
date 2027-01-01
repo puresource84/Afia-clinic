@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_chart_quick_button_list" model="ir.ui.view">
+        <field name="name">dental.chart.quick.button.list</field>
+        <field name="model">dental.chart.quick.button</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="condition"/>
+                <field name="status"/>
+                <field name="treatment_id"/>
+                <field name="surface_mesial"/>
+                <field name="surface_occlusal"/>
+                <field name="surface_distal"/>
+                <field name="surface_buccal"/>
+                <field name="surface_lingual"/>
+                <field name="active" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_chart_quick_button" model="ir.actions.act_window">
+        <field name="name">Chart Quick Buttons</field>
+        <field name="res_model">dental.chart.quick.button</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="menu_chart_quick_button" name="Chart Quick Buttons"
+              parent="afia_dental_core.dental_configure"
+              action="action_chart_quick_button"
+              groups="afia_dental_core.group_clinic_admin"
+              sequence="60"/>
+</odoo>
