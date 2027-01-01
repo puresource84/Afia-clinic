@@ -40,6 +40,30 @@ class ResCompany(models.Model):
                         product.taxes_id = [(3, old_default.id), (4, tax.id)]
 
 
+class ResCompanyCurrency(models.Model):
+    _inherit = 'res.company'
+
+    def write(self, vals):
+        old = {company.id: company.currency_id for company in self} if 'currency_id' in vals else {}
+        res = super().write(vals)
+        for company in self.filtered(lambda c: c.id in old and c.currency_id != old[c.id]):
+            company._afia_follow_currency(old[company.id])
+        return res
+
+    def _afia_follow_currency(self, previous):
+        """A clinic switched to another currency after Afia was installed
+        (e.g. a database created in US dollars, then set to Iraq): move its
+        treatments to the new currency and, for dinars, load the example
+        prices and whole-dinar display that a dinar install gets."""
+        self.ensure_one()
+        env = self.env(context=dict(self.env.context, allowed_company_ids=[self.id]))
+        env['dental.treatment'].sudo().search([('currency_id', '=', previous.id)]).write(
+            {'currency_id': self.currency_id.id})
+        if self.currency_id.name == 'IQD':
+            _afia_whole_dinars(env)
+            afia_iqd_example_prices(env)
+
+
 class AccountChartTemplate(models.AbstractModel):
     _inherit = 'account.chart.template'
 

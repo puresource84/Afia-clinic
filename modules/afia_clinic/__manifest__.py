@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Afia Clinic',
- 'version': '18.0.1.4.0',
+ 'version': '18.0.1.4.1',
  'category': 'Healthcare',
  'summary': 'Complete dental clinic suite: patients, appointments, charting, billing, insurance, '
             'lab and portal. Installs everything in one click.',

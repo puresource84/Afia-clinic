@@ -34,5 +34,11 @@ def afia_iqd_example_prices(env):
             continue
         treatment = treatment.sudo()
         currency = treatment.currency_id or env.company.currency_id
-        if currency.name == 'IQD' and treatment.cost == old:
-            treatment.cost = new
+        company_in_iqd = env.company.currency_id.name == 'IQD'
+        # A database built in US dollars and switched to Iraq afterwards
+        # keeps USD on its seed treatments; the company's currency decides.
+        if (currency.name == 'IQD' or company_in_iqd) and treatment.cost == old:
+            vals = {'cost': new}
+            if company_in_iqd and currency != env.company.currency_id:
+                vals['currency_id'] = env.company.currency_id.id
+            treatment.write(vals)
