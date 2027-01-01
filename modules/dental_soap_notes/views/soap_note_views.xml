@@ -202,6 +202,6 @@
     <menuitem id="menu_soap_notes" name="Clinical Notes"
               parent="afia_dental_core.hospital_root_menu"
               action="action_soap_notes" sequence="15"
-              groups="afia_dental_core.group_clinic_admin,afia_dental_core.group_clinic_dentist"/>
+              groups="afia_dental_core.group_clinic_admin,afia_dental_core.group_clinic_dentist,dental_soap_notes.group_read_clinical_notes"/>
 
 </odoo>

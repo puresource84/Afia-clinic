@@ -227,8 +227,10 @@ class DentalAppointmentSoapButton(models.Model):
 
     @api.depends('soap_note_ids')
     def _compute_soap_note_count(self):
+        # sudo: the count shows on every appointment form, also for a
+        # receptionist who may not read the notes themselves.
         for appt in self:
-            appt.soap_note_count = len(appt.soap_note_ids)
+            appt.soap_note_count = len(appt.sudo().soap_note_ids)
 
     def action_open_soap_notes(self):
         self.ensure_one()

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_users_form_clinical_notes" model="ir.ui.view">
+        <field name="name">res.users.form.clinical.notes</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="before">
+                <group string="Afia Clinic" name="afia_clinical_notes"
+                       groups="afia_dental_core.group_clinic_admin,base.group_erp_manager">
+                    <field name="afia_read_clinical_notes"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

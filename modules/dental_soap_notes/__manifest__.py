@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {'name': 'Dental SOAP Notes',
- 'version': '18.0.1.4.1',
+ 'version': '18.0.1.5.0',
  'category': 'Healthcare/Dental',
  'summary': 'Structured S/O/A/P clinical notes with content library, procedure templates and '
             'multi-visit history.',
@@ -9,6 +9,7 @@
  'license': 'OPL-1',
  'depends': ['afia_dental_core', 'dental_clinical_permissions'],
  'data': ['reports/soap_note_report.xml',
+          'security/soap_groups.xml',
           'security/ir.model.access.csv',
           'security/soap_security.xml',
           'data/soap_templates.xml',
@@ -16,7 +17,8 @@
           'views/soap_template_views.xml',
           'views/soap_sentence_views.xml',
           'views/soap_note_views.xml',
-          'views/appointment_soap_button.xml'],
+          'views/appointment_soap_button.xml',
+          'views/res_users_views.xml'],
  'images': ['static/description/icon.png'],
  'installable': True,
  'application': False,

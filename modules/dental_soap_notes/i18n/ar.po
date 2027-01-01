@@ -935,3 +935,33 @@ msgstr "📋 ملاحظة سريرية SOAP"
 #: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_soap_note_form
 msgid "🖨 Print PDF"
 msgstr "🖨 طباعة PDF"
+#. module: dental_soap_notes
+#: model:res.groups,name:dental_soap_notes.group_read_clinical_notes
+msgid "May read clinical notes (reception)"
+msgstr "يمكنه قراءة الملاحظات السريرية (الاستقبال)"
+
+#. module: dental_soap_notes
+#: model:res.groups,comment:dental_soap_notes.group_read_clinical_notes
+msgid "Lets a receptionist read clinical (SOAP) notes. Read only. Set per user by the clinic administrator."
+msgstr "يسمح لموظف الاستقبال بقراءة الملاحظات السريرية (SOAP) للقراءة فقط. يحدده مدير العيادة لكل مستخدم."
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,field_description:dental_soap_notes.field_res_users__afia_read_clinical_notes
+msgid "May read clinical notes"
+msgstr "يمكنه قراءة الملاحظات السريرية"
+
+#. module: dental_soap_notes
+#: model:ir.model.fields,help:dental_soap_notes.field_res_users__afia_read_clinical_notes
+msgid "Lets this receptionist read patients' clinical notes (read only). Dentists, hygienists and administrators read them anyway."
+msgstr "يسمح لموظف الاستقبال هذا بقراءة الملاحظات السريرية للمرضى (للقراءة فقط). أطباء الأسنان وأخصائيو صحة الفم والمدراء يقرؤونها أصلاً."
+
+#. module: dental_soap_notes
+#. odoo-python
+#: code:addons/dental_soap_notes/models/res_users.py:0
+msgid "Only the clinic administrator can change who reads clinical notes."
+msgstr "مدير العيادة وحده يستطيع تغيير من يقرأ الملاحظات السريرية."
+
+#. module: dental_soap_notes
+#: model_terms:ir.ui.view,arch_db:dental_soap_notes.view_users_form_clinical_notes
+msgid "Afia Clinic"
+msgstr "عيادة عافية"

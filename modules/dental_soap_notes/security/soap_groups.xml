@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Per-user permission (Manhel, 1 Jan 2027: "per user"): a receptionist
+         does not see clinical notes unless the clinic administrator ticks
+         "May read clinical notes" on that person. Dentists, hygienists and
+         administrators keep their own access. No category, so it does not
+         disturb the Clinic role dropdown on the user form. -->
+    <record id="group_read_clinical_notes" model="res.groups">
+        <field name="name">May read clinical notes (reception)</field>
+        <field name="comment">Lets a receptionist read clinical (SOAP) notes. Read only. Set per user by the clinic administrator.</field>
+    </record>
+</odoo>

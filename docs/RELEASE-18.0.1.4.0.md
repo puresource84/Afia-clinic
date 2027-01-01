@@ -41,6 +41,19 @@ Software integration only; each device keeps its own driver and software.
 Not in this version: TWAIN capture from the browser, and a DICOM viewer
 (DICOM files are stored and open in the imaging software).
 
+## Clinical notes and reception (AFIA-QA-002)
+
+- A receptionist no longer reads patients' clinical (SOAP) notes. The
+  clinic administrator can allow it for one person at a time: tick "May
+  read clinical notes" on that user's form (read only). Off by default for
+  every receptionist, including existing ones after the upgrade.
+- The appointment form still shows the number of notes to everyone.
+
+## Dinar prices after a currency switch (AFIA-QA-001)
+
+- A database created in US dollars and switched to Iraq afterwards now
+  gets the dinar example prices, on the switch or on the next `-u all`.
+
 ## Not included
 
 `feature/imaging-bridge-2026-12-26` (an `afia_imaging` module) was never
