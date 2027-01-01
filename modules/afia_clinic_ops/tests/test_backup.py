@@ -3,8 +3,12 @@ import shutil
 import tempfile
 import time
 import zipfile
+from unittest.mock import patch
 
+from odoo import tools
 from odoo.tests import TransactionCase, tagged
+
+from odoo.addons.afia_clinic_ops.models import backup_crypto
 
 
 @tagged('post_install', '-at_install')
@@ -35,6 +39,25 @@ class TestBackup(TransactionCase):
         self.assertIn('manifest.json', names)
         self.assertGreater(record.size_mb, 0)
         self.assertTrue(self.env['afia.backup'].get_backup_health()['ok'])
+
+    def test_backup_is_encrypted_when_a_password_is_set(self):
+        # Security check 2027-01-02 (H2): with afia_backup_password in
+        # odoo.conf, no plain zip of the patient files is left on any disk.
+        with patch.dict(tools.config.options, {'afia_backup_password': 'test-pass-123'}):
+            record = self.env['afia.backup']._run_backup(trigger='auto')
+        self.assertEqual(record.state, 'done', record.message)
+        self.assertTrue(record.encrypted)
+        self.assertTrue(record.name.endswith('.zip.enc'))
+        for folder in (self.main, self.copy):
+            left = os.listdir(folder)
+            self.assertEqual(left, [record.name])
+        plain = os.path.join(self.main, 'restored.zip')
+        backup_crypto.decrypt_file(os.path.join(self.main, record.name), plain, 'test-pass-123')
+        with zipfile.ZipFile(plain) as zf:
+            self.assertIn('dump.sql', zf.namelist())
+        with self.assertRaises(backup_crypto.BackupDecryptError):
+            backup_crypto.decrypt_file(os.path.join(self.main, record.name),
+                                       os.path.join(self.main, 'x.zip'), 'wrong')
 
     def test_rotation_keeps_recent_and_minimum(self):
         db = self.env.cr.dbname

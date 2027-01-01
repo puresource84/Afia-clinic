@@ -58,7 +58,7 @@
              # Booking by chair, and images from X-ray sensors and cameras.
              'afia_chairs',
              'afia_xray_bridge'],
- 'data': [],
+ 'data': ['views/patient_form_role_gates.xml'],
  # First entry is the artwork the Odoo App Store shows on the listing page.
  # icon.png stays listed so the tile and the listing stay in step.
  # First entry is the listing cover. Odoo displays the first image whose

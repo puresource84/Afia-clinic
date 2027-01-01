@@ -96,6 +96,42 @@ function Get-OdooConfValue($key, $default) {
     return $default
 }
 
+function New-RandomSecret {
+    $bytes = New-Object byte[] 24
+    [System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+    return ([Convert]::ToBase64String($bytes) -replace '[+/=]', '')
+}
+
+function Set-OdooConfOption($txt, $key, $value) {
+    $pattern = "(?m)^[ \t]*;?[ \t]*$([regex]::Escape($key))[ \t]*=.*$"
+    if ($txt -match $pattern) { return ($txt -replace $pattern, "$key = $value") }
+    return ($txt -replace "(?m)^\[options\][ \t]*\r?$", "[options]`r`n$key = $value")
+}
+
+# Security check 2027-01-02 (H3): after install, hide the database manager
+# (list_db = False) and replace a missing or default master password with a
+# random one. Keeps a copy of the old file. Returns the new master password,
+# or $null if the existing one was kept.
+function Protect-OdooConf {
+    $conf = Find-OdooConf
+    if (-not $conf) { return $null }
+    $txt = Get-Content $conf -Raw
+    $txt = Set-OdooConfOption $txt "list_db" "False"
+    $newMaster = $null
+    $current = Get-OdooConfValue "admin_passwd" ""
+    if (-not $current -or $current -eq "admin") {
+        $newMaster = New-RandomSecret
+        $txt = Set-OdooConfOption $txt "admin_passwd" $newMaster
+    }
+    Copy-Item $conf "$conf.before-afia-hardening" -Force
+    Set-Content $conf $txt -Encoding UTF8
+    $svc = Get-Service -Name "*odoo*" -EA SilentlyContinue | Select-Object -First 1
+    if ($svc) {
+        try { Restart-Service -InputObject $svc -Force -EA Stop } catch { }
+    }
+    return $newMaster
+}
+
 function Find-Python {
     # The Odoo Windows all-in-one installer bundles its own Python - use
     # that if present so we don't depend on a separate system install.
@@ -308,7 +344,7 @@ $f = fnt 9; if($f){$lblMaster.Font=$f}
 $p4.Controls.Add($lblMaster)
 $txtMaster = New-Object System.Windows.Forms.TextBox
 $txtMaster.SetBounds(270,170,220,26); $txtMaster.PasswordChar='*'
-$txtMaster.Text = Get-OdooConfValue "admin_passwd" "admin"
+$txtMaster.Text = Get-OdooConfValue "admin_passwd" ""
 $p4.Controls.Add($txtMaster)
 
 # Toggle which fields are relevant based on create vs. existing
@@ -520,7 +556,7 @@ $btnInstall.Add_Click({
 $btnSkipToDb.Add_Click({
     $conf = Find-OdooConf
     if ($conf) {
-        $txtMaster.Text = Get-OdooConfValue "admin_passwd" "admin"
+        $txtMaster.Text = Get-OdooConfValue "admin_passwd" ""
     }
     if (-not (Test-Port8069)) {
         $result = [System.Windows.Forms.MessageBox]::Show(
@@ -576,10 +612,18 @@ $btnInstallMods.Add_Click({
             $btnInstallMods.Enabled = $true
             return
         }
-        if (-not $adminPwd) {
-            # Used as the new database's own admin user password
-            $adminPwd = $masterPwd
-            $log4.AppendText("No admin password entered for the new database - using the`r`n  master password for the admin account too. You can change this`r`n  later from Settings > Users.`r`n")
+        # Security check 2027-01-02 (H3): the clinic admin login opens every
+        # patient file, so it needs its own strong password - never blank,
+        # never the master password, never Odoo's "admin" default.
+        if (-not $adminPwd -or $adminPwd.Length -lt 10) {
+            $log4.AppendText("ERROR: Choose an admin password of at least 10 characters`r`n  for the new database.`r`n")
+            $btnInstallMods.Enabled = $true
+            return
+        }
+        if ($adminPwd -eq $masterPwd) {
+            $log4.AppendText("ERROR: The admin password must be different from the master`r`n  password.`r`n")
+            $btnInstallMods.Enabled = $true
+            return
         }
     }
 
@@ -680,6 +724,13 @@ except Exception as e:
     $btnInstallMods.Enabled = $true
 
     if ($sawAllDone) {
+        $newMaster = Protect-OdooConf
+        $log4.AppendText("`r`nDatabase list hidden from the login page (list_db = False).`r`n")
+        if ($newMaster) {
+            [System.Windows.Forms.MessageBox]::Show(
+                "A new Odoo master password was set:`n`n$newMaster`n`nKeep it in ITCS's password manager and on the clinic's sealed handover sheet. It is needed to restore a backup.",
+                "Afia Clinic Setup", "OK", "Information") | Out-Null
+        }
         Show $p3
         $lblDone.Text = "Afia Clinic is ready!"
         $lblDoneErr.Text = ""

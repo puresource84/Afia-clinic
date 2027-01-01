@@ -25,6 +25,11 @@ spread over the first week. Tick each line in the clinic's file.
       come with it). The 30-day trial starts now.
 - [ ] Copy `itcs_license_manager/secret_config.py` for this server from
       the ITCS PC, then set the clinic code on the licence record.
+- [ ] Backup password: add `afia_backup_password = <a long random
+      password>` to the Odoo config file and restart Odoo. Every backup is
+      then saved as an encrypted `.zip.enc`. Keep the password in ITCS's
+      password manager and on the clinic's sealed handover sheet: without
+      it no backup can be restored.
 - [ ] Configuration > System > Backup Settings: set the second copy folder
       to the USB disk, keep 14 days, press "Save and back up now", and
       check that the file appears on both drives.
@@ -74,9 +79,30 @@ spread over the first week. Tick each line in the clinic's file.
 - [ ] Generate the key on the ITCS PC for the clinic code and dentist
       count, apply it, and check the licence shows the new end date.
 
+## Security before the first real patient
+
+- [ ] The Odoo config has `list_db = False` and a long random
+      `admin_passwd` (the Windows installer sets both; check them).
+- [ ] The admin login has its own strong password, and the admin and
+      every dentist turn on two-step sign-in (their profile > Account
+      Security).
+- [ ] Port 8069 is not forwarded on the clinic router. If other PCs use
+      Afia, Windows Firewall allows 8069 only from the clinic's own network.
+      Any access from outside the clinic goes over HTTPS (for example a
+      Cloudflare Tunnel), with `proxy_mode = True`.
+- [ ] Every staff member has their own login with one clinic role. Nobody
+      at the clinic gets Odoo's Settings (technical administrator) right.
+- [ ] Sign in once as the receptionist and check that X-ray reports and
+      clinical notes do not open.
+- [ ] BitLocker is on for the clinic PC disk, and Windows has a screen lock.
+- [ ] A backup file ends in `.zip.enc`, and one test restore worked.
+
 ## Restoring a backup
 
-1. Copy the newest zip from the USB disk to the new or repaired PC.
+1. Copy the newest backup from the USB disk to the new or repaired PC.
+   If it ends in `.zip.enc`, open it first with
+   `python tools/afia_backup_decrypt.py <file>.zip.enc` and the backup
+   password; this writes the `.zip`.
 2. Open `http://localhost:8069/web/database/manager` (turn `list_db` on
    in the Odoo config for the restore, then off again).
 3. Restore Database, choose the zip, keep the same database name, and

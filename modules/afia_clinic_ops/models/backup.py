@@ -22,6 +22,8 @@ from odoo.exceptions import UserError
 from odoo.service import db as db_service
 from odoo.tools import misc, osutil
 
+from . import backup_crypto
+
 _logger = logging.getLogger(__name__)
 
 PARAM_DIR = 'afia_backup.directory'
@@ -31,6 +33,9 @@ DEFAULT_KEEP_DAYS = 14
 # Never delete the newest few, however old they are: a clinic closed for
 # a month must still have its last good backups when it reopens.
 MIN_KEPT = 3
+# Security check 2027-01-02 (H2): the backup password lives in odoo.conf,
+# never in the database, so a copied backup never carries its own key.
+CONF_PASSWORD = 'afia_backup_password'
 
 
 class AfiaBackup(models.Model):
@@ -45,6 +50,10 @@ class AfiaBackup(models.Model):
     path = fields.Char(string='Saved in', readonly=True)
     copy_path = fields.Char(string='Second copy in', readonly=True)
     message = fields.Text(readonly=True)
+    encrypted = fields.Boolean(
+        readonly=True,
+        help='Saved with the backup password from the server settings. '
+             'Open it with tools/afia_backup_decrypt.py before restoring.')
     trigger = fields.Selection(
         [('auto', 'Nightly'), ('manual', 'Manual')], readonly=True,
         default='manual')
@@ -79,6 +88,11 @@ class AfiaBackup(models.Model):
             self, fields.Datetime.now()).strftime('%Y-%m-%d_%H%M%S')
         return '%s_%s.zip' % (self.env.cr.dbname, stamp)
 
+    @staticmethod
+    def _backup_filename_base(filename):
+        suffix = backup_crypto.ENCRYPTED_SUFFIX
+        return filename[:-len(suffix)] if filename.endswith(suffix) else filename
+
     @api.model
     def _run_backup(self, trigger='manual'):
         settings = self._get_settings()
@@ -91,6 +105,19 @@ class AfiaBackup(models.Model):
             tmp = target + '.part'
             with open(tmp, 'wb') as stream:
                 self._dump_zip(dbname, stream)
+            password = tools.config.get(CONF_PASSWORD)
+            if password:
+                # Encrypt the finished zip, then drop the plain one, so no
+                # readable copy of the patient files stays on the disk.
+                enc_tmp = target + backup_crypto.ENCRYPTED_SUFFIX + '.part'
+                try:
+                    backup_crypto.encrypt_file(tmp, enc_tmp, password)
+                finally:
+                    os.remove(tmp)
+                tmp = enc_tmp
+                filename += backup_crypto.ENCRYPTED_SUFFIX
+                target += backup_crypto.ENCRYPTED_SUFFIX
+                vals.update(name=filename, encrypted=True)
             os.replace(tmp, target)
             vals['size_mb'] = os.path.getsize(target) / (1024.0 * 1024.0)
             vals['state'] = 'done'
@@ -110,9 +137,11 @@ class AfiaBackup(models.Model):
         except Exception as exc:  # noqa: BLE001 - recorded and shown, never silent
             _logger.exception('Afia backup failed')
             vals.update(state='failed', message=str(exc))
-            tmp = target + '.part'
-            if os.path.exists(tmp):
-                os.remove(tmp)
+            plain = os.path.join(settings['directory'], self._backup_filename_base(filename))
+            for leftover in (plain + '.part',
+                             plain + backup_crypto.ENCRYPTED_SUFFIX + '.part'):
+                if os.path.exists(leftover):
+                    os.remove(leftover)
         return self.sudo().create(vals)
 
     @api.model
@@ -144,8 +173,9 @@ class AfiaBackup(models.Model):
         """Delete this database's backups older than keep_days, keeping at
         least MIN_KEPT of the newest. Only files this module wrote (named
         <db>_<date>.zip) are touched."""
-        pattern = os.path.join(glob.escape(directory), '%s_*.zip' % glob.escape(self.env.cr.dbname))
-        files = sorted(glob.glob(pattern), key=os.path.getmtime, reverse=True)
+        base = os.path.join(glob.escape(directory), '%s_*.zip' % glob.escape(self.env.cr.dbname))
+        files = glob.glob(base) + glob.glob(base + backup_crypto.ENCRYPTED_SUFFIX)
+        files = sorted(files, key=os.path.getmtime, reverse=True)
         cutoff = time.time() - keep_days * 86400
         for path in files[MIN_KEPT:]:
             if os.path.getmtime(path) < cutoff:

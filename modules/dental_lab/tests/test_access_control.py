@@ -41,13 +41,16 @@ class TestLabOrderAccessControl(TransactionCase):
         order.write({'shade': 'A2'})
         self.assertEqual(order.shade, 'A2')
 
-    def test_bare_internal_user_can_still_read(self):
+    def test_bare_internal_user_cannot_read(self):
+        # Security check 2027-01-02 (H1): lab orders name the patient, so a
+        # login with no clinic role no longer reads them at all.
         order = self.env['dental.lab.order'].create({
             'patient_id': self.patient.id,
             'lab_name': 'Test Lab',
             'due_date': '2026-12-01',
         })
         order_as_bare = order.with_user(self.bare_user)
-        self.assertTrue(order_as_bare.lab_name)
+        with self.assertRaises(AccessError):
+            order_as_bare.read(['lab_name'])
         with self.assertRaises(AccessError):
             order_as_bare.write({'shade': 'B1'})

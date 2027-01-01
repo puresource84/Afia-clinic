@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Security check 2027-01-02 (H1): questionnaires, tooth records and
+         patient allergies are no longer readable by an Odoo login with no
+         clinic role. These tabs and fields on the contact form read them,
+         so they are shown to clinic roles only; anyone else (for example
+         an accounting-only login opening the patient from an invoice)
+         sees the contact without them instead of an access error. Same
+         pattern as the X-ray tab gate in dental_clinical_permissions. -->
+    <record id="view_partner_form_gate_medical" model="ir.ui.view">
+        <field name="name">res.partner.form.gate.medical</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="afia_dental_core.view_partner_form_dental"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='medical_questionnaire']" position="attributes">
+                <attribute name="groups">afia_dental_core.group_clinic_receptionist</attribute>
+            </xpath>
+            <xpath expr="//field[@name='medical_alert_summary']" position="attributes">
+                <attribute name="groups">afia_dental_core.group_clinic_receptionist</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_form_gate_chart_tab" model="ir.ui.view">
+        <field name="name">res.partner.form.gate.chart.tab</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="dental_charting.view_partner_form_odontogram"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='dental_chart']" position="attributes">
+                <attribute name="groups">afia_dental_core.group_clinic_receptionist</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_form_gate_chart_page" model="ir.ui.view">
+        <field name="name">res.partner.form.gate.chart.page</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="dental_charting.view_partner_form_dental_chart"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='tooth_record_ids']" position="attributes">
+                <attribute name="groups">afia_dental_core.group_clinic_receptionist</attribute>
+            </xpath>
+            <xpath expr="//field[@name='odontogram_data']" position="attributes">
+                <attribute name="groups">afia_dental_core.group_clinic_receptionist</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_form_gate_allergies" model="ir.ui.view">
+        <field name="name">res.partner.form.gate.allergies</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="dental_allergy_guard.view_partner_form_allergy_lines"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='allergy_ids']" position="attributes">
+                <attribute name="groups">afia_dental_core.group_clinic_receptionist</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

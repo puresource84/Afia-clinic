@@ -12,6 +12,7 @@
                 </header>
                 <field name="create_date" string="Date"/>
                 <field name="name"/>
+                <field name="encrypted" optional="show"/>
                 <field name="trigger"/>
                 <field name="state"/>
                 <field name="size_mb"/>
